@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-11-28",
-  "generated_at_utc": "2026-11-28 11:05:08 UTC",
+  "generated_at_utc": "2026-11-28 17:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-11-28T11:05:02.043688+00:00",
+    "collected_at": "2026-11-28T17:05:01.949091+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
+        "within_24h": 4,
         "within_window": 10,
         "eligible": 3,
         "rejected": {
@@ -48,13 +48,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 2,
-        "within_window": 12,
-        "eligible": 7,
+        "within_24h": 1,
+        "within_window": 10,
+        "eligible": 5,
         "rejected": {
           "topic_author_or_category": 4,
           "unreviewed_link": 1,
-          "older_than_window": 8
+          "older_than_window": 10
         }
       },
       {
@@ -98,12 +98,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
-        "within_window": 4,
+        "within_24h": 1,
+        "within_window": 3,
         "eligible": 1,
         "rejected": {
-          "unreviewed_link": 3,
-          "older_than_window": 11
+          "unreviewed_link": 2,
+          "older_than_window": 12
         }
       },
       {
@@ -180,25 +180,25 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 7,
+      "Cryptonews": 5,
       "NewsBTC": 3,
       "European Central Bank": 1,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
-      "Cryptonews": 7,
+      "Cryptonews": 5,
       "NewsBTC": 3,
       "European Central Bank": 1,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {
-      "Cryptonews": 7,
+      "Cryptonews": 5,
       "NewsBTC": 3,
       "European Central Bank": 1,
       "Bitcoin Optech": 1
     }
   },
-  "count": 12,
+  "count": 10,
   "items": [
     {
       "title": "China finalizes blockchain digital identity rules, effective March 1, 2027",
@@ -325,32 +325,6 @@
       "date": "2026-11-26",
       "date_human": "Nov 26, 2026",
       "pub_ts": 1795718040,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bitcoin News: Swiss ETF Debut Meets $7B Options Expiry and US Strategic Reserve Push",
-      "link": "https://cryptonews.com/news/bitcoin-news-7b-options-expiry-swiss-etf-reserve-bill/",
-      "summary": "Bitcoin watch Friday's $7B options expiry, Switzerland's first spot Bitcoin ETF, and news on the US Strategic Bitcoin Reserve.",
-      "source": "Cryptonews",
-      "date": "2026-11-26",
-      "date_human": "Nov 26, 2026",
-      "pub_ts": 1795707512,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Vitalik Buterin Is Designing Chips: Could Ethereum Become a Hardware Company and Overtake Nvidia?",
-      "link": "https://cryptonews.com/news/vitalik-ethereum-hardware-chip-design-nvidia/",
-      "summary": "Vitalik is exploring open-source chip design. Could Ethereum hardware become a new frontier and challenge Nvidia's dominance?",
-      "source": "Cryptonews",
-      "date": "2026-11-26",
-      "date_human": "Nov 26, 2026",
-      "pub_ts": 1795699205,
       "image_candidates": [],
       "license_url": null,
       "image": null,
