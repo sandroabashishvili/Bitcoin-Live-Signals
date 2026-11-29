@@ -1,0 +1,345 @@
+{
+  "day_iso": "2026-11-29",
+  "generated_at_utc": "2026-11-29 05:05:08 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-11-29T05:05:02.498746+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 3,
+        "within_window": 7,
+        "eligible": 1,
+        "rejected": {
+          "unreviewed_link": 6,
+          "older_than_window": 3
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 6,
+        "within_window": 11,
+        "eligible": 9,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "unreviewed_link": 1,
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 50,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 25
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 1,
+        "within_window": 3,
+        "eligible": 1,
+        "rejected": {
+          "unreviewed_link": 2,
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "Cryptonews": 9,
+      "NewsBTC": 1,
+      "European Central Bank": 1
+    },
+    "unique_by_source": {
+      "Cryptonews": 9,
+      "NewsBTC": 1,
+      "European Central Bank": 1
+    },
+    "selected_by_source": {
+      "Cryptonews": 9,
+      "NewsBTC": 1,
+      "European Central Bank": 1
+    }
+  },
+  "count": 11,
+  "items": [
+    {
+      "title": "Bank of Japan maps stablecoin links to central bank money",
+      "link": "https://cryptonews.com/news/bank-of-japan-stablecoins-central-bank-money/",
+      "summary": "BoJ Executive Director Kazushige Kamiyama called for stablecoin reserve rules and links to central bank money at an IMF seminar in Tokyo on November 27.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908063,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "MEXC Launches Golden Gratitude Gala With a 10M USDT Prize Pool, Including a Gold Bar and BTC",
+      "link": "https://www.newsbtc.com/news/mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-bar-and-btc/",
+      "summary": "Mutsamudu, Comoros, November 27, 2026 – MEXC, a pioneer in 0-fee digital asset trading, announced the launch of the Golden Gratitude Gala. In appreciation of users’ support over the past year, the event features MEXC’s largest prize pool of the year, with up to 10 million USDT in prizes, including a 40-ounce gold bar and BTC. The Golden Gratitude Gala is a flagship event of MEXC’s inaugural Global Blue Friday Initiative, an annual user appreciation day that MEXC plans to hold on the Friday after Thanksgiving. The initiative is an opportunity to thank users for their support, feedback, and enga",
+      "source": "NewsBTC",
+      "date": "2026-11-27",
+      "date_human": "Nov 27, 2026",
+      "pub_ts": 1795773824,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "ECB Consumer Expectations Survey results – October 2026",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "summary": "ECB Consumer Expectations Survey results – October 2026",
+      "source": "European Central Bank",
+      "date": "2026-11-27",
+      "date_human": "Nov 27, 2026",
+      "pub_ts": 1795770000,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance co-CEO links $6.3B hack to excessive AI-era permissions as laundering continues",
+      "link": "https://cryptonews.com/news/binance-co-ceo-6-3b-hack-permissions/",
+      "summary": "Binance co-CEO He Yi says overly broad permissions during the exchange's AI rollout may have enabled the $6.3 billion hack; seven employees failed an internal social engineering test.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908049,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
+      "link": "https://cryptonews.com/news/fidelity-chainlink-etf-flnk-third-link-fund/",
+      "summary": "Fidelity filed an S-1 for a spot Chainlink ETF, a market with two incumbents holding about $154 million combined.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908035,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Japan's FSA floats cooling-off periods for self-custody transfers and DeFi curbs",
+      "link": "https://cryptonews.com/news/japan-fsa-cooling-off-self-custody/",
+      "summary": "Japan's FSA has floated cooling-off periods on transfers from new crypto exchange accounts to self-custody wallets, opening public consultation.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908020,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "New York court orders NovaTech founders to pay $1.3 billion over crypto Ponzi scheme",
+      "link": "https://cryptonews.com/news/novatech-founders-1-3-billion-ponzi-judgment/",
+      "summary": "A New York court ordered NovaTech founders Cynthia and Eddy Petion to pay more than $1.3 billion for a crypto Ponzi scheme that targeted Haitian communities.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908004,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "China finalizes blockchain digital identity rules, effective March 1, 2027",
+      "link": "https://cryptonews.com/news/china-blockchain-identity-regulations-march-2027/",
+      "summary": "China finalized blockchain-based digital identity rules on November 27, 2026, signed by 11 departments including the People's Bank of China and effective March 1, 2027.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795856493,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "How to Claim Bitcoin Hyper Tokens Ahead of BTC Layer 2 Mainnet Debut",
+      "link": "https://cryptonews.com/news/how-to-claim-bitcoin-hyper-tokens-ahead-of-btc-layer-2-mainnet-debut/",
+      "summary": "The crypto markets have shown early signs of stabilization today, even as sentiment sits in extreme fear territory. Bitcoin has climbed back above $61,500 after a 1.9% gain over the past 24 hours, while the total market capitalization has reached $2.11 trillion with a 1.31% advance. The recovery has tracked gains in tech futures and […]",
+      "source": "Cryptonews",
+      "date": "2026-11-27",
+      "date_human": "Nov 27, 2026",
+      "pub_ts": 1795779341,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Swiss Bitcoin ETF: Bitcoin Wasn't the Problem, Institutional Rules Were – BIT CEO",
+      "link": "https://cryptonews.com/news/swiss-bitcoin-etf-bit-ceo-exclusive/",
+      "summary": "Swiss Bitcoin ETF launches with $20M as BIT CEO tells CryptoNews why fund structures could unlock institutional BTC demand.",
+      "source": "Cryptonews",
+      "date": "2026-11-27",
+      "date_human": "Nov 27, 2026",
+      "pub_ts": 1795774548,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "LIVE – Crypto News Today: Why Is Bitcoin Up? Gold and Wall Street Rally Fuel BTC Bounce",
+      "link": "https://cryptonews.com/news/bitcoin-rises-from-grave-black-friday-crypto-news/",
+      "summary": "Bitcoin is clawing its way back this Black Friday as global markets rally, offering crypto a glimmer of hope after weeks of bad news.",
+      "source": "Cryptonews",
+      "date": "2026-11-27",
+      "date_human": "Nov 27, 2026",
+      "pub_ts": 1795763914,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-11-28",
-  "generated_at_utc": "2026-11-28 17:05:08 UTC",
+  "generated_at_utc": "2026-11-28 23:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-11-28T17:05:01.949091+00:00",
+    "collected_at": "2026-11-28T23:05:02.419332+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,11 +24,12 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
-        "within_window": 10,
-        "eligible": 3,
+        "within_24h": 3,
+        "within_window": 8,
+        "eligible": 2,
         "rejected": {
-          "unreviewed_link": 7
+          "unreviewed_link": 6,
+          "older_than_window": 2
         }
       },
       {
@@ -49,12 +50,12 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 1,
-        "within_window": 10,
-        "eligible": 5,
+        "within_window": 6,
+        "eligible": 4,
         "rejected": {
-          "topic_author_or_category": 4,
+          "topic_author_or_category": 1,
           "unreviewed_link": 1,
-          "older_than_window": 10
+          "older_than_window": 14
         }
       },
       {
@@ -180,25 +181,25 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 5,
-      "NewsBTC": 3,
+      "Cryptonews": 4,
+      "NewsBTC": 2,
       "European Central Bank": 1,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
-      "Cryptonews": 5,
-      "NewsBTC": 3,
+      "Cryptonews": 4,
+      "NewsBTC": 2,
       "European Central Bank": 1,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {
-      "Cryptonews": 5,
-      "NewsBTC": 3,
+      "Cryptonews": 4,
+      "NewsBTC": 2,
       "European Central Bank": 1,
       "Bitcoin Optech": 1
     }
   },
-  "count": 10,
+  "count": 8,
   "items": [
     {
       "title": "China finalizes blockchain digital identity rules, effective March 1, 2027",
@@ -292,19 +293,6 @@
       "image_local": null
     },
     {
-      "title": "Monero's Delisting Nightmare Continues: XMR Price Plunges 15%",
-      "link": "https://www.newsbtc.com/news/monero-xmr/monero-xmr-price-crash-kucoin-delisting/",
-      "summary": "Key takeaways Monero fell about 15% on Thursday, from $525.36 to $446.54 per BitInfoCharts, after KuCoin announced it will delist XMR. KuCoin will end all four XMR spot pairs on November 30 at 08:00 UTC; deposits are already suspended and withdrawals stay open until December 31. XMR will also stop being accepted as collateral for VIP loans, so borrowers may need to add other collateral to avoid liquidation. KuCoin is the most active XMR venue (about $62.6 million in 24-hour volume on XMR/USDT per CoinGecko), following MEXC, Binance and Kraken EEA exits. The network does not depend on KuCoin, b",
-      "source": "NewsBTC",
-      "date": "2026-11-26",
-      "date_human": "Nov 26, 2026",
-      "pub_ts": 1795716831,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "LIVE – Crypto News Today: Why Is Bitcoin Up? Gold and Wall Street Rally Fuel BTC Bounce",
       "link": "https://cryptonews.com/news/bitcoin-rises-from-grave-black-friday-crypto-news/",
       "summary": "Bitcoin is clawing its way back this Black Friday as global markets rally, offering crypto a glimmer of hope after weeks of bad news.",
@@ -312,19 +300,6 @@
       "date": "2026-11-27",
       "date_human": "Nov 27, 2026",
       "pub_ts": 1795763914,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "XRP News: Thanksgiving Rally or December 1 Supply Shock?",
-      "link": "https://cryptonews.com/news/xrp-news-thanksgiving-rally-december-1-unlock/",
-      "summary": "XRP heads into Thanksgiving with $1 in sight, as crypto news turns to past holiday rallies and Ripple's December escrow unlock.",
-      "source": "Cryptonews",
-      "date": "2026-11-26",
-      "date_human": "Nov 26, 2026",
-      "pub_ts": 1795718040,
       "image_candidates": [],
       "license_url": null,
       "image": null,
