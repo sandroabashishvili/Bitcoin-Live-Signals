@@ -1,0 +1,315 @@
+{
+  "day_iso": "2026-11-30",
+  "generated_at_utc": "2026-11-30 05:05:07 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-11-30T05:05:01.588956+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 4,
+        "within_window": 7,
+        "eligible": 1,
+        "rejected": {
+          "unreviewed_link": 6,
+          "older_than_window": 3
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 3,
+        "within_window": 9,
+        "eligible": 8,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 50,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 25
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 1,
+          "older_than_window": 14
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "Cryptonews": 8,
+      "NewsBTC": 1
+    },
+    "unique_by_source": {
+      "Cryptonews": 8,
+      "NewsBTC": 1
+    },
+    "selected_by_source": {
+      "Cryptonews": 8,
+      "NewsBTC": 1
+    }
+  },
+  "count": 9,
+  "items": [
+    {
+      "title": "KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31",
+      "link": "https://cryptonews.com/news/kucoin-monero-delisting-nov-2026/",
+      "summary": "KuCoin ends Monero spot trading on Nov. 30, 2026 and closes withdrawals on Dec. 31, the second major XMR delisting this month after MEXC.",
+      "source": "Cryptonews",
+      "date": "2026-11-29",
+      "date_human": "Nov 29, 2026",
+      "pub_ts": 1795980963,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+      "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/",
+      "summary": "Ironflow’s November 29 Hyperliquid map shows $256.74 million in potential short liquidations above a $59,666 reference price, with greater exposure below it.",
+      "source": "NewsBTC",
+      "date": "2026-11-29",
+      "date_human": "Nov 29, 2026",
+      "pub_ts": 1795965197,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Franklin Templeton to add Hyperliquid's HYPE to its crypto index ETF from Dec. 1",
+      "link": "https://cryptonews.com/news/franklin-templeton-ezpz-hype-etf/",
+      "summary": "Franklin Templeton's EZPZ index ETF will hold HYPE as its eighth asset from around December 1, as the token trades near $64, down 31% in a month.",
+      "source": "Cryptonews",
+      "date": "2026-11-29",
+      "date_human": "Nov 29, 2026",
+      "pub_ts": 1795959685,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bank of Japan maps stablecoin links to central bank money",
+      "link": "https://cryptonews.com/news/bank-of-japan-stablecoins-central-bank-money/",
+      "summary": "BoJ Executive Director Kazushige Kamiyama called for stablecoin reserve rules and links to central bank money at an IMF seminar in Tokyo on November 27.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908063,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance co-CEO links $6.3B hack to excessive AI-era permissions as laundering continues",
+      "link": "https://cryptonews.com/news/binance-co-ceo-6-3b-hack-permissions/",
+      "summary": "Binance co-CEO He Yi says overly broad permissions during the exchange's AI rollout may have enabled the $6.3 billion hack; seven employees failed an internal social engineering test.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908049,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
+      "link": "https://cryptonews.com/news/fidelity-chainlink-etf-flnk-third-link-fund/",
+      "summary": "Fidelity filed an S-1 for a spot Chainlink ETF, a market with two incumbents holding about $154 million combined.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908035,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Japan's FSA floats cooling-off periods for self-custody transfers and DeFi curbs",
+      "link": "https://cryptonews.com/news/japan-fsa-cooling-off-self-custody/",
+      "summary": "Japan's FSA has floated cooling-off periods on transfers from new crypto exchange accounts to self-custody wallets, opening public consultation.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908020,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "New York court orders NovaTech founders to pay $1.3 billion over crypto Ponzi scheme",
+      "link": "https://cryptonews.com/news/novatech-founders-1-3-billion-ponzi-judgment/",
+      "summary": "A New York court ordered NovaTech founders Cynthia and Eddy Petion to pay more than $1.3 billion for a crypto Ponzi scheme that targeted Haitian communities.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795908004,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "China finalizes blockchain digital identity rules, effective March 1, 2027",
+      "link": "https://cryptonews.com/news/china-blockchain-identity-regulations-march-2027/",
+      "summary": "China finalized blockchain-based digital identity rules on November 27, 2026, signed by 11 departments including the People's Bank of China and effective March 1, 2027.",
+      "source": "Cryptonews",
+      "date": "2026-11-28",
+      "date_human": "Nov 28, 2026",
+      "pub_ts": 1795856493,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
