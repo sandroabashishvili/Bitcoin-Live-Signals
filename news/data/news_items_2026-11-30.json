@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-11-30",
-  "generated_at_utc": "2026-11-30 17:05:09 UTC",
+  "generated_at_utc": "2026-11-30 23:05:06 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-11-30T17:05:01.901391+00:00",
+    "collected_at": "2026-11-30T23:05:00.721923+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 9,
         "within_window": 10,
         "eligible": 5,
         "rejected": {
@@ -48,7 +48,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
+        "within_24h": 1,
         "within_window": 9,
         "eligible": 7,
         "rejected": {

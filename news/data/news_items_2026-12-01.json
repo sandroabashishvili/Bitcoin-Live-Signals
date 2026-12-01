@@ -1,0 +1,262 @@
+{
+  "day_iso": "2026-12-01",
+  "generated_at_utc": "2026-12-01 05:05:06 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-01T05:05:00.551762+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 10,
+        "within_window": 10,
+        "eligible": 3,
+        "rejected": {
+          "unreviewed_link": 7
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 1,
+        "within_window": 4,
+        "eligible": 2,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 16
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 50,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 25
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 2,
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 3,
+      "Cryptonews": 2
+    },
+    "unique_by_source": {
+      "NewsBTC": 3,
+      "Cryptonews": 2
+    },
+    "selected_by_source": {
+      "NewsBTC": 3,
+      "Cryptonews": 2
+    }
+  },
+  "count": 5,
+  "items": [
+    {
+      "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
+      "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-whale-121-million-shorts/",
+      "summary": "Key takeaways A Hyperliquid whale closed BTC shorts worth a reported $55.7 million and $65.7 million, five hours and eight minutes apart. Between the closures, the account opened and increased a new short by roughly $64.8 million in reported notional changes. The latest closure was recorded at 02:15 UTC on December 1, at a Bitcoin mark price of $59,721. The address’s November 30-day PnL was positive $3.1 million, excluding subaccounts. Short positions represented 67.5% of the value of the 19 fully visible BTC positions in the later ranking. A Bitcoin whale on Hyperliquid closed a $65.7 million",
+      "source": "NewsBTC",
+      "date": "2026-12-01",
+      "date_human": "Dec 1, 2026",
+      "pub_ts": 1796094580,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31",
+      "link": "https://cryptonews.com/news/kucoin-monero-delisting-nov-2026/",
+      "summary": "KuCoin ends Monero spot trading on Nov. 30, 2026 and closes withdrawals on Dec. 31, the second major XMR delisting this month after MEXC.",
+      "source": "Cryptonews",
+      "date": "2026-11-29",
+      "date_human": "Nov 29, 2026",
+      "pub_ts": 1795980963,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Price Pool",
+      "link": "https://www.newsbtc.com/news/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500000-price-pool/",
+      "summary": "APIA, Samoa, November 30, 2026 — Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted service to over 10 million global users, the platform is combining a celebration of community loyalty with a transformative leap into intelligent finance. This milestone transitions artificial intelligence from an internal technological foundation into an interactive, full-lifecycle trading workspace, while celebrating seven years of operational resilience ",
+      "source": "NewsBTC",
+      "date": "2026-11-30",
+      "date_human": "Nov 30, 2026",
+      "pub_ts": 1796033276,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Franklin Templeton to add Hyperliquid's HYPE to its crypto index ETF from Dec. 1",
+      "link": "https://cryptonews.com/news/franklin-templeton-ezpz-hype-etf/",
+      "summary": "Franklin Templeton's EZPZ index ETF will hold HYPE as its eighth asset from around December 1, as the token trades near $64, down 31% in a month.",
+      "source": "Cryptonews",
+      "date": "2026-11-29",
+      "date_human": "Nov 29, 2026",
+      "pub_ts": 1795959685,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "BitDelta Introduces a New Brand Identity Built Around “Trade Without Compromise”",
+      "link": "https://www.newsbtc.com/news/bitdelta-introduces-a-new-brand-identity-built-around-trade-without-compromise/",
+      "summary": "Panama – BitDelta unveiled its new brand identity, marking the next chapter in the company’s evolution and setting a clear direction for its future: building a trading experience that brings together access, performance, usability and trust. The new identity reflects a broader shift in how BitDelta sees its role in the market. As digital assets and financial technology continue to evolve, traders need more than access to markets. They need platforms that are intuitive to use, built around their needs and designed to keep pace with a changing trading landscape. BitDelta’s new brand brings this ",
+      "source": "NewsBTC",
+      "date": "2026-11-30",
+      "date_human": "Nov 30, 2026",
+      "pub_ts": 1796033108,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
