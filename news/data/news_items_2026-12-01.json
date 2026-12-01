@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-01",
-  "generated_at_utc": "2026-12-01 05:05:06 UTC",
+  "generated_at_utc": "2026-12-01 11:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-01T05:05:00.551762+00:00",
+    "collected_at": "2026-12-01T11:05:02.543314+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -26,9 +26,9 @@
         "entries": 10,
         "within_24h": 10,
         "within_window": 10,
-        "eligible": 3,
+        "eligible": 1,
         "rejected": {
-          "unreviewed_link": 7
+          "unreviewed_link": 9
         }
       },
       {
@@ -49,11 +49,11 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 1,
-        "within_window": 4,
+        "within_window": 5,
         "eligible": 2,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 16
+          "topic_author_or_category": 3,
+          "older_than_window": 15
         }
       },
       {
@@ -98,11 +98,11 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 2,
-        "within_window": 2,
+        "within_window": 3,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 2,
-          "older_than_window": 13
+          "unreviewed_link": 3,
+          "older_than_window": 12
         }
       },
       {
@@ -179,19 +179,19 @@
       }
     ],
     "eligible_by_source": {
-      "NewsBTC": 3,
+      "NewsBTC": 1,
       "Cryptonews": 2
     },
     "unique_by_source": {
-      "NewsBTC": 3,
+      "NewsBTC": 1,
       "Cryptonews": 2
     },
     "selected_by_source": {
-      "NewsBTC": 3,
+      "NewsBTC": 1,
       "Cryptonews": 2
     }
   },
-  "count": 5,
+  "count": 3,
   "items": [
     {
       "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
@@ -220,19 +220,6 @@
       "image_local": null
     },
     {
-      "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Price Pool",
-      "link": "https://www.newsbtc.com/news/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500000-price-pool/",
-      "summary": "APIA, Samoa, November 30, 2026 — Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted service to over 10 million global users, the platform is combining a celebration of community loyalty with a transformative leap into intelligent finance. This milestone transitions artificial intelligence from an internal technological foundation into an interactive, full-lifecycle trading workspace, while celebrating seven years of operational resilience ",
-      "source": "NewsBTC",
-      "date": "2026-11-30",
-      "date_human": "Nov 30, 2026",
-      "pub_ts": 1796033276,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "Franklin Templeton to add Hyperliquid's HYPE to its crypto index ETF from Dec. 1",
       "link": "https://cryptonews.com/news/franklin-templeton-ezpz-hype-etf/",
       "summary": "Franklin Templeton's EZPZ index ETF will hold HYPE as its eighth asset from around December 1, as the token trades near $64, down 31% in a month.",
@@ -240,19 +227,6 @@
       "date": "2026-11-29",
       "date_human": "Nov 29, 2026",
       "pub_ts": 1795959685,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "BitDelta Introduces a New Brand Identity Built Around “Trade Without Compromise”",
-      "link": "https://www.newsbtc.com/news/bitdelta-introduces-a-new-brand-identity-built-around-trade-without-compromise/",
-      "summary": "Panama – BitDelta unveiled its new brand identity, marking the next chapter in the company’s evolution and setting a clear direction for its future: building a trading experience that brings together access, performance, usability and trust. The new identity reflects a broader shift in how BitDelta sees its role in the market. As digital assets and financial technology continue to evolve, traders need more than access to markets. They need platforms that are intuitive to use, built around their needs and designed to keep pace with a changing trading landscape. BitDelta’s new brand brings this ",
-      "source": "NewsBTC",
-      "date": "2026-11-30",
-      "date_human": "Nov 30, 2026",
-      "pub_ts": 1796033108,
       "image_candidates": [],
       "license_url": null,
       "image": null,
