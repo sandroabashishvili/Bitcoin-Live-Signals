@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-02",
-  "generated_at_utc": "2026-12-02 11:05:08 UTC",
+  "generated_at_utc": "2026-12-02 17:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-02T11:05:02.020226+00:00",
+    "collected_at": "2026-12-02T17:05:02.119847+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 7,
+        "within_24h": 8,
         "within_window": 10,
         "eligible": 0,
         "rejected": {
@@ -36,11 +36,12 @@
         "url": "https://www.nist.gov/news-events/news/rss.xml",
         "status": "ok",
         "entries": 40,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 40
+          "topic_author_or_category": 1,
+          "older_than_window": 39
         }
       },
       {
@@ -48,12 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
-        "within_window": 4,
+        "within_24h": 4,
+        "within_window": 5,
         "eligible": 3,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 16
+          "topic_author_or_category": 2,
+          "older_than_window": 15
         }
       },
       {
@@ -72,10 +73,10 @@
         "source": "U.S. Bureau of Economic Analysis",
         "url": "https://apps.bea.gov/rss/rss.xml",
         "status": "ok",
-        "entries": 50,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "entries": 51,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
           "older_than_window": 50
         }
@@ -98,12 +99,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
-        "within_window": 4,
+        "within_24h": 4,
+        "within_window": 5,
         "eligible": 1,
         "rejected": {
-          "unreviewed_link": 3,
-          "older_than_window": 11
+          "unreviewed_link": 4,
+          "older_than_window": 10
         }
       },
       {
@@ -159,7 +160,7 @@
         "url": "https://www.bls.gov/feed/jolts.rss",
         "status": "ok",
         "entries": 12,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 1,
         "rejected": {
@@ -180,26 +181,42 @@
       }
     ],
     "eligible_by_source": {
+      "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
       "Cryptonews": 3,
       "Federal Reserve Board": 1,
       "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
+      "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
       "Cryptonews": 3,
       "Federal Reserve Board": 1,
       "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
+      "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
       "Cryptonews": 3,
       "Federal Reserve Board": 1,
       "U.S. Bureau of Labor Statistics": 1
     }
   },
-  "count": 6,
+  "count": 7,
   "items": [
+    {
+      "title": "GDP by County and Personal Income by County, 2025",
+      "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796218200,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "ECB publishes new digital euro progress report",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
