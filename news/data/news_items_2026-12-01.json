@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-01",
-  "generated_at_utc": "2026-12-01 17:05:07 UTC",
+  "generated_at_utc": "2026-12-01 23:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-01T17:05:01.794022+00:00",
+    "collected_at": "2026-12-01T23:05:01.732182+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 9,
+        "within_24h": 8,
         "within_window": 10,
         "eligible": 1,
         "rejected": {
@@ -48,12 +48,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 1,
-        "within_window": 4,
+        "within_24h": 2,
+        "within_window": 3,
         "eligible": 1,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 16
+          "topic_author_or_category": 2,
+          "older_than_window": 17
         }
       },
       {
@@ -85,11 +85,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 25
+          "topic_author_or_category": 1,
+          "older_than_window": 24
         }
       },
       {
@@ -170,32 +171,61 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 20
+          "older_than_window": 19
         }
       }
     ],
     "eligible_by_source": {
+      "Federal Reserve Board": 1,
+      "Cryptonews": 1,
       "U.S. Bureau of Labor Statistics": 1,
-      "NewsBTC": 1,
-      "Cryptonews": 1
+      "NewsBTC": 1
     },
     "unique_by_source": {
+      "Federal Reserve Board": 1,
+      "Cryptonews": 1,
       "U.S. Bureau of Labor Statistics": 1,
-      "NewsBTC": 1,
-      "Cryptonews": 1
+      "NewsBTC": 1
     },
     "selected_by_source": {
+      "Federal Reserve Board": 1,
+      "Cryptonews": 1,
       "U.S. Bureau of Labor Statistics": 1,
-      "NewsBTC": 1,
-      "Cryptonews": 1
+      "NewsBTC": 1
     }
   },
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve's instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "Federal Reserve Board",
+      "date": "2026-12-01",
+      "date_human": "Dec 1, 2026",
+      "pub_ts": 1796158800,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
+      "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
+      "summary": "Ripple and other validators withdrew their votes on Tuesday after a final formal verification round found issues, cancelling the Dec. 9 and Dec. 11 activation dates.",
+      "source": "Cryptonews",
+      "date": "2026-12-01",
+      "date_human": "Dec 1, 2026",
+      "pub_ts": 1796157414,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "October job openings, hires, and total separations change little",
       "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
@@ -217,19 +247,6 @@
       "date": "2026-12-01",
       "date_human": "Dec 1, 2026",
       "pub_ts": 1796094580,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31",
-      "link": "https://cryptonews.com/news/kucoin-monero-delisting-nov-2026/",
-      "summary": "KuCoin ends Monero spot trading on Nov. 30, 2026 and closes withdrawals on Dec. 31, the second major XMR delisting this month after MEXC.",
-      "source": "Cryptonews",
-      "date": "2026-11-29",
-      "date_human": "Nov 29, 2026",
-      "pub_ts": 1795980963,
       "image_candidates": [],
       "license_url": null,
       "image": null,
