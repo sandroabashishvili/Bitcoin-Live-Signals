@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-02",
-  "generated_at_utc": "2026-12-02 05:05:07 UTC",
+  "generated_at_utc": "2026-12-02 11:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-02T05:05:02.236762+00:00",
+    "collected_at": "2026-12-02T11:05:02.020226+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -26,9 +26,9 @@
         "entries": 10,
         "within_24h": 7,
         "within_window": 10,
-        "eligible": 1,
+        "eligible": 0,
         "rejected": {
-          "unreviewed_link": 9
+          "unreviewed_link": 10
         }
       },
       {
@@ -48,12 +48,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 2,
-        "within_window": 3,
-        "eligible": 1,
+        "within_24h": 3,
+        "within_window": 4,
+        "eligible": 3,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 17
+          "topic_author_or_category": 1,
+          "older_than_window": 16
         }
       },
       {
@@ -98,12 +98,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 1,
-        "within_window": 3,
-        "eligible": 0,
+        "within_24h": 2,
+        "within_window": 4,
+        "eligible": 1,
         "rejected": {
           "unreviewed_link": 3,
-          "older_than_window": 12
+          "older_than_window": 11
         }
       },
       {
@@ -180,26 +180,52 @@
       }
     ],
     "eligible_by_source": {
+      "European Central Bank": 1,
+      "Cryptonews": 3,
       "Federal Reserve Board": 1,
-      "Cryptonews": 1,
-      "U.S. Bureau of Labor Statistics": 1,
-      "NewsBTC": 1
+      "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
+      "European Central Bank": 1,
+      "Cryptonews": 3,
       "Federal Reserve Board": 1,
-      "Cryptonews": 1,
-      "U.S. Bureau of Labor Statistics": 1,
-      "NewsBTC": 1
+      "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
+      "European Central Bank": 1,
+      "Cryptonews": 3,
       "Federal Reserve Board": 1,
-      "Cryptonews": 1,
-      "U.S. Bureau of Labor Statistics": 1,
-      "NewsBTC": 1
+      "U.S. Bureau of Labor Statistics": 1
     }
   },
-  "count": 4,
+  "count": 6,
   "items": [
+    {
+      "title": "ECB publishes new digital euro progress report",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "summary": "ECB publishes new digital euro progress report",
+      "source": "European Central Bank",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796202000,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
+      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
+      "summary": "The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796201196,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve's instant payments infrastructure",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -208,19 +234,6 @@
       "date": "2026-12-01",
       "date_human": "Dec 1, 2026",
       "pub_ts": 1796158800,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
-      "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
-      "summary": "Ripple and other validators withdrew their votes on Tuesday after a final formal verification round found issues, cancelling the Dec. 9 and Dec. 11 activation dates.",
-      "source": "Cryptonews",
-      "date": "2026-12-01",
-      "date_human": "Dec 1, 2026",
-      "pub_ts": 1796157414,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -240,13 +253,26 @@
       "image_local": null
     },
     {
-      "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
-      "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-whale-121-million-shorts/",
-      "summary": "Key takeaways A Hyperliquid whale closed BTC shorts worth a reported $55.7 million and $65.7 million, five hours and eight minutes apart. Between the closures, the account opened and increased a new short by roughly $64.8 million in reported notional changes. The latest closure was recorded at 02:15 UTC on December 1, at a Bitcoin mark price of $59,721. The address’s November 30-day PnL was positive $3.1 million, excluding subaccounts. Short positions represented 67.5% of the value of the 19 fully visible BTC positions in the later ranking. A Bitcoin whale on Hyperliquid closed a $65.7 million",
-      "source": "NewsBTC",
+      "title": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
+      "link": "https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/",
+      "summary": "The CFTC named Coinbase, Circle Internet Group, Kalshi, Backpack and Goldman Sachs for its Dec. 15 roundtable on moving derivatives markets to 24/7 trading.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796201055,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
+      "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
+      "summary": "Ripple and other validators withdrew their votes on Tuesday after a final formal verification round found issues, cancelling the Dec. 9 and Dec. 11 activation dates.",
+      "source": "Cryptonews",
       "date": "2026-12-01",
       "date_human": "Dec 1, 2026",
-      "pub_ts": 1796094580,
+      "pub_ts": 1796157414,
       "image_candidates": [],
       "license_url": null,
       "image": null,
