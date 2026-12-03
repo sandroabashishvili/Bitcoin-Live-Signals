@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-03",
-  "generated_at_utc": "2026-12-03 11:05:09 UTC",
+  "generated_at_utc": "2026-12-03 17:05:10 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-03T11:05:03.466906+00:00",
+    "collected_at": "2026-12-03T17:05:04.513760+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -28,7 +28,8 @@
         "within_window": 10,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 10
+          "title_filter": 1,
+          "unreviewed_link": 9
         }
       },
       {
@@ -36,7 +37,7 @@
         "url": "https://www.nist.gov/news-events/news/rss.xml",
         "status": "ok",
         "entries": 40,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 0,
         "rejected": {
@@ -49,12 +50,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 7,
-        "eligible": 5,
+        "within_24h": 5,
+        "within_window": 9,
+        "eligible": 6,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 13
+          "topic_author_or_category": 3,
+          "older_than_window": 11
         }
       },
       {
@@ -74,7 +75,7 @@
         "url": "https://apps.bea.gov/rss/rss.xml",
         "status": "ok",
         "entries": 51,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 1,
         "rejected": {
@@ -99,7 +100,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 3,
+        "within_24h": 1,
         "within_window": 5,
         "eligible": 1,
         "rejected": {
@@ -161,10 +162,10 @@
         "status": "ok",
         "entries": 12,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 11
+          "older_than_window": 12
         }
       },
       {
@@ -181,37 +182,34 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 5,
+      "Cryptonews": 6,
       "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
-      "Federal Reserve Board": 1,
-      "U.S. Bureau of Labor Statistics": 1
+      "Federal Reserve Board": 1
     },
     "unique_by_source": {
-      "Cryptonews": 5,
+      "Cryptonews": 6,
       "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
-      "Federal Reserve Board": 1,
-      "U.S. Bureau of Labor Statistics": 1
+      "Federal Reserve Board": 1
     },
     "selected_by_source": {
-      "Cryptonews": 5,
+      "Cryptonews": 6,
       "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
-      "Federal Reserve Board": 1,
-      "U.S. Bureau of Labor Statistics": 1
+      "Federal Reserve Board": 1
     }
   },
   "count": 9,
   "items": [
     {
-      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
-      "link": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/",
-      "summary": "American Bitcoin will receive up to $460 million from Hut 8 to exit four mining sites, keeping its ~28.1 EH/s fleet while ending its exclusivity deal.",
+      "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
+      "link": "https://cryptonews.com/news/fdic-hill-stablecoin-deposit-insurance-fund/",
+      "summary": "FDIC Chairman Travis Hill told the House Financial Services Committee the Deposit Insurance Fund should not cover the failure of an uninsured stablecoin-issuing bank.",
       "source": "Cryptonews",
       "date": "2026-12-03",
       "date_human": "Dec 3, 2026",
-      "pub_ts": 1796285530,
+      "pub_ts": 1796306745,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -257,13 +255,13 @@
       "image_local": null
     },
     {
-      "title": "October job openings, hires, and total separations change little",
-      "link": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
-      "summary": "The number of job openings was little changed at 7.7 million in October. Hires and total separations changed little at 5.4 million and 5.2 million, respectively.",
-      "source": "U.S. Bureau of Labor Statistics",
-      "date": "2026-12-01",
-      "date_human": "Dec 1, 2026",
-      "pub_ts": 1796134831,
+      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
+      "link": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/",
+      "summary": "American Bitcoin will receive up to $460 million from Hut 8 to exit four mining sites, keeping its ~28.1 EH/s fleet while ending its exclusivity deal.",
+      "source": "Cryptonews",
+      "date": "2026-12-03",
+      "date_human": "Dec 3, 2026",
+      "pub_ts": 1796285530,
       "image_candidates": [],
       "license_url": null,
       "image": null,
