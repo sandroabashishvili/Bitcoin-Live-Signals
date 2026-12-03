@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-02",
-  "generated_at_utc": "2026-12-02 17:05:08 UTC",
+  "generated_at_utc": "2026-12-02 23:05:08 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-02T17:05:02.119847+00:00",
+    "collected_at": "2026-12-02T23:05:02.546957+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 9,
         "within_window": 10,
         "eligible": 0,
         "rejected": {
@@ -49,12 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 5,
-        "eligible": 3,
+        "within_24h": 5,
+        "within_window": 7,
+        "eligible": 4,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 15
+          "topic_author_or_category": 3,
+          "older_than_window": 13
         }
       },
       {
@@ -87,11 +87,11 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 1,
-        "within_window": 1,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 24
+          "topic_author_or_category": 2,
+          "older_than_window": 23
         }
       },
       {
@@ -99,12 +99,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 4,
-        "within_window": 5,
+        "within_24h": 5,
+        "within_window": 6,
         "eligible": 1,
         "rejected": {
-          "unreviewed_link": 4,
-          "older_than_window": 10
+          "unreviewed_link": 5,
+          "older_than_window": 9
         }
       },
       {
@@ -172,7 +172,7 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 1,
         "rejected": {
@@ -181,29 +181,42 @@
       }
     ],
     "eligible_by_source": {
+      "Cryptonews": 4,
       "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
-      "Cryptonews": 3,
       "Federal Reserve Board": 1,
       "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
+      "Cryptonews": 4,
       "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
-      "Cryptonews": 3,
       "Federal Reserve Board": 1,
       "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
+      "Cryptonews": 4,
       "U.S. Bureau of Economic Analysis": 1,
       "European Central Bank": 1,
-      "Cryptonews": 3,
       "Federal Reserve Board": 1,
       "U.S. Bureau of Labor Statistics": 1
     }
   },
-  "count": 7,
+  "count": 8,
   "items": [
+    {
+      "title": "House bill would ban president, Congress, justices from prediction markets, $50,000 fines",
+      "link": "https://cryptonews.com/news/protect-our-democracy-act-prediction-markets/",
+      "summary": "Representatives Jason Crow and Mike Levin announced a bill banning the president, Congress and Supreme Court justices from prediction market trading, with fines up to $50,000 per bet.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796249548,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "GDP by County and Personal Income by County, 2025",
       "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
@@ -231,19 +244,6 @@
       "image_local": null
     },
     {
-      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
-      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
-      "summary": "The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.",
-      "source": "Cryptonews",
-      "date": "2026-12-02",
-      "date_human": "Dec 2, 2026",
-      "pub_ts": 1796201196,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve's instant payments infrastructure",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -264,6 +264,19 @@
       "date": "2026-12-01",
       "date_human": "Dec 1, 2026",
       "pub_ts": 1796134831,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
+      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
+      "summary": "The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796201196,
       "image_candidates": [],
       "license_url": null,
       "image": null,
