@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-03",
-  "generated_at_utc": "2026-12-03 17:05:10 UTC",
+  "generated_at_utc": "2026-12-03 23:05:09 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-03T17:05:04.513760+00:00",
+    "collected_at": "2026-12-03T23:05:03.902513+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 7,
         "within_window": 10,
         "eligible": 0,
         "rejected": {
@@ -50,12 +50,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 5,
-        "within_window": 9,
-        "eligible": 6,
+        "within_24h": 3,
+        "within_window": 8,
+        "eligible": 5,
         "rejected": {
           "topic_author_or_category": 3,
-          "older_than_window": 11
+          "older_than_window": 12
         }
       },
       {
@@ -87,12 +87,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 1,
-        "within_window": 2,
+        "within_24h": 0,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 23
+          "topic_author_or_category": 1,
+          "older_than_window": 24
         }
       },
       {
@@ -100,7 +100,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 5,
         "eligible": 1,
         "rejected": {
@@ -174,33 +174,30 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 19
+          "older_than_window": 20
         }
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 6,
+      "Cryptonews": 5,
       "U.S. Bureau of Economic Analysis": 1,
-      "European Central Bank": 1,
-      "Federal Reserve Board": 1
+      "European Central Bank": 1
     },
     "unique_by_source": {
-      "Cryptonews": 6,
+      "Cryptonews": 5,
       "U.S. Bureau of Economic Analysis": 1,
-      "European Central Bank": 1,
-      "Federal Reserve Board": 1
+      "European Central Bank": 1
     },
     "selected_by_source": {
-      "Cryptonews": 6,
+      "Cryptonews": 5,
       "U.S. Bureau of Economic Analysis": 1,
-      "European Central Bank": 1,
-      "Federal Reserve Board": 1
+      "European Central Bank": 1
     }
   },
-  "count": 9,
+  "count": 7,
   "items": [
     {
       "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
@@ -236,19 +233,6 @@
       "date": "2026-12-02",
       "date_human": "Dec 2, 2026",
       "pub_ts": 1796202000,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve's instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve Board",
-      "date": "2026-12-01",
-      "date_human": "Dec 1, 2026",
-      "pub_ts": 1796158800,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -301,19 +285,6 @@
       "date": "2026-12-02",
       "date_human": "Dec 2, 2026",
       "pub_ts": 1796201055,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
-      "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
-      "summary": "Ripple and other validators withdrew their votes on Tuesday after a final formal verification round found issues, cancelling the Dec. 9 and Dec. 11 activation dates.",
-      "source": "Cryptonews",
-      "date": "2026-12-01",
-      "date_human": "Dec 1, 2026",
-      "pub_ts": 1796157414,
       "image_candidates": [],
       "license_url": null,
       "image": null,

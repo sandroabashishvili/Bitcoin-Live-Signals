@@ -1,0 +1,294 @@
+{
+  "day_iso": "2026-12-04",
+  "generated_at_utc": "2026-12-04 05:05:10 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-04T05:05:04.884695+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 6,
+        "within_window": 10,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 9,
+          "title_filter": 1
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 39
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 3,
+        "within_window": 8,
+        "eligible": 5,
+        "rejected": {
+          "topic_author_or_category": 3,
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 24
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 5,
+        "eligible": 1,
+        "rejected": {
+          "unreviewed_link": 4,
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "Cryptonews": 5,
+      "U.S. Bureau of Economic Analysis": 1,
+      "European Central Bank": 1
+    },
+    "unique_by_source": {
+      "Cryptonews": 5,
+      "U.S. Bureau of Economic Analysis": 1,
+      "European Central Bank": 1
+    },
+    "selected_by_source": {
+      "Cryptonews": 5,
+      "U.S. Bureau of Economic Analysis": 1,
+      "European Central Bank": 1
+    }
+  },
+  "count": 7,
+  "items": [
+    {
+      "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
+      "link": "https://cryptonews.com/news/fdic-hill-stablecoin-deposit-insurance-fund/",
+      "summary": "FDIC Chairman Travis Hill told the House Financial Services Committee the Deposit Insurance Fund should not cover the failure of an uninsured stablecoin-issuing bank.",
+      "source": "Cryptonews",
+      "date": "2026-12-03",
+      "date_human": "Dec 3, 2026",
+      "pub_ts": 1796306745,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "GDP by County and Personal Income by County, 2025",
+      "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796218200,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "ECB publishes new digital euro progress report",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "summary": "ECB publishes new digital euro progress report",
+      "source": "European Central Bank",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796202000,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
+      "link": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/",
+      "summary": "American Bitcoin will receive up to $460 million from Hut 8 to exit four mining sites, keeping its ~28.1 EH/s fleet while ending its exclusivity deal.",
+      "source": "Cryptonews",
+      "date": "2026-12-03",
+      "date_human": "Dec 3, 2026",
+      "pub_ts": 1796285530,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "House bill would ban president, Congress, justices from prediction markets, $50,000 fines",
+      "link": "https://cryptonews.com/news/protect-our-democracy-act-prediction-markets/",
+      "summary": "Representatives Jason Crow and Mike Levin announced a bill banning the president, Congress and Supreme Court justices from prediction market trading, with fines up to $50,000 per bet.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796249548,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
+      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
+      "summary": "The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796201196,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
+      "link": "https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/",
+      "summary": "The CFTC named Coinbase, Circle Internet Group, Kalshi, Backpack and Goldman Sachs for its Dec. 15 roundtable on moving derivatives markets to 24/7 trading.",
+      "source": "Cryptonews",
+      "date": "2026-12-02",
+      "date_human": "Dec 2, 2026",
+      "pub_ts": 1796201055,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
