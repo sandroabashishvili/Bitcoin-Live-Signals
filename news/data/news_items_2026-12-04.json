@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-04",
-  "generated_at_utc": "2026-12-04 05:05:10 UTC",
+  "generated_at_utc": "2026-12-04 11:05:07 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-04T05:05:04.884695+00:00",
+    "collected_at": "2026-12-04T11:05:03.611843+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -50,12 +50,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
-        "within_window": 8,
+        "within_24h": 5,
+        "within_window": 9,
         "eligible": 5,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 12
+          "topic_author_or_category": 4,
+          "older_than_window": 11
         }
       },
       {
@@ -100,12 +100,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 0,
-        "within_window": 5,
-        "eligible": 1,
+        "within_24h": 1,
+        "within_window": 4,
+        "eligible": 0,
         "rejected": {
           "unreviewed_link": 4,
-          "older_than_window": 10
+          "older_than_window": 11
         }
       },
       {
@@ -183,30 +183,27 @@
     ],
     "eligible_by_source": {
       "Cryptonews": 5,
-      "U.S. Bureau of Economic Analysis": 1,
-      "European Central Bank": 1
+      "U.S. Bureau of Economic Analysis": 1
     },
     "unique_by_source": {
       "Cryptonews": 5,
-      "U.S. Bureau of Economic Analysis": 1,
-      "European Central Bank": 1
+      "U.S. Bureau of Economic Analysis": 1
     },
     "selected_by_source": {
       "Cryptonews": 5,
-      "U.S. Bureau of Economic Analysis": 1,
-      "European Central Bank": 1
+      "U.S. Bureau of Economic Analysis": 1
     }
   },
-  "count": 7,
+  "count": 6,
   "items": [
     {
-      "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
-      "link": "https://cryptonews.com/news/fdic-hill-stablecoin-deposit-insurance-fund/",
-      "summary": "FDIC Chairman Travis Hill told the House Financial Services Committee the Deposit Insurance Fund should not cover the failure of an uninsured stablecoin-issuing bank.",
+      "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
+      "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
+      "summary": "The House voted 249-176 to send Trump a bill making bitcoin miners and AI data centers pay their own grid power costs.",
       "source": "Cryptonews",
-      "date": "2026-12-03",
-      "date_human": "Dec 3, 2026",
-      "pub_ts": 1796306745,
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796371829,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -226,13 +223,26 @@
       "image_local": null
     },
     {
-      "title": "ECB publishes new digital euro progress report",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "summary": "ECB publishes new digital euro progress report",
-      "source": "European Central Bank",
-      "date": "2026-12-02",
-      "date_human": "Dec 2, 2026",
-      "pub_ts": 1796202000,
+      "title": "Binance Claws Back $27.8M in Stolen USD1 From $6.3B Hack as Stablecoin Bleeds $331M",
+      "link": "https://cryptonews.com/news/binance-usd1-recovery-331m-redemptions/",
+      "summary": "Binance confirmed it received 27.82 million USD1 recovered from its $6.3 billion hack, as the Trump-linked stablecoin saw $331 million redeemed in two days.",
+      "source": "Cryptonews",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796371771,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
+      "link": "https://cryptonews.com/news/fdic-hill-stablecoin-deposit-insurance-fund/",
+      "summary": "FDIC Chairman Travis Hill told the House Financial Services Committee the Deposit Insurance Fund should not cover the failure of an uninsured stablecoin-issuing bank.",
+      "source": "Cryptonews",
+      "date": "2026-12-03",
+      "date_human": "Dec 3, 2026",
+      "pub_ts": 1796306745,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -259,32 +269,6 @@
       "date": "2026-12-02",
       "date_human": "Dec 2, 2026",
       "pub_ts": 1796249548,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
-      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
-      "summary": "The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.",
-      "source": "Cryptonews",
-      "date": "2026-12-02",
-      "date_human": "Dec 2, 2026",
-      "pub_ts": 1796201196,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
-      "link": "https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/",
-      "summary": "The CFTC named Coinbase, Circle Internet Group, Kalshi, Backpack and Goldman Sachs for its Dec. 15 roundtable on moving derivatives markets to 24/7 trading.",
-      "source": "Cryptonews",
-      "date": "2026-12-02",
-      "date_human": "Dec 2, 2026",
-      "pub_ts": 1796201055,
       "image_candidates": [],
       "license_url": null,
       "image": null,
