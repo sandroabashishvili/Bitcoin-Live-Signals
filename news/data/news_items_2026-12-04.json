@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-04",
-  "generated_at_utc": "2026-12-04 11:05:07 UTC",
+  "generated_at_utc": "2026-12-04 17:05:09 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-04T11:05:03.611843+00:00",
+    "collected_at": "2026-12-04T17:05:05.514622+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
+        "within_24h": 5,
         "within_window": 10,
         "eligible": 0,
         "rejected": {
@@ -38,11 +38,10 @@
         "status": "ok",
         "entries": 40,
         "within_24h": 0,
-        "within_window": 1,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 39
+          "older_than_window": 40
         }
       },
       {
@@ -50,7 +49,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 5,
+        "within_24h": 4,
         "within_window": 9,
         "eligible": 5,
         "rejected": {
@@ -76,10 +75,10 @@
         "status": "ok",
         "entries": 51,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 50
+          "older_than_window": 51
         }
       },
       {
@@ -87,12 +86,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 0,
-        "within_window": 1,
+        "within_24h": 2,
+        "within_window": 3,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 24
+          "topic_author_or_category": 3,
+          "older_than_window": 22
         }
       },
       {
@@ -100,12 +99,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 1,
-        "within_window": 4,
+        "within_24h": 2,
+        "within_window": 3,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 4,
-          "older_than_window": 11
+          "unreviewed_link": 3,
+          "older_than_window": 12
         }
       },
       {
@@ -113,11 +112,11 @@
         "url": "https://bitcoinops.org/feed.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 10
+          "older_than_window": 9
         }
       },
       {
@@ -149,11 +148,11 @@
         "url": "https://www.bls.gov/feed/empsit.rss",
         "status": "ok",
         "entries": 12,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 12
+          "older_than_window": 11
         }
       },
       {
@@ -182,20 +181,36 @@
       }
     ],
     "eligible_by_source": {
+      "U.S. Bureau of Labor Statistics": 1,
       "Cryptonews": 5,
-      "U.S. Bureau of Economic Analysis": 1
+      "Bitcoin Optech": 1
     },
     "unique_by_source": {
+      "U.S. Bureau of Labor Statistics": 1,
       "Cryptonews": 5,
-      "U.S. Bureau of Economic Analysis": 1
+      "Bitcoin Optech": 1
     },
     "selected_by_source": {
+      "U.S. Bureau of Labor Statistics": 1,
       "Cryptonews": 5,
-      "U.S. Bureau of Economic Analysis": 1
+      "Bitcoin Optech": 1
     }
   },
-  "count": 6,
+  "count": 7,
   "items": [
+    {
+      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "summary": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796389055,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
       "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
@@ -210,15 +225,15 @@
       "image_local": null
     },
     {
-      "title": "GDP by County and Personal Income by County, 2025",
-      "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
-      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS.",
-      "source": "U.S. Bureau of Economic Analysis",
-      "date": "2026-12-02",
-      "date_human": "Dec 2, 2026",
-      "pub_ts": 1796218200,
+      "title": "Bitcoin Optech Newsletter #434",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
+      "summary": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
+      "source": "Bitcoin Optech",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796342400,
       "image_candidates": [],
-      "license_url": null,
+      "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
       "image": null,
       "image_local": null
     },
