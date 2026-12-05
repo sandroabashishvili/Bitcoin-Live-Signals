@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-05",
-  "generated_at_utc": "2026-12-05 05:05:08 UTC",
+  "generated_at_utc": "2026-12-05 11:05:13 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-05T05:05:01.981370+00:00",
+    "collected_at": "2026-12-05T11:05:02.465017+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,13 +24,13 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 3,
-        "within_window": 9,
+        "within_24h": 1,
+        "within_window": 7,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 8,
+          "unreviewed_link": 6,
           "title_filter": 1,
-          "older_than_window": 1
+          "older_than_window": 3
         }
       },
       {
@@ -50,13 +50,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 6,
-        "within_window": 9,
+        "within_24h": 5,
+        "within_window": 10,
         "eligible": 4,
         "rejected": {
+          "topic_author_or_category": 5,
           "unreviewed_link": 1,
-          "topic_author_or_category": 4,
-          "older_than_window": 11
+          "older_than_window": 10
         }
       },
       {
@@ -101,7 +101,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
+        "within_24h": 1,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -184,23 +184,36 @@
       }
     ],
     "eligible_by_source": {
-      "U.S. Bureau of Labor Statistics": 1,
       "Cryptonews": 4,
+      "U.S. Bureau of Labor Statistics": 1,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
-      "U.S. Bureau of Labor Statistics": 1,
       "Cryptonews": 4,
+      "U.S. Bureau of Labor Statistics": 1,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {
-      "U.S. Bureau of Labor Statistics": 1,
       "Cryptonews": 4,
+      "U.S. Bureau of Labor Statistics": 1,
       "Bitcoin Optech": 1
     }
   },
   "count": 6,
   "items": [
+    {
+      "title": "California sues Kalshi, at least the 14th state to target its sports contracts",
+      "link": "https://cryptonews.com/news/california-ag-sues-kalshi-illegal-sports-gambling/",
+      "summary": "California is at least the 14th state to sue Kalshi; Bonta seeks an injunction and $2,500-per-violation penalties over sports event contracts.",
+      "source": "Cryptonews",
+      "date": "2026-12-05",
+      "date_human": "Dec 5, 2026",
+      "pub_ts": 1796458036,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
       "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
@@ -209,19 +222,6 @@
       "date": "2026-12-04",
       "date_human": "Dec 4, 2026",
       "pub_ts": 1796389055,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
-      "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
-      "summary": "The House voted 249-176 to send Trump a bill making bitcoin miners and AI data centers pay their own grid power costs.",
-      "source": "Cryptonews",
-      "date": "2026-12-04",
-      "date_human": "Dec 4, 2026",
-      "pub_ts": 1796371829,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -237,6 +237,19 @@
       "pub_ts": 1796342400,
       "image_candidates": [],
       "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
+      "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
+      "summary": "The House voted 249-176 to send Trump a bill making bitcoin miners and AI data centers pay their own grid power costs.",
+      "source": "Cryptonews",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796371829,
+      "image_candidates": [],
+      "license_url": null,
       "image": null,
       "image_local": null
     },
@@ -261,19 +274,6 @@
       "date": "2026-12-03",
       "date_human": "Dec 3, 2026",
       "pub_ts": 1796306745,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
-      "link": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/",
-      "summary": "American Bitcoin will receive up to $460 million from Hut 8 to exit four mining sites, keeping its ~28.1 EH/s fleet while ending its exclusivity deal.",
-      "source": "Cryptonews",
-      "date": "2026-12-03",
-      "date_human": "Dec 3, 2026",
-      "pub_ts": 1796285530,
       "image_candidates": [],
       "license_url": null,
       "image": null,
