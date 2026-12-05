@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-04",
-  "generated_at_utc": "2026-12-04 17:05:09 UTC",
+  "generated_at_utc": "2026-12-04 23:05:10 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-04T17:05:05.514622+00:00",
+    "collected_at": "2026-12-04T23:05:04.194384+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -49,12 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 9,
-        "eligible": 5,
+        "within_24h": 5,
+        "within_window": 8,
+        "eligible": 4,
         "rejected": {
           "topic_author_or_category": 4,
-          "older_than_window": 11
+          "older_than_window": 12
         }
       },
       {
@@ -87,11 +87,11 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 2,
-        "within_window": 3,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 22
+          "topic_author_or_category": 2,
+          "older_than_window": 23
         }
       },
       {
@@ -100,11 +100,11 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 2,
-        "within_window": 3,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 3,
-          "older_than_window": 12
+          "unreviewed_link": 2,
+          "older_than_window": 13
         }
       },
       {
@@ -172,31 +172,32 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 20
+          "topic_author_or_category": 1,
+          "older_than_window": 19
         }
       }
     ],
     "eligible_by_source": {
       "U.S. Bureau of Labor Statistics": 1,
-      "Cryptonews": 5,
+      "Cryptonews": 4,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
       "U.S. Bureau of Labor Statistics": 1,
-      "Cryptonews": 5,
+      "Cryptonews": 4,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {
       "U.S. Bureau of Labor Statistics": 1,
-      "Cryptonews": 5,
+      "Cryptonews": 4,
       "Bitcoin Optech": 1
     }
   },
-  "count": 7,
+  "count": 6,
   "items": [
     {
       "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
@@ -271,19 +272,6 @@
       "date": "2026-12-03",
       "date_human": "Dec 3, 2026",
       "pub_ts": 1796285530,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "House bill would ban president, Congress, justices from prediction markets, $50,000 fines",
-      "link": "https://cryptonews.com/news/protect-our-democracy-act-prediction-markets/",
-      "summary": "Representatives Jason Crow and Mike Levin announced a bill banning the president, Congress and Supreme Court justices from prediction market trading, with fines up to $50,000 per bet.",
-      "source": "Cryptonews",
-      "date": "2026-12-02",
-      "date_human": "Dec 2, 2026",
-      "pub_ts": 1796249548,
       "image_candidates": [],
       "license_url": null,
       "image": null,

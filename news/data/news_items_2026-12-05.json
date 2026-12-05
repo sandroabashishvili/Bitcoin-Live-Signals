@@ -1,0 +1,283 @@
+{
+  "day_iso": "2026-12-05",
+  "generated_at_utc": "2026-12-05 05:05:08 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-05T05:05:01.981370+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 3,
+        "within_window": 9,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 8,
+          "title_filter": 1,
+          "older_than_window": 1
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 6,
+        "within_window": 9,
+        "eligible": 4,
+        "rejected": {
+          "unreviewed_link": 1,
+          "topic_author_or_category": 4,
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 51
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 23
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 2,
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 19
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "U.S. Bureau of Labor Statistics": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
+    },
+    "unique_by_source": {
+      "U.S. Bureau of Labor Statistics": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
+    },
+    "selected_by_source": {
+      "U.S. Bureau of Labor Statistics": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
+    }
+  },
+  "count": 6,
+  "items": [
+    {
+      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "summary": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796389055,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
+      "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
+      "summary": "The House voted 249-176 to send Trump a bill making bitcoin miners and AI data centers pay their own grid power costs.",
+      "source": "Cryptonews",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796371829,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Optech Newsletter #434",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
+      "summary": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
+      "source": "Bitcoin Optech",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796342400,
+      "image_candidates": [],
+      "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance Claws Back $27.8M in Stolen USD1 From $6.3B Hack as Stablecoin Bleeds $331M",
+      "link": "https://cryptonews.com/news/binance-usd1-recovery-331m-redemptions/",
+      "summary": "Binance confirmed it received 27.82 million USD1 recovered from its $6.3 billion hack, as the Trump-linked stablecoin saw $331 million redeemed in two days.",
+      "source": "Cryptonews",
+      "date": "2026-12-04",
+      "date_human": "Dec 4, 2026",
+      "pub_ts": 1796371771,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
+      "link": "https://cryptonews.com/news/fdic-hill-stablecoin-deposit-insurance-fund/",
+      "summary": "FDIC Chairman Travis Hill told the House Financial Services Committee the Deposit Insurance Fund should not cover the failure of an uninsured stablecoin-issuing bank.",
+      "source": "Cryptonews",
+      "date": "2026-12-03",
+      "date_human": "Dec 3, 2026",
+      "pub_ts": 1796306745,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
+      "link": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/",
+      "summary": "American Bitcoin will receive up to $460 million from Hut 8 to exit four mining sites, keeping its ~28.1 EH/s fleet while ending its exclusivity deal.",
+      "source": "Cryptonews",
+      "date": "2026-12-03",
+      "date_human": "Dec 3, 2026",
+      "pub_ts": 1796285530,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
