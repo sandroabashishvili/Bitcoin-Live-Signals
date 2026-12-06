@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-06",
-  "generated_at_utc": "2026-12-06 11:05:07 UTC",
+  "generated_at_utc": "2026-12-06 17:05:10 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-06T11:05:03.630206+00:00",
+    "collected_at": "2026-12-06T17:05:04.347353+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,7 +24,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
+        "within_24h": 5,
         "within_window": 5,
         "eligible": 0,
         "rejected": {
@@ -88,11 +88,10 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 23
+          "older_than_window": 25
         }
       },
       {
@@ -101,11 +100,10 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 0,
-        "within_window": 1,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 1,
-          "older_than_window": 14
+          "older_than_window": 15
         }
       },
       {
@@ -150,10 +148,10 @@
         "status": "ok",
         "entries": 12,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 11
+          "older_than_window": 12
         }
       },
       {
@@ -183,19 +181,16 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 3,
-      "U.S. Bureau of Labor Statistics": 1
+      "Cryptonews": 3
     },
     "unique_by_source": {
-      "Cryptonews": 3,
-      "U.S. Bureau of Labor Statistics": 1
+      "Cryptonews": 3
     },
     "selected_by_source": {
-      "Cryptonews": 3,
-      "U.S. Bureau of Labor Statistics": 1
+      "Cryptonews": 3
     }
   },
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
@@ -205,19 +200,6 @@
       "date": "2026-12-06",
       "date_human": "Dec 6, 2026",
       "pub_ts": 1796544849,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
-      "link": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "summary": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
-      "source": "U.S. Bureau of Labor Statistics",
-      "date": "2026-12-04",
-      "date_human": "Dec 4, 2026",
-      "pub_ts": 1796389055,
       "image_candidates": [],
       "license_url": null,
       "image": null,
