@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-06",
-  "generated_at_utc": "2026-12-06 05:05:09 UTC",
+  "generated_at_utc": "2026-12-06 11:05:07 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-06T05:05:03.589251+00:00",
+    "collected_at": "2026-12-06T11:05:03.630206+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,12 +24,12 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 1,
-        "within_window": 4,
+        "within_24h": 4,
+        "within_window": 5,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 4,
-          "older_than_window": 6
+          "unreviewed_link": 5,
+          "older_than_window": 5
         }
       },
       {
@@ -49,12 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
+        "within_24h": 5,
         "within_window": 10,
         "eligible": 3,
         "rejected": {
-          "unreviewed_link": 2,
           "topic_author_or_category": 5,
+          "unreviewed_link": 2,
           "older_than_window": 10
         }
       },
@@ -101,11 +101,11 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 2,
-          "older_than_window": 13
+          "unreviewed_link": 1,
+          "older_than_window": 14
         }
       },
       {
@@ -198,13 +198,13 @@
   "count": 4,
   "items": [
     {
-      "title": "California sues Kalshi, at least the 14th state to target its sports contracts",
-      "link": "https://cryptonews.com/news/california-ag-sues-kalshi-illegal-sports-gambling/",
-      "summary": "California is at least the 14th state to sue Kalshi; Bonta seeks an injunction and $2,500-per-violation penalties over sports event contracts.",
+      "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
+      "link": "https://cryptonews.com/news/cftc-sports-event-contracts-rule/",
+      "summary": "The CFTC finalized a rule on December 4 creating a case-by-case framework for sports event contracts, and Kalshi says it could unravel two appeals losses.",
       "source": "Cryptonews",
-      "date": "2026-12-05",
-      "date_human": "Dec 5, 2026",
-      "pub_ts": 1796458036,
+      "date": "2026-12-06",
+      "date_human": "Dec 6, 2026",
+      "pub_ts": 1796544849,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -224,26 +224,26 @@
       "image_local": null
     },
     {
-      "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
-      "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
-      "summary": "The House voted 249-176 to send Trump a bill making bitcoin miners and AI data centers pay their own grid power costs.",
+      "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
+      "link": "https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/",
+      "summary": "Nine Bitcoin Core developers have committed to drafting post-quantum signature proposals for Bitcoin by the end of January 2027.",
       "source": "Cryptonews",
-      "date": "2026-12-04",
-      "date_human": "Dec 4, 2026",
-      "pub_ts": 1796371829,
+      "date": "2026-12-06",
+      "date_human": "Dec 6, 2026",
+      "pub_ts": 1796544834,
       "image_candidates": [],
       "license_url": null,
       "image": null,
       "image_local": null
     },
     {
-      "title": "Binance Claws Back $27.8M in Stolen USD1 From $6.3B Hack as Stablecoin Bleeds $331M",
-      "link": "https://cryptonews.com/news/binance-usd1-recovery-331m-redemptions/",
-      "summary": "Binance confirmed it received 27.82 million USD1 recovered from its $6.3 billion hack, as the Trump-linked stablecoin saw $331 million redeemed in two days.",
+      "title": "California sues Kalshi, at least the 14th state to target its sports contracts",
+      "link": "https://cryptonews.com/news/california-ag-sues-kalshi-illegal-sports-gambling/",
+      "summary": "California is at least the 14th state to sue Kalshi; Bonta seeks an injunction and $2,500-per-violation penalties over sports event contracts.",
       "source": "Cryptonews",
-      "date": "2026-12-04",
-      "date_human": "Dec 4, 2026",
-      "pub_ts": 1796371771,
+      "date": "2026-12-05",
+      "date_human": "Dec 5, 2026",
+      "pub_ts": 1796458036,
       "image_candidates": [],
       "license_url": null,
       "image": null,
