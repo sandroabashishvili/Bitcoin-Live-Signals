@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-07",
-  "generated_at_utc": "2026-12-07 11:05:11 UTC",
+  "generated_at_utc": "2026-12-07 17:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-07T11:05:05.082176+00:00",
+    "collected_at": "2026-12-07T17:05:04.074651+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -25,11 +25,10 @@
         "status": "ok",
         "entries": 10,
         "within_24h": 5,
-        "within_window": 9,
+        "within_window": 10,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 9,
-          "older_than_window": 1
+          "unreviewed_link": 10
         }
       },
       {
@@ -49,13 +48,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 1,
-        "within_window": 6,
+        "within_24h": 0,
+        "within_window": 5,
         "eligible": 2,
         "rejected": {
-          "topic_author_or_category": 3,
+          "topic_author_or_category": 2,
           "unreviewed_link": 1,
-          "older_than_window": 14
+          "older_than_window": 15
         }
       },
       {
