@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-07",
-  "generated_at_utc": "2026-12-07 05:05:10 UTC",
+  "generated_at_utc": "2026-12-07 11:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-07T05:05:05.033684+00:00",
+    "collected_at": "2026-12-07T11:05:05.082176+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,12 +24,12 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
-        "within_window": 7,
+        "within_24h": 5,
+        "within_window": 9,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 7,
-          "older_than_window": 3
+          "unreviewed_link": 9,
+          "older_than_window": 1
         }
       },
       {
@@ -49,13 +49,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 8,
-        "eligible": 3,
+        "within_24h": 1,
+        "within_window": 6,
+        "eligible": 2,
         "rejected": {
-          "topic_author_or_category": 4,
+          "topic_author_or_category": 3,
           "unreviewed_link": 1,
-          "older_than_window": 12
+          "older_than_window": 14
         }
       },
       {
@@ -180,16 +180,16 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 3
+      "Cryptonews": 2
     },
     "unique_by_source": {
-      "Cryptonews": 3
+      "Cryptonews": 2
     },
     "selected_by_source": {
-      "Cryptonews": 3
+      "Cryptonews": 2
     }
   },
-  "count": 3,
+  "count": 2,
   "items": [
     {
       "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
@@ -212,19 +212,6 @@
       "date": "2026-12-06",
       "date_human": "Dec 6, 2026",
       "pub_ts": 1796544834,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "California sues Kalshi, at least the 14th state to target its sports contracts",
-      "link": "https://cryptonews.com/news/california-ag-sues-kalshi-illegal-sports-gambling/",
-      "summary": "California is at least the 14th state to sue Kalshi; Bonta seeks an injunction and $2,500-per-violation penalties over sports event contracts.",
-      "source": "Cryptonews",
-      "date": "2026-12-05",
-      "date_human": "Dec 5, 2026",
-      "pub_ts": 1796458036,
       "image_candidates": [],
       "license_url": null,
       "image": null,
