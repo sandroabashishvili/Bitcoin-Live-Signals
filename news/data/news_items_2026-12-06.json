@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-06",
-  "generated_at_utc": "2026-12-06 17:05:10 UTC",
+  "generated_at_utc": "2026-12-06 23:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -16,7 +16,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-06T17:05:04.347353+00:00",
+    "collected_at": "2026-12-06T23:05:04.767881+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,12 +24,12 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
-        "within_window": 5,
+        "within_24h": 6,
+        "within_window": 6,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 5,
-          "older_than_window": 5
+          "unreviewed_link": 6,
+          "older_than_window": 4
         }
       },
       {
@@ -49,13 +49,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 5,
-        "within_window": 10,
+        "within_24h": 4,
+        "within_window": 9,
         "eligible": 3,
         "rejected": {
-          "topic_author_or_category": 5,
+          "topic_author_or_category": 4,
           "unreviewed_link": 2,
-          "older_than_window": 10
+          "older_than_window": 11
         }
       },
       {
@@ -172,11 +172,10 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 0,
-        "within_window": 1,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 19
+          "older_than_window": 20
         }
       }
     ],
