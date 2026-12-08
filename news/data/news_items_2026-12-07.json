@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-07",
-  "generated_at_utc": "2026-12-07 17:05:12 UTC",
+  "generated_at_utc": "2026-12-07 23:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -10,13 +10,16 @@
     "SEC",
     "European Central Bank",
     "Bitcoin Optech",
-    "Federal Reserve Board"
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
   ],
   "lookback_hours": [
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-07T17:05:04.074651+00:00",
+    "collected_at": "2026-12-07T23:05:03.543611+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -24,11 +27,11 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
+        "within_24h": 6,
         "within_window": 10,
-        "eligible": 0,
+        "eligible": 9,
         "rejected": {
-          "unreviewed_link": 10
+          "unreviewed_link": 1
         }
       },
       {
@@ -48,13 +51,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 0,
-        "within_window": 5,
-        "eligible": 2,
+        "within_24h": 3,
+        "within_window": 7,
+        "eligible": 4,
         "rejected": {
-          "topic_author_or_category": 2,
-          "unreviewed_link": 1,
-          "older_than_window": 15
+          "topic_author_or_category": 3,
+          "older_than_window": 13
         }
       },
       {
@@ -86,11 +88,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 2,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 25
+          "topic_author_or_category": 2,
+          "older_than_window": 23
         }
       },
       {
@@ -127,6 +130,42 @@
         "eligible": 0,
         "rejected": {
           "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 651,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 650
         }
       },
       {
@@ -179,17 +218,88 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 2
+      "Cryptonews": 4,
+      "NewsBTC": 9,
+      "Ethereum Foundation": 1
     },
     "unique_by_source": {
-      "Cryptonews": 2
+      "Cryptonews": 4,
+      "NewsBTC": 9,
+      "Ethereum Foundation": 1
     },
     "selected_by_source": {
-      "Cryptonews": 2
+      "Cryptonews": 4,
+      "NewsBTC": 7,
+      "Ethereum Foundation": 1
     }
   },
-  "count": 2,
+  "count": 12,
   "items": [
+    {
+      "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
+      "link": "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
+      "summary": "The NCUA's final GENIUS Act stablecoin rule entered White House review on December 4, weeks before the law's January 18, 2027 effective date.",
+      "source": "Cryptonews",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796681962,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
+      "link": "https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/",
+      "summary": "Bitmine is approaching its target of owning 5% of Ethereum’s supply. Its projected annual staking revenue has climbed to $259 million despite falling ETH prices.",
+      "source": "NewsBTC",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796672155,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "A security warning about the BN254 curve",
+      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "summary": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now be treated as insecure, including against classical, non-quantum attackers. Ethereum L1 is not at risk. ETH and tokens held in ordinary wallets are...",
+      "source": "Ethereum Foundation",
+      "date": "2026-12-06",
+      "date_human": "Dec 6, 2026",
+      "pub_ts": 1796515200,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
+      "link": "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
+      "summary": "The blockchain infrastructure firm said the $2 transaction Mononaut flagged on Wednesday was a live test of PQSB, a quantum-safe signing method ordinary Bitcoin nodes can relay.",
+      "source": "Cryptonews",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796681909,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "USDC Could Soon Back Crypto Futures Trades at ICE",
+      "link": "https://www.newsbtc.com/crypto-news/ice-usdc-crypto-futures-margin/",
+      "summary": "ICE Futures U.S. wants brokers to accept USDC as margin collateral. The proposed rule could change how crypto futures traders move money and manage trading capital.",
+      "source": "NewsBTC",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796665396,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
       "link": "https://cryptonews.com/news/cftc-sports-event-contracts-rule/",
@@ -204,6 +314,19 @@
       "image_local": null
     },
     {
+      "title": "Nasdaq, Morgan Stanley Back Blockchain Plan to Cut Settlement Costs by 90%",
+      "link": "https://www.newsbtc.com/crypto-news/nasdaq-morgan-stanley-blockchain-settlement/",
+      "summary": "Nine financial institutions are backing Seturion’s blockchain settlement plan. The platform aims to cut costs by up to 90% as Europe prepares for faster securities settlement.",
+      "source": "NewsBTC",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796647643,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
       "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
       "link": "https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/",
       "summary": "Nine Bitcoin Core developers have committed to drafting post-quantum signature proposals for Bitcoin by the end of January 2027.",
@@ -211,6 +334,58 @@
       "date": "2026-12-06",
       "date_human": "Dec 6, 2026",
       "pub_ts": 1796544834,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-price-binance-spot-volume/",
+      "summary": "Ethereum rebounded roughly 21% from its December 5 low after Binance recorded its busiest ETH spot session since February. A sharp drop in trading volume the next day raises questions about how far the recovery can go.",
+      "source": "NewsBTC",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796637871,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance Moves $15.8 Billion in Bitcoin. How Real Is the Quantum Threat?",
+      "link": "https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/",
+      "summary": "Binance has moved hundreds of thousands of Bitcoin into new cold wallets to reduce quantum risk, but the network still needs a permanent security solution.",
+      "source": "NewsBTC",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796634604,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-downside-protection/",
+      "summary": "Bitcoin trades near $47,000, but options still price in extra downside risk. Deribit has $22.23 billion in open positions ahead of the Fed and US inflation data.",
+      "source": "NewsBTC",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796617052,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/",
+      "summary": "A borrower cut its XRP-backed debt at Maple Finance by $20.5 million. Our analysis explains how that changes liquidation risk and what XRP needs to recover.",
+      "source": "NewsBTC",
+      "date": "2026-12-06",
+      "date_human": "Dec 6, 2026",
+      "pub_ts": 1796581038,
       "image_candidates": [],
       "license_url": null,
       "image": null,
