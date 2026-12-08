@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-08",
-  "generated_at_utc": "2026-12-08 11:05:11 UTC",
+  "generated_at_utc": "2026-12-08 17:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-08T11:05:02.188279+00:00",
+    "collected_at": "2026-12-08T17:05:02.112787+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
+        "within_24h": 8,
         "within_window": 10,
         "eligible": 9,
         "rejected": {
@@ -39,11 +39,12 @@
         "url": "https://www.nist.gov/news-events/news/rss.xml",
         "status": "ok",
         "entries": 40,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 40
+          "topic_author_or_category": 1,
+          "older_than_window": 39
         }
       },
       {
@@ -51,12 +52,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 6,
-        "within_window": 7,
+        "within_24h": 9,
+        "within_window": 9,
         "eligible": 4,
         "rejected": {
           "topic_author_or_category": 3,
-          "older_than_window": 13
+          "unreviewed_link": 2,
+          "older_than_window": 11
         }
       },
       {
@@ -76,11 +78,11 @@
         "url": "https://apps.bea.gov/rss/rss.xml",
         "status": "ok",
         "entries": 51,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 51
+          "older_than_window": 50
         }
       },
       {
@@ -88,12 +90,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 2,
-        "within_window": 2,
-        "eligible": 0,
+        "within_24h": 4,
+        "within_window": 4,
+        "eligible": 1,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 23
+          "topic_author_or_category": 3,
+          "older_than_window": 21
         }
       },
       {
@@ -161,10 +163,10 @@
         "source": "Ethereum Foundation",
         "url": "https://blog.ethereum.org/feed.xml",
         "status": "ok",
-        "entries": 651,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "entries": 652,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
           "older_than_window": 651
         }
@@ -220,27 +222,62 @@
     ],
     "eligible_by_source": {
       "NewsBTC": 9,
-      "Cryptonews": 4
+      "SEC": 1,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 1
     },
     "unique_by_source": {
       "NewsBTC": 9,
-      "Cryptonews": 4
+      "SEC": 1,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 1
     },
     "selected_by_source": {
-      "NewsBTC": 8,
-      "Cryptonews": 4
+      "NewsBTC": 5,
+      "SEC": 1,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 1
     }
   },
   "count": 12,
   "items": [
     {
-      "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-liquidity-binance-7-year-low/",
-      "summary": "XRP’s liquidity index on Binance has fallen to its lowest reported level since 2019, raising the risk of sharper price swings even as whale deposits decline.",
+      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+      "link": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
+      "summary": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796717752,
+      "pub_ts": 1796743846,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+      "source": "SEC",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796738793,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796736600,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -260,13 +297,26 @@
       "image_local": null
     },
     {
-      "title": "Bitcoin Price: Three Red Flags Behind Bitfinex's $36,000 Bear Case",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/",
-      "summary": "Bitcoin has recovered to nearly $47,000, but elevated futures positions, weak ETF demand and historical bear market data suggest the recovery may be premature.",
+      "title": "PQAI #2: Cryptographic War Mode",
+      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+      "summary": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQAI). New information is emerging daily, and EF priorities have shifted accordingly. The direction of travel is clear even if the precise forms of the threats have not emerged. The actions...",
+      "source": "Ethereum Foundation",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796688000,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-liquidations-binance-record/",
+      "summary": "Bitcoin long liquidations on Binance have surpassed their May 2021 peak relative to realized cap. Despite a price rebound, futures exposure and exchange flows suggest the market remains vulnerable.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796704589,
+      "pub_ts": 1796736863,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -286,13 +336,13 @@
       "image_local": null
     },
     {
-      "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
-      "link": "https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/",
-      "summary": "Bitmine is approaching its target of owning 5% of Ethereum’s supply. Its projected annual staking revenue has climbed to $259 million despite falling ETH prices.",
+      "title": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
+      "link": "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/",
+      "summary": "KuCoin faces another regulatory setback in Europe following its exit from Russia and Belarus. A wider EU transaction ban could carry far greater consequences.",
       "source": "NewsBTC",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796672155,
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796728309,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -312,13 +362,13 @@
       "image_local": null
     },
     {
-      "title": "USDC Could Soon Back Crypto Futures Trades at ICE",
-      "link": "https://www.newsbtc.com/crypto-news/ice-usdc-crypto-futures-margin/",
-      "summary": "ICE Futures U.S. wants brokers to accept USDC as margin collateral. The proposed rule could change how crypto futures traders move money and manage trading capital.",
+      "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-liquidity-binance-7-year-low/",
+      "summary": "XRP’s liquidity index on Binance has fallen to its lowest reported level since 2019, raising the risk of sharper price swings even as whale deposits decline.",
       "source": "NewsBTC",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796665396,
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717752,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -338,52 +388,13 @@
       "image_local": null
     },
     {
-      "title": "Nasdaq, Morgan Stanley Back Blockchain Plan to Cut Settlement Costs by 90%",
-      "link": "https://www.newsbtc.com/crypto-news/nasdaq-morgan-stanley-blockchain-settlement/",
-      "summary": "Nine financial institutions are backing Seturion’s blockchain settlement plan. The platform aims to cut costs by up to 90% as Europe prepares for faster securities settlement.",
+      "title": "Bitcoin Price: Three Red Flags Behind Bitfinex's $36,000 Bear Case",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/",
+      "summary": "Bitcoin has recovered to nearly $47,000, but elevated futures positions, weak ETF demand and historical bear market data suggest the recovery may be premature.",
       "source": "NewsBTC",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796647643,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-price-binance-spot-volume/",
-      "summary": "Ethereum rebounded roughly 21% from its December 5 low after Binance recorded its busiest ETH spot session since February. A sharp drop in trading volume the next day raises questions about how far the recovery can go.",
-      "source": "NewsBTC",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796637871,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Binance Moves $15.8 Billion in Bitcoin. How Real Is the Quantum Threat?",
-      "link": "https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/",
-      "summary": "Binance has moved hundreds of thousands of Bitcoin into new cold wallets to reduce quantum risk, but the network still needs a permanent security solution.",
-      "source": "NewsBTC",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796634604,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-downside-protection/",
-      "summary": "Bitcoin trades near $47,000, but options still price in extra downside risk. Deribit has $22.23 billion in open positions ahead of the Fed and US inflation data.",
-      "source": "NewsBTC",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796617052,
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796704589,
       "image_candidates": [],
       "license_url": null,
       "image": null,
