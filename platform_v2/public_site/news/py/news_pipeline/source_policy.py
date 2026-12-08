@@ -11,6 +11,7 @@ class SourcePolicy:
     path_prefix: str
     enabled: bool = True
     additional_feed_urls: tuple[str, ...] = ()
+    additional_path_prefixes: tuple[str, ...] = ()
     topic: str = "monetary"
     keywords: tuple[str, ...] = ()
     blocked_categories: tuple[str, ...] = ()
@@ -23,8 +24,9 @@ class SourcePolicy:
     def allows_link(self, link: str) -> bool:
         parsed = urlsplit(link)
         path = "/" + parsed.path.lstrip("/")
+        prefixes = (self.path_prefix, *self.additional_path_prefixes)
         return (parsed.scheme == "https" and parsed.hostname == self.host
-                and path.startswith(self.path_prefix)
+                and any(path.startswith(prefix) for prefix in prefixes)
                 and parsed.path.endswith(self.path_suffix) and ".." not in parsed.path and "%" not in parsed.path)
 
 # Explicitly reviewed text scopes; third-party documents and images excluded.
@@ -32,8 +34,10 @@ SOURCE_POLICIES = {
     "NewsBTC": SourcePolicy(
         feed_url="https://www.newsbtc.com/feed/",
         terms_url="https://www.newsbtc.com/press/",
-        reviewed_on="2026-09-19", host="www.newsbtc.com",
-        path_prefix="/news/", path_suffix="/",
+        reviewed_on="2026-12-07", host="www.newsbtc.com",
+        path_prefix="/news/",
+        additional_path_prefixes=("/bitcoin-news/", "/crypto-news/", "/altcoin-news/"),
+        path_suffix="/",
         topic="crypto", allow_summary=True,
         blocked_categories=("press releases", "sponsored", "sponsored posts", "presales", "advertorial", "casino", "gambling"),
     ),
@@ -113,6 +117,37 @@ SOURCE_POLICIES = {
         host="www.federalreserve.gov",
         path_prefix="/newsevents/pressreleases/",
         keywords=("fomc", "monetary", "interest rate", "liquidity", "financial stability", "capital requirements", "stress test", "crypto", "digital asset", "stablecoin", "payment"),
+        allow_summary=True,
+    ),
+    "OCC": SourcePolicy(
+        feed_url="https://www.occ.gov/rss/occ_news.xml",
+        terms_url="https://www.usa.gov/government-copyright",
+        reviewed_on="2026-12-07",
+        host="www.occ.gov",
+        path_prefix="/news-issuances/news-releases/",
+        path_suffix=".html",
+        topic="regulation",
+        keywords=("crypto", "digital asset", "stablecoin", "bitcoin", "blockchain", "tokeniz", "custody", "payment", "fintech", "capital", "assessment", "venture capital"),
+        allow_summary=True,
+    ),
+    "Bitcoin Core": SourcePolicy(
+        feed_url="https://bitcoincore.org/en/rss.xml",
+        terms_url="https://bitcoincore.org/en/about/",
+        reviewed_on="2026-12-07",
+        host="bitcoincore.org",
+        path_prefix="/en/20",
+        path_suffix="/",
+        topic="bitcoin",
+        allow_summary=True,
+    ),
+    "Ethereum Foundation": SourcePolicy(
+        feed_url="https://blog.ethereum.org/feed.xml",
+        terms_url="https://ethereum.org/en/terms-of-use/",
+        reviewed_on="2026-12-07",
+        host="blog.ethereum.org",
+        path_prefix="/en/20",
+        path_suffix="",
+        topic="bitcoin",
         allow_summary=True,
     ),
 }

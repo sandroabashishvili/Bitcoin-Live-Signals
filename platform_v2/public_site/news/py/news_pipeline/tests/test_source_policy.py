@@ -123,11 +123,34 @@ def test_newsbtc_uses_explicit_rss_scope_without_advertorials():
     from platform_v2.public_site.news.py.news_pipeline.source_policy import permits_entry
     policy = SOURCE_POLICIES['NewsBTC']
     assert policy.allows_link('https://www.newsbtc.com/news/coinbase-banking-announcement/')
+    assert policy.allows_link('https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/')
+    assert policy.allows_link('https://www.newsbtc.com/crypto-news/ice-usdc-crypto-futures-margin/')
+    assert policy.allows_link('https://www.newsbtc.com/altcoin-news/ethereum-price-binance-spot-volume/')
     assert not policy.allows_link('https://www.newsbtc.com/press-releases/promoted-token/')
     assert not policy.allows_link('https://other.example/news/coinbase-banking-announcement/')
     assert permits_entry('NewsBTC', 'Coinbase opens digital asset infrastructure for banks', '', {})
     assert not permits_entry('NewsBTC', 'An apparently normal headline about a token', '', {'tags':[{'term':'Sponsored'}]})
     assert not policy.allow_images
+
+
+def test_occ_bitcoin_core_and_ethereum_foundation_scopes():
+    from platform_v2.public_site.news.py.news_pipeline.source_policy import permits_entry
+    occ = SOURCE_POLICIES['OCC']
+    assert occ.allows_link('https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html')
+    assert not occ.allows_link('https://www.occ.gov/publications/third-party.pdf')
+    assert permits_entry('OCC', 'OCC clarifies crypto custody rules for national banks', '', {})
+    assert not permits_entry('OCC', 'OCC appoints regional office director', '', {})
+    assert not occ.allow_images
+
+    bc = SOURCE_POLICIES['Bitcoin Core']
+    assert bc.allows_link('https://bitcoincore.org/en/2026/11/20/release-31.3/')
+    assert not bc.allows_link('https://bitcoincore.org/bin/bitcoin-core.tar.gz')
+    assert not bc.allow_images
+
+    ef = SOURCE_POLICIES['Ethereum Foundation']
+    assert ef.allows_link('https://blog.ethereum.org/en/2026/12/06/bn254-security-warning')
+    assert not ef.allows_link('https://blog.ethereum.org/category/announcements')
+    assert not ef.allow_images
 
 
 def test_fed_expansion_excludes_unrelated_appointments():
