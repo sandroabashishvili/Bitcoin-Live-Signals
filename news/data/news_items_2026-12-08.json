@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-08",
-  "generated_at_utc": "2026-12-08 05:05:11 UTC",
+  "generated_at_utc": "2026-12-08 11:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-08T05:05:01.659631+00:00",
+    "collected_at": "2026-12-08T11:05:02.188279+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 7,
+        "within_24h": 6,
         "within_window": 10,
         "eligible": 9,
         "rejected": {
@@ -51,7 +51,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
+        "within_24h": 6,
         "within_window": 7,
         "eligible": 4,
         "rejected": {
@@ -101,11 +101,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 15
+          "unreviewed_link": 1,
+          "older_than_window": 14
         }
       },
       {
@@ -233,6 +234,32 @@
   "count": 12,
   "items": [
     {
+      "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-liquidity-binance-7-year-low/",
+      "summary": "XRP’s liquidity index on Binance has fallen to its lowest reported level since 2019, raising the risk of sharper price swings even as whale deposits decline.",
+      "source": "NewsBTC",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717752,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
+      "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
+      "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.",
+      "source": "Cryptonews",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717714,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
       "title": "Bitcoin Price: Three Red Flags Behind Bitfinex's $36,000 Bear Case",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/",
       "summary": "Bitcoin has recovered to nearly $47,000, but elevated futures positions, weak ETF demand and historical bear market data suggest the recovery may be premature.",
@@ -246,13 +273,13 @@
       "image_local": null
     },
     {
-      "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
-      "link": "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
-      "summary": "The NCUA's final GENIUS Act stablecoin rule entered White House review on December 4, weeks before the law's January 18, 2027 effective date.",
+      "title": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research",
+      "link": "https://cryptonews.com/news/nsa-ai-cryptography-restrictions-labs-pause/",
+      "summary": "The NSA asked OpenAI, Anthropic and Google to pause AI cryptography research and is weighing the strictest US cryptography limits since the 1990s, according to two people familiar with the matter.",
       "source": "Cryptonews",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796681962,
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717694,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -272,13 +299,13 @@
       "image_local": null
     },
     {
-      "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
-      "link": "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
-      "summary": "The blockchain infrastructure firm said the $2 transaction Mononaut flagged on Wednesday was a live test of PQSB, a quantum-safe signing method ordinary Bitcoin nodes can relay.",
+      "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
+      "link": "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
+      "summary": "The NCUA's final GENIUS Act stablecoin rule entered White House review on December 4, weeks before the law's January 18, 2027 effective date.",
       "source": "Cryptonews",
       "date": "2026-12-07",
       "date_human": "Dec 7, 2026",
-      "pub_ts": 1796681909,
+      "pub_ts": 1796681962,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -298,13 +325,13 @@
       "image_local": null
     },
     {
-      "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
-      "link": "https://cryptonews.com/news/cftc-sports-event-contracts-rule/",
-      "summary": "The CFTC finalized a rule on December 4 creating a case-by-case framework for sports event contracts, and Kalshi says it could unravel two appeals losses.",
+      "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
+      "link": "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
+      "summary": "The blockchain infrastructure firm said the $2 transaction Mononaut flagged on Wednesday was a live test of PQSB, a quantum-safe signing method ordinary Bitcoin nodes can relay.",
       "source": "Cryptonews",
-      "date": "2026-12-06",
-      "date_human": "Dec 6, 2026",
-      "pub_ts": 1796544849,
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796681909,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -318,19 +345,6 @@
       "date": "2026-12-07",
       "date_human": "Dec 7, 2026",
       "pub_ts": 1796647643,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
-      "link": "https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/",
-      "summary": "Nine Bitcoin Core developers have committed to drafting post-quantum signature proposals for Bitcoin by the end of January 2027.",
-      "source": "Cryptonews",
-      "date": "2026-12-06",
-      "date_human": "Dec 6, 2026",
-      "pub_ts": 1796544834,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -370,19 +384,6 @@
       "date": "2026-12-07",
       "date_human": "Dec 7, 2026",
       "pub_ts": 1796617052,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
-      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/",
-      "summary": "A borrower cut its XRP-backed debt at Maple Finance by $20.5 million. Our analysis explains how that changes liquidation risk and what XRP needs to recover.",
-      "source": "NewsBTC",
-      "date": "2026-12-06",
-      "date_human": "Dec 6, 2026",
-      "pub_ts": 1796581038,
       "image_candidates": [],
       "license_url": null,
       "image": null,
