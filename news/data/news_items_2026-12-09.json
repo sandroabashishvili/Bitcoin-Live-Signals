@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-09",
-  "generated_at_utc": "2026-12-09 05:05:13 UTC",
+  "generated_at_utc": "2026-12-09 11:05:13 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-09T05:05:03.588505+00:00",
+    "collected_at": "2026-12-09T11:05:02.503813+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,12 +27,10 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 9,
         "within_window": 10,
-        "eligible": 9,
-        "rejected": {
-          "unreviewed_link": 1
-        }
+        "eligible": 10,
+        "rejected": {}
       },
       {
         "source": "NIST",
@@ -52,7 +50,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 6,
+        "within_24h": 3,
         "within_window": 9,
         "eligible": 4,
         "rejected": {
@@ -103,7 +101,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 0,
         "rejected": {
@@ -211,25 +209,23 @@
       {
         "source": "Federal Reserve Board",
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-        "status": "ok",
-        "entries": 20,
+        "status": "failed",
+        "entries": 0,
         "within_24h": 0,
         "within_window": 0,
         "eligible": 0,
-        "rejected": {
-          "older_than_window": 20
-        }
+        "rejected": {}
       }
     ],
     "eligible_by_source": {
-      "NewsBTC": 9,
+      "NewsBTC": 10,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1,
       "Cryptonews": 4,
       "Ethereum Foundation": 1
     },
     "unique_by_source": {
-      "NewsBTC": 9,
+      "NewsBTC": 10,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1,
       "Cryptonews": 4,
@@ -246,13 +242,13 @@
   "count": 12,
   "items": [
     {
-      "title": "Circle's USDC and EURC Get UK Green Light for Securities Trials",
-      "link": "https://www.newsbtc.com/crypto-news/usdc-eurc-uk-securities-settlement/",
-      "summary": "Circle says UK regulators will allow USDC and EURC for securities settlement in the Digital Securities Sandbox, with approvals granted individually.",
+      "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
+      "summary": "US spot Bitcoin ETFs took in $632 million on December 7 and 8, with Fidelity leading the recovery after six weeks of heavy withdrawals.",
       "source": "NewsBTC",
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
-      "pub_ts": 1796791881,
+      "pub_ts": 1796811219,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -311,13 +307,13 @@
       "image_local": null
     },
     {
-      "title": "Trump's Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-      "link": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/",
-      "summary": "Donald Trump’s disclosed World Liberty Financial token allocation and Trump Media shares have lost roughly $3.3 billion in quoted market value this year, despite gains across the broader US stock market.",
+      "title": "Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?",
+      "link": "https://www.newsbtc.com/news/ethereum/ethereum-foundation-quantum-ai-war-mode/",
+      "summary": "The Ethereum Foundation has targeted Q1 2027 for Hegotá, an upgrade intended to strengthen security against quantum and AI threats. Existing wallets still need a way to migrate.",
       "source": "NewsBTC",
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
-      "pub_ts": 1796787596,
+      "pub_ts": 1796804661,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -337,13 +333,13 @@
       "image_local": null
     },
     {
-      "title": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
-      "link": "https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/",
-      "summary": "Robinhood has launched round-the-clock crypto perpetual futures trading for eligible US customers. The move comes after crypto trading volume on its app more than halved year-on-year.",
+      "title": "Circle's USDC and EURC Get UK Green Light for Securities Trials",
+      "link": "https://www.newsbtc.com/crypto-news/usdc-eurc-uk-securities-settlement/",
+      "summary": "Circle says UK regulators will allow USDC and EURC for securities settlement in the Digital Securities Sandbox, with approvals granted individually.",
       "source": "NewsBTC",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796759231,
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796791881,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -363,13 +359,13 @@
       "image_local": null
     },
     {
-      "title": "Cloudflare Sets 2027 Quantum Security Target. Can Bitcoin Keep Up?",
-      "link": "https://www.newsbtc.com/bitcoin-news/cloudflare-quantum-security-bitcoin/",
-      "summary": "Cloudflare has accelerated its quantum security plans by two years, putting Bitcoin’s own upgrade challenges back in focus. Stronger signatures could come at a cost.",
+      "title": "Trump's Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
+      "link": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/",
+      "summary": "Donald Trump’s disclosed World Liberty Financial token allocation and Trump Media shares have lost roughly $3.3 billion in quoted market value this year, despite gains across the broader US stock market.",
       "source": "NewsBTC",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796755101,
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796787596,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -389,13 +385,13 @@
       "image_local": null
     },
     {
-      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
-      "link": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
-      "summary": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
+      "title": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
+      "link": "https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/",
+      "summary": "Robinhood has launched round-the-clock crypto perpetual futures trading for eligible US customers. The move comes after crypto trading volume on its app more than halved year-on-year.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796743846,
+      "pub_ts": 1796759231,
       "image_candidates": [],
       "license_url": null,
       "image": null,
