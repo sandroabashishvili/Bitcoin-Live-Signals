@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-09",
-  "generated_at_utc": "2026-12-09 11:05:13 UTC",
+  "generated_at_utc": "2026-12-09 17:05:13 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-09T11:05:02.503813+00:00",
+    "collected_at": "2026-12-09T17:05:04.435051+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 9,
+        "within_24h": 8,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -38,11 +38,11 @@
         "status": "ok",
         "entries": 40,
         "within_24h": 1,
-        "within_window": 1,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 39
+          "topic_author_or_category": 2,
+          "older_than_window": 38
         }
       },
       {
@@ -50,13 +50,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
-        "within_window": 9,
-        "eligible": 4,
+        "within_24h": 4,
+        "within_window": 13,
+        "eligible": 6,
         "rejected": {
-          "topic_author_or_category": 3,
+          "topic_author_or_category": 5,
           "unreviewed_link": 2,
-          "older_than_window": 11
+          "older_than_window": 7
         }
       },
       {
@@ -76,7 +76,7 @@
         "url": "https://apps.bea.gov/rss/rss.xml",
         "status": "ok",
         "entries": 51,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 1,
         "rejected": {
@@ -88,7 +88,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 2,
+        "within_24h": 0,
         "within_window": 4,
         "eligible": 1,
         "rejected": {
@@ -209,46 +209,61 @@
       {
         "source": "Federal Reserve Board",
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-        "status": "failed",
-        "entries": 0,
+        "status": "ok",
+        "entries": 20,
         "within_24h": 0,
         "within_window": 0,
         "eligible": 0,
-        "rejected": {}
+        "rejected": {
+          "older_than_window": 20
+        }
       }
     ],
     "eligible_by_source": {
       "NewsBTC": 10,
+      "Cryptonews": 6,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 4,
       "Ethereum Foundation": 1
     },
     "unique_by_source": {
       "NewsBTC": 10,
+      "Cryptonews": 6,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 4,
       "Ethereum Foundation": 1
     },
     "selected_by_source": {
       "NewsBTC": 5,
+      "Cryptonews": 4,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 4,
       "Ethereum Foundation": 1
     }
   },
   "count": 12,
   "items": [
     {
-      "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
-      "summary": "US spot Bitcoin ETFs took in $632 million on December 7 and 8, with Fidelity leading the recovery after six weeks of heavy withdrawals.",
+      "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
+      "summary": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
       "source": "NewsBTC",
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
-      "pub_ts": 1796811219,
+      "pub_ts": 1796834647,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Tempo forms 28-firm post-quantum group with Stripe and Coinbase for Q1 2027",
+      "link": "https://cryptonews.com/news/tempo-post-quantum-readiness-group-stripe-coinbase/",
+      "summary": "Stablecoin chain Tempo formed a Post-Quantum Readiness Group with 27 other projects including Stripe, Coinbase and Uniswap, targeting migration by Q1 2027.",
+      "source": "Cryptonews",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796832934,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -281,19 +296,6 @@
       "image_local": null
     },
     {
-      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
-      "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
-      "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.",
-      "source": "Cryptonews",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796717714,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "PQAI #2: Cryptographic War Mode",
       "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
       "summary": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQAI). New information is emerging daily, and EF priorities have shifted accordingly. The direction of travel is clear even if the precise forms of the threats have not emerged. The actions...",
@@ -307,8 +309,60 @@
       "image_local": null
     },
     {
+      "title": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-fed-rate-hikes-2027/",
+      "summary": "Traders are largely prepared for a December Fed rate hike, but expectations of two more increases in 2027 could pose a bigger challenge for Bitcoin’s recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796820815,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
+      "link": "https://cryptonews.com/news/dol-401k-crypto-safe-harbor-rule/",
+      "summary": "The Labor Department finalized a 401(k) safe harbor for fiduciaries picking investments, crypto included, four years after urging \"extreme care\" on crypto.",
+      "source": "Cryptonews",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796823562,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
+      "summary": "US spot Bitcoin ETFs took in $632 million on December 7 and 8, with Fidelity leading the recovery after six weeks of heavy withdrawals.",
+      "source": "NewsBTC",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796811219,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
+      "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
+      "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.",
+      "source": "Cryptonews",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717714,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
       "title": "Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?",
-      "link": "https://www.newsbtc.com/news/ethereum/ethereum-foundation-quantum-ai-war-mode/",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-foundation-quantum-ai-war-mode/",
       "summary": "The Ethereum Foundation has targeted Q1 2027 for Hegotá, an upgrade intended to strengthen security against quantum and AI threats. Existing wallets still need a way to migrate.",
       "source": "NewsBTC",
       "date": "2026-12-09",
@@ -340,58 +394,6 @@
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
       "pub_ts": 1796791881,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
-      "link": "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
-      "summary": "The NCUA's final GENIUS Act stablecoin rule entered White House review on December 4, weeks before the law's January 18, 2027 effective date.",
-      "source": "Cryptonews",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796681962,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Trump's Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-      "link": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/",
-      "summary": "Donald Trump’s disclosed World Liberty Financial token allocation and Trump Media shares have lost roughly $3.3 billion in quoted market value this year, despite gains across the broader US stock market.",
-      "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796787596,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
-      "link": "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
-      "summary": "The blockchain infrastructure firm said the $2 transaction Mononaut flagged on Wednesday was a live test of PQSB, a quantum-safe signing method ordinary Bitcoin nodes can relay.",
-      "source": "Cryptonews",
-      "date": "2026-12-07",
-      "date_human": "Dec 7, 2026",
-      "pub_ts": 1796681909,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
-      "link": "https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/",
-      "summary": "Robinhood has launched round-the-clock crypto perpetual futures trading for eligible US customers. The move comes after crypto trading volume on its app more than halved year-on-year.",
-      "source": "NewsBTC",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796759231,
       "image_candidates": [],
       "license_url": null,
       "image": null,
