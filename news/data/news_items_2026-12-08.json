@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-08",
-  "generated_at_utc": "2026-12-08 17:05:11 UTC",
+  "generated_at_utc": "2026-12-08 23:05:13 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-08T17:05:02.112787+00:00",
+    "collected_at": "2026-12-08T23:05:03.407016+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -52,7 +52,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 9,
+        "within_24h": 6,
         "within_window": 9,
         "eligible": 4,
         "rejected": {
@@ -90,7 +90,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 4,
+        "within_24h": 2,
         "within_window": 4,
         "eligible": 1,
         "rejected": {
@@ -116,11 +116,12 @@
         "url": "https://bitcoinops.org/feed.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 10
+          "unreviewed_link": 1,
+          "older_than_window": 9
         }
       },
       {
@@ -245,13 +246,13 @@
   "count": 12,
   "items": [
     {
-      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
-      "link": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
-      "summary": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
+      "title": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
+      "link": "https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/",
+      "summary": "Robinhood has launched round-the-clock crypto perpetual futures trading for eligible US customers. The move comes after crypto trading volume on its app more than halved year-on-year.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796743846,
+      "pub_ts": 1796759231,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -310,13 +311,13 @@
       "image_local": null
     },
     {
-      "title": "Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-liquidations-binance-record/",
-      "summary": "Bitcoin long liquidations on Binance have surpassed their May 2021 peak relative to realized cap. Despite a price rebound, futures exposure and exchange flows suggest the market remains vulnerable.",
+      "title": "Cloudflare Sets 2027 Quantum Security Target. Can Bitcoin Keep Up?",
+      "link": "https://www.newsbtc.com/bitcoin-news/cloudflare-quantum-security-bitcoin/",
+      "summary": "Cloudflare has accelerated its quantum security plans by two years, putting Bitcoin’s own upgrade challenges back in focus. Stronger signatures could come at a cost.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796736863,
+      "pub_ts": 1796755101,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -336,13 +337,13 @@
       "image_local": null
     },
     {
-      "title": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
-      "link": "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/",
-      "summary": "KuCoin faces another regulatory setback in Europe following its exit from Russia and Belarus. A wider EU transaction ban could carry far greater consequences.",
+      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+      "link": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
+      "summary": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796728309,
+      "pub_ts": 1796743846,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -362,13 +363,13 @@
       "image_local": null
     },
     {
-      "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-liquidity-binance-7-year-low/",
-      "summary": "XRP’s liquidity index on Binance has fallen to its lowest reported level since 2019, raising the risk of sharper price swings even as whale deposits decline.",
+      "title": "Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-liquidations-binance-record/",
+      "summary": "Bitcoin long liquidations on Binance have surpassed their May 2021 peak relative to realized cap. Despite a price rebound, futures exposure and exchange flows suggest the market remains vulnerable.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796717752,
+      "pub_ts": 1796736863,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -388,13 +389,13 @@
       "image_local": null
     },
     {
-      "title": "Bitcoin Price: Three Red Flags Behind Bitfinex's $36,000 Bear Case",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/",
-      "summary": "Bitcoin has recovered to nearly $47,000, but elevated futures positions, weak ETF demand and historical bear market data suggest the recovery may be premature.",
+      "title": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
+      "link": "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/",
+      "summary": "KuCoin faces another regulatory setback in Europe following its exit from Russia and Belarus. A wider EU transaction ban could carry far greater consequences.",
       "source": "NewsBTC",
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
-      "pub_ts": 1796704589,
+      "pub_ts": 1796728309,
       "image_candidates": [],
       "license_url": null,
       "image": null,

@@ -1,0 +1,405 @@
+{
+  "day_iso": "2026-12-09",
+  "generated_at_utc": "2026-12-09 05:05:13 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-09T05:05:03.588505+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 8,
+        "within_window": 10,
+        "eligible": 9,
+        "rejected": {
+          "unreviewed_link": 1
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 39
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 6,
+        "within_window": 9,
+        "eligible": 4,
+        "rejected": {
+          "topic_author_or_category": 3,
+          "unreviewed_link": 2,
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 2,
+        "within_window": 4,
+        "eligible": 1,
+        "rejected": {
+          "topic_author_or_category": 3,
+          "older_than_window": 21
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 1,
+          "older_than_window": 14
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 1,
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 652,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 651
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 9,
+      "SEC": 1,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 1
+    },
+    "unique_by_source": {
+      "NewsBTC": 9,
+      "SEC": 1,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 1
+    },
+    "selected_by_source": {
+      "NewsBTC": 5,
+      "SEC": 1,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 1
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "Circle's USDC and EURC Get UK Green Light for Securities Trials",
+      "link": "https://www.newsbtc.com/crypto-news/usdc-eurc-uk-securities-settlement/",
+      "summary": "Circle says UK regulators will allow USDC and EURC for securities settlement in the Digital Securities Sandbox, with approvals granted individually.",
+      "source": "NewsBTC",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796791881,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+      "source": "SEC",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796738793,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796736600,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
+      "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
+      "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.",
+      "source": "Cryptonews",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717714,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "PQAI #2: Cryptographic War Mode",
+      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+      "summary": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQAI). New information is emerging daily, and EF priorities have shifted accordingly. The direction of travel is clear even if the precise forms of the threats have not emerged. The actions...",
+      "source": "Ethereum Foundation",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796688000,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Trump's Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
+      "link": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/",
+      "summary": "Donald Trump’s disclosed World Liberty Financial token allocation and Trump Media shares have lost roughly $3.3 billion in quoted market value this year, despite gains across the broader US stock market.",
+      "source": "NewsBTC",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796787596,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research",
+      "link": "https://cryptonews.com/news/nsa-ai-cryptography-restrictions-labs-pause/",
+      "summary": "The NSA asked OpenAI, Anthropic and Google to pause AI cryptography research and is weighing the strictest US cryptography limits since the 1990s, according to two people familiar with the matter.",
+      "source": "Cryptonews",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796717694,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
+      "link": "https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/",
+      "summary": "Robinhood has launched round-the-clock crypto perpetual futures trading for eligible US customers. The move comes after crypto trading volume on its app more than halved year-on-year.",
+      "source": "NewsBTC",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796759231,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
+      "link": "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
+      "summary": "The NCUA's final GENIUS Act stablecoin rule entered White House review on December 4, weeks before the law's January 18, 2027 effective date.",
+      "source": "Cryptonews",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796681962,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Cloudflare Sets 2027 Quantum Security Target. Can Bitcoin Keep Up?",
+      "link": "https://www.newsbtc.com/bitcoin-news/cloudflare-quantum-security-bitcoin/",
+      "summary": "Cloudflare has accelerated its quantum security plans by two years, putting Bitcoin’s own upgrade challenges back in focus. Stronger signatures could come at a cost.",
+      "source": "NewsBTC",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796755101,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test",
+      "link": "https://cryptonews.com/news/espresso-pqsb-quantum-safe-bitcoin-test/",
+      "summary": "The blockchain infrastructure firm said the $2 transaction Mononaut flagged on Wednesday was a live test of PQSB, a quantum-safe signing method ordinary Bitcoin nodes can relay.",
+      "source": "Cryptonews",
+      "date": "2026-12-07",
+      "date_human": "Dec 7, 2026",
+      "pub_ts": 1796681909,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+      "link": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
+      "summary": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
+      "source": "NewsBTC",
+      "date": "2026-12-08",
+      "date_human": "Dec 8, 2026",
+      "pub_ts": 1796743846,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
