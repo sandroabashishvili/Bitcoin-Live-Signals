@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-10",
-  "generated_at_utc": "2026-12-10 05:05:13 UTC",
+  "generated_at_utc": "2026-12-10 11:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-10T05:05:03.699684+00:00",
+    "collected_at": "2026-12-10T11:05:05.701560+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
+        "within_24h": 5,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -50,13 +50,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 10,
-        "eligible": 4,
+        "within_24h": 6,
+        "within_window": 9,
+        "eligible": 3,
         "rejected": {
           "topic_author_or_category": 4,
           "unreviewed_link": 2,
-          "older_than_window": 10
+          "older_than_window": 11
         }
       },
       {
@@ -101,7 +101,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 1,
+        "within_24h": 2,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -219,25 +219,25 @@
       }
     ],
     "eligible_by_source": {
+      "Cryptonews": 3,
       "NewsBTC": 10,
       "Federal Reserve Board": 4,
-      "Cryptonews": 4,
       "Ethereum Foundation": 1,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1
     },
     "unique_by_source": {
+      "Cryptonews": 3,
       "NewsBTC": 10,
       "Federal Reserve Board": 2,
-      "Cryptonews": 4,
       "Ethereum Foundation": 1,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1
     },
     "selected_by_source": {
+      "Cryptonews": 3,
       "NewsBTC": 4,
       "Federal Reserve Board": 2,
-      "Cryptonews": 3,
       "Ethereum Foundation": 1,
       "SEC": 1,
       "U.S. Bureau of Economic Analysis": 1
@@ -246,13 +246,26 @@
   "count": 12,
   "items": [
     {
-      "title": "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
-      "link": "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
-      "summary": "Hong Kong has approved wider tax exemptions covering digital assets to attract global funds and family offices. The decision could make crypto investments more attractive to institutional investors.",
+      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
+      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
+      "source": "Cryptonews",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796890028,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-37500-btc/",
+      "summary": "Bitcoin exchange net inflows reportedly reached 37,500 BTC last week, but fresh withdrawals and returning ETF demand offer a different picture of the recovery.",
       "source": "NewsBTC",
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
-      "pub_ts": 1796875440,
+      "pub_ts": 1796889703,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -266,19 +279,6 @@
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
       "pub_ts": 1796842800,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Tempo forms 28-firm post-quantum group with Stripe and Coinbase for Q1 2027",
-      "link": "https://cryptonews.com/news/tempo-post-quantum-readiness-group-stripe-coinbase/",
-      "summary": "Stablecoin chain Tempo formed a Post-Quantum Readiness Group with 27 other projects including Stripe, Coinbase and Uniswap, targeting migration by Q1 2027.",
-      "source": "Cryptonews",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796832934,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -324,13 +324,26 @@
       "image_local": null
     },
     {
-      "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
-      "link": "https://www.newsbtc.com/crypto-news/france-privacy-coins-crypto-mixers-bill/",
-      "summary": "French lawmakers have proposed five-year prison terms and €375,000 fines for certain private crypto transactions. Monero and Zcash users could be affected.",
-      "source": "NewsBTC",
+      "title": "Tempo forms 28-firm post-quantum group with Stripe and Coinbase for Q1 2027",
+      "link": "https://cryptonews.com/news/tempo-post-quantum-readiness-group-stripe-coinbase/",
+      "summary": "Stablecoin chain Tempo formed a Post-Quantum Readiness Group with 27 other projects including Stripe, Coinbase and Uniswap, targeting migration by Q1 2027.",
+      "source": "Cryptonews",
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
-      "pub_ts": 1796840280,
+      "pub_ts": 1796832934,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
+      "link": "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
+      "summary": "Hong Kong has approved wider tax exemptions covering digital assets to attract global funds and family offices. The decision could make crypto investments more attractive to institutional investors.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796875440,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -363,6 +376,19 @@
       "image_local": null
     },
     {
+      "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
+      "link": "https://www.newsbtc.com/crypto-news/france-privacy-coins-crypto-mixers-bill/",
+      "summary": "French lawmakers have proposed five-year prison terms and €375,000 fines for certain private crypto transactions. Monero and Zcash users could be affected.",
+      "source": "NewsBTC",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796840280,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
       "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
       "summary": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
@@ -370,32 +396,6 @@
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
       "pub_ts": 1796834647,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
-      "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
-      "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.",
-      "source": "Cryptonews",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796717714,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-fed-rate-hikes-2027/",
-      "summary": "Traders are largely prepared for a December Fed rate hike, but expectations of two more increases in 2027 could pose a bigger challenge for Bitcoin’s recovery.",
-      "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796820815,
       "image_candidates": [],
       "license_url": null,
       "image": null,
