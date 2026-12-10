@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-09",
-  "generated_at_utc": "2026-12-09 17:05:13 UTC",
+  "generated_at_utc": "2026-12-09 23:05:13 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-09T17:05:04.435051+00:00",
+    "collected_at": "2026-12-09T23:05:04.296306+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 7,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -51,12 +51,12 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 4,
-        "within_window": 13,
-        "eligible": 6,
+        "within_window": 10,
+        "eligible": 4,
         "rejected": {
-          "topic_author_or_category": 5,
+          "topic_author_or_category": 4,
           "unreviewed_link": 2,
-          "older_than_window": 7
+          "older_than_window": 10
         }
       },
       {
@@ -89,11 +89,11 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 0,
-        "within_window": 4,
+        "within_window": 2,
         "eligible": 1,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 21
+          "topic_author_or_category": 1,
+          "older_than_window": 23
         }
       },
       {
@@ -101,12 +101,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 0,
-        "within_window": 1,
+        "within_24h": 1,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 1,
-          "older_than_window": 14
+          "unreviewed_link": 2,
+          "older_than_window": 13
         }
       },
       {
@@ -127,11 +127,11 @@
         "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
         "status": "ok",
         "entries": 15,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 2,
         "rejected": {
-          "older_than_window": 15
+          "older_than_window": 13
         }
       },
       {
@@ -162,10 +162,10 @@
         "source": "Ethereum Foundation",
         "url": "https://blog.ethereum.org/feed.xml",
         "status": "ok",
-        "entries": 652,
-        "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "entries": 653,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 2,
         "rejected": {
           "older_than_window": 651
         }
@@ -211,46 +211,62 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 2,
         "rejected": {
-          "older_than_window": 20
+          "older_than_window": 18
         }
       }
     ],
     "eligible_by_source": {
+      "Federal Reserve Board": 4,
       "NewsBTC": 10,
-      "Cryptonews": 6,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 2,
       "SEC": 1,
-      "U.S. Bureau of Economic Analysis": 1,
-      "Ethereum Foundation": 1
+      "U.S. Bureau of Economic Analysis": 1
     },
     "unique_by_source": {
+      "Federal Reserve Board": 2,
       "NewsBTC": 10,
-      "Cryptonews": 6,
+      "Cryptonews": 4,
+      "Ethereum Foundation": 2,
       "SEC": 1,
-      "U.S. Bureau of Economic Analysis": 1,
-      "Ethereum Foundation": 1
+      "U.S. Bureau of Economic Analysis": 1
     },
     "selected_by_source": {
-      "NewsBTC": 5,
-      "Cryptonews": 4,
+      "Federal Reserve Board": 2,
+      "NewsBTC": 3,
+      "Cryptonews": 3,
+      "Ethereum Foundation": 2,
       "SEC": 1,
-      "U.S. Bureau of Economic Analysis": 1,
-      "Ethereum Foundation": 1
+      "U.S. Bureau of Economic Analysis": 1
     }
   },
   "count": 12,
   "items": [
     {
-      "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
-      "summary": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "summary": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796842800,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
+      "link": "https://www.newsbtc.com/crypto-news/france-privacy-coins-crypto-mixers-bill/",
+      "summary": "French lawmakers have proposed five-year prison terms and €375,000 fines for certain private crypto transactions. Monero and Zcash users could be affected.",
       "source": "NewsBTC",
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
-      "pub_ts": 1796834647,
+      "pub_ts": 1796840280,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -264,6 +280,19 @@
       "date": "2026-12-09",
       "date_human": "Dec 9, 2026",
       "pub_ts": 1796832934,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Introducing the Ethereum Kernel",
+      "link": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
+      "summary": "Ethereum runs on work most people never see: client software updated for every upgrade, testing that keeps hard forks smooth, and security bugs handled discreetly before anyone can exploit them. Most of it is open source work that serves as a public good: everyone benefits, whether or not they pay...",
+      "source": "Ethereum Foundation",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796774400,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -296,6 +325,45 @@
       "image_local": null
     },
     {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796842800,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
+      "summary": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
+      "source": "NewsBTC",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796834647,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
+      "link": "https://cryptonews.com/news/dol-401k-crypto-safe-harbor-rule/",
+      "summary": "The Labor Department finalized a 401(k) safe harbor for fiduciaries picking investments, crypto included, four years after urging \"extreme care\" on crypto.",
+      "source": "Cryptonews",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796823562,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
       "title": "PQAI #2: Cryptographic War Mode",
       "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
       "summary": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQAI). New information is emerging daily, and EF priorities have shifted accordingly. The direction of travel is clear even if the precise forms of the threats have not emerged. The actions...",
@@ -322,32 +390,6 @@
       "image_local": null
     },
     {
-      "title": "Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
-      "link": "https://cryptonews.com/news/dol-401k-crypto-safe-harbor-rule/",
-      "summary": "The Labor Department finalized a 401(k) safe harbor for fiduciaries picking investments, crypto included, four years after urging \"extreme care\" on crypto.",
-      "source": "Cryptonews",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796823562,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
-      "summary": "US spot Bitcoin ETFs took in $632 million on December 7 and 8, with Fidelity leading the recovery after six weeks of heavy withdrawals.",
-      "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796811219,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
       "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
       "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.",
@@ -355,45 +397,6 @@
       "date": "2026-12-08",
       "date_human": "Dec 8, 2026",
       "pub_ts": 1796717714,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-foundation-quantum-ai-war-mode/",
-      "summary": "The Ethereum Foundation has targeted Q1 2027 for Hegotá, an upgrade intended to strengthen security against quantum and AI threats. Existing wallets still need a way to migrate.",
-      "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796804661,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research",
-      "link": "https://cryptonews.com/news/nsa-ai-cryptography-restrictions-labs-pause/",
-      "summary": "The NSA asked OpenAI, Anthropic and Google to pause AI cryptography research and is weighing the strictest US cryptography limits since the 1990s, according to two people familiar with the matter.",
-      "source": "Cryptonews",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796717694,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Circle's USDC and EURC Get UK Green Light for Securities Trials",
-      "link": "https://www.newsbtc.com/crypto-news/usdc-eurc-uk-securities-settlement/",
-      "summary": "Circle says UK regulators will allow USDC and EURC for securities settlement in the Digital Securities Sandbox, with approvals granted individually.",
-      "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796791881,
       "image_candidates": [],
       "license_url": null,
       "image": null,
