@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-10",
-  "generated_at_utc": "2026-12-10 11:05:14 UTC",
+  "generated_at_utc": "2026-12-10 17:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-10T11:05:05.701560+00:00",
+    "collected_at": "2026-12-10T17:05:03.671736+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
+        "within_24h": 6,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -37,12 +37,12 @@
         "url": "https://www.nist.gov/news-events/news/rss.xml",
         "status": "ok",
         "entries": 40,
-        "within_24h": 1,
-        "within_window": 2,
+        "within_24h": 0,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 38
+          "topic_author_or_category": 1,
+          "older_than_window": 39
         }
       },
       {
@@ -50,13 +50,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 6,
-        "within_window": 9,
+        "within_24h": 2,
+        "within_window": 6,
         "eligible": 3,
         "rejected": {
-          "topic_author_or_category": 4,
-          "unreviewed_link": 2,
-          "older_than_window": 11
+          "topic_author_or_category": 3,
+          "older_than_window": 14
         }
       },
       {
@@ -64,11 +63,11 @@
         "url": "https://www.bls.gov/feed/cpi.rss",
         "status": "ok",
         "entries": 12,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 12
+          "older_than_window": 11
         }
       },
       {
@@ -76,7 +75,7 @@
         "url": "https://apps.bea.gov/rss/rss.xml",
         "status": "ok",
         "entries": 51,
-        "within_24h": 0,
+        "within_24h": 1,
         "within_window": 1,
         "eligible": 1,
         "rejected": {
@@ -88,12 +87,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 0,
-        "within_window": 2,
-        "eligible": 1,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 0,
         "rejected": {
           "topic_author_or_category": 1,
-          "older_than_window": 23
+          "older_than_window": 24
         }
       },
       {
@@ -138,11 +137,11 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 2,
         "rejected": {
-          "older_than_window": 10
+          "older_than_window": 8
         }
       },
       {
@@ -210,41 +209,97 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 2,
-        "within_window": 2,
+        "within_24h": 3,
+        "within_window": 3,
         "eligible": 2,
         "rejected": {
-          "older_than_window": 18
+          "topic_author_or_category": 1,
+          "older_than_window": 17
         }
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 3,
       "NewsBTC": 10,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1,
+      "Cryptonews": 3,
       "Federal Reserve Board": 4,
-      "Ethereum Foundation": 1,
-      "SEC": 1,
-      "U.S. Bureau of Economic Analysis": 1
+      "Ethereum Foundation": 1
     },
     "unique_by_source": {
-      "Cryptonews": 3,
       "NewsBTC": 10,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1,
+      "Cryptonews": 3,
       "Federal Reserve Board": 2,
-      "Ethereum Foundation": 1,
-      "SEC": 1,
-      "U.S. Bureau of Economic Analysis": 1
+      "Ethereum Foundation": 1
     },
     "selected_by_source": {
-      "Cryptonews": 3,
-      "NewsBTC": 4,
+      "NewsBTC": 3,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1,
+      "Cryptonews": 2,
       "Federal Reserve Board": 2,
-      "Ethereum Foundation": 1,
-      "SEC": 1,
-      "U.S. Bureau of Economic Analysis": 1
+      "Ethereum Foundation": 1
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "XRP Open Interest on Binance Plunges 22%: Is the Sell Off Losing Steam?",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-open-interest-binance-market-cap/",
+      "summary": "Binance XRP open interest averaged $229 million over seven days, down about 22%. Lower futures exposure and falling trading volume raise questions about the recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918914,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
+      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all sizes.",
+      "source": "OCC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918401,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Iowa. Real personal income for the nation increased 2.5 percent in 2025.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796909400,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "summary": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796907644,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
     {
       "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
       "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
@@ -253,19 +308,6 @@
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
       "pub_ts": 1796890028,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-37500-btc/",
-      "summary": "Bitcoin exchange net inflows reportedly reached 37,500 BTC last week, but fresh withdrawals and returning ETF demand offer a different picture of the recovery.",
-      "source": "NewsBTC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796889703,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -298,26 +340,26 @@
       "image_local": null
     },
     {
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
-      "source": "SEC",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796738793,
+      "title": "Trump Linked Crypto Firm Sinks Below $10 Million, Risks Nasdaq Delisting",
+      "link": "https://www.newsbtc.com/altcoin-news/trump-linked-crypto-firm-ai-financial/",
+      "summary": "AI Financial’s $1.5 billion World Liberty Financial deal has been followed by a steep decline in its stock. A reverse split is now scheduled as the firm faces a Nasdaq deadline.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796910475,
       "image_candidates": [],
       "license_url": null,
       "image": null,
       "image_local": null
     },
     {
-      "title": "U.S. International Trade in Goods and Services, October 2026",
-      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
-      "source": "U.S. Bureau of Economic Analysis",
-      "date": "2026-12-08",
-      "date_human": "Dec 8, 2026",
-      "pub_ts": 1796736600,
+      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
+      "source": "OCC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918400,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -337,19 +379,6 @@
       "image_local": null
     },
     {
-      "title": "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
-      "link": "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
-      "summary": "Hong Kong has approved wider tax exemptions covering digital assets to attract global funds and family offices. The decision could make crypto investments more attractive to institutional investors.",
-      "source": "NewsBTC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796875440,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -363,39 +392,13 @@
       "image_local": null
     },
     {
-      "title": "Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
-      "link": "https://cryptonews.com/news/dol-401k-crypto-safe-harbor-rule/",
-      "summary": "The Labor Department finalized a 401(k) safe harbor for fiduciaries picking investments, crypto included, four years after urging \"extreme care\" on crypto.",
-      "source": "Cryptonews",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796823562,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
-      "link": "https://www.newsbtc.com/crypto-news/france-privacy-coins-crypto-mixers-bill/",
-      "summary": "French lawmakers have proposed five-year prison terms and €375,000 fines for certain private crypto transactions. Monero and Zcash users could be affected.",
+      "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-paypal-quantum-security/",
+      "summary": "Coinbase, PayPal and Ripple are among 83 organizations pledging to publish quantum security plans. The biggest challenge may be getting exchanges, wallets and blockchains ready to work together.",
       "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796840280,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
-      "summary": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
-      "source": "NewsBTC",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796834647,
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796908436,
       "image_candidates": [],
       "license_url": null,
       "image": null,
