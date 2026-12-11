@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-11",
-  "generated_at_utc": "2026-12-11 05:05:10 UTC",
+  "generated_at_utc": "2026-12-11 11:05:09 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-11T05:05:01.909411+00:00",
+    "collected_at": "2026-12-11T11:05:01.950596+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 9,
+        "within_24h": 10,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -51,11 +51,11 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 3,
-        "within_window": 7,
-        "eligible": 4,
+        "within_window": 9,
+        "eligible": 5,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 13
+          "topic_author_or_category": 4,
+          "older_than_window": 11
         }
       },
       {
@@ -100,7 +100,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -221,7 +221,7 @@
     ],
     "eligible_by_source": {
       "NewsBTC": 10,
-      "Cryptonews": 4,
+      "Cryptonews": 5,
       "OCC": 2,
       "U.S. Bureau of Economic Analysis": 1,
       "U.S. Bureau of Labor Statistics": 1,
@@ -229,7 +229,7 @@
     },
     "unique_by_source": {
       "NewsBTC": 10,
-      "Cryptonews": 4,
+      "Cryptonews": 5,
       "OCC": 2,
       "U.S. Bureau of Economic Analysis": 1,
       "U.S. Bureau of Labor Statistics": 1,
@@ -247,26 +247,26 @@
   "count": 12,
   "items": [
     {
-      "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
-      "link": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
-      "summary": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
+      "title": "Ethereum Open Interest Hits 2.8M ETH on Binance Despite the Price Slump",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-open-interest-binance-2-8-million-eth/",
+      "summary": "Binance Ethereum open interest has reached its highest seven-day average in ETH terms since June, despite falling to $4 billion in dollar terms. The difference offers an important clue about futures market exposure.",
       "source": "NewsBTC",
       "date": "2026-12-11",
       "date_human": "Dec 11, 2026",
-      "pub_ts": 1796958391,
+      "pub_ts": 1796983164,
       "image_candidates": [],
       "license_url": null,
       "image": null,
       "image_local": null
     },
     {
-      "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
-      "link": "https://cryptonews.com/news/binance-cyber-mainnet-support-ends/",
-      "summary": "Binance has stopped CYBER deposits and withdrawals via the Cyber mainnet after the Cyber team decided to wind the network down.",
+      "title": "Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware",
+      "link": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
+      "summary": "Robert Clarke says Ledger devices older than OS 2.6.0 can expose Taproot private keys; wallets holding bc1p addresses have reportedly been drained.",
       "source": "Cryptonews",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796945768,
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796976441,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -325,26 +325,26 @@
       "image_local": null
     },
     {
-      "title": "Bitcoin Transfers to Binance Reveal Where Traders Turn During a Crash",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-transfers-binance-crash/",
-      "summary": "Bitcoin transfers to Binance surged during December’s sell-off before falling back to 467. Trading volume and market share tell a more nuanced story about the exchange’s role in the crash.",
+      "title": "Bitcoin Quantum Risk: Can 33% of BTC Supply Be Protected?",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-exposed-supply/",
+      "summary": "A December 10 tracker puts Bitcoin with exposed public keys at 6.64 million BTC, or 33% of supply. Wallet changes can reduce exposure, but older coins pose a harder challenge.",
       "source": "NewsBTC",
       "date": "2026-12-11",
       "date_human": "Dec 11, 2026",
-      "pub_ts": 1796957062,
+      "pub_ts": 1796971780,
       "image_candidates": [],
       "license_url": null,
       "image": null,
       "image_local": null
     },
     {
-      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
-      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
-      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
+      "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
+      "link": "https://cryptonews.com/news/binance-cyber-mainnet-support-ends/",
+      "summary": "Binance has stopped CYBER deposits and withdrawals via the Cyber mainnet after the Cyber team decided to wind the network down.",
       "source": "Cryptonews",
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
-      "pub_ts": 1796890028,
+      "pub_ts": 1796945768,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -377,26 +377,26 @@
       "image_local": null
     },
     {
-      "title": "Strategy Stock Trades at a 32% Discount to Its Bitcoin Holdings",
-      "link": "https://www.newsbtc.com/bitcoin-news/strategy-stock-bitcoin-holdings-discount/",
-      "summary": "A December 10 treasury dashboard shows Strategy’s common equity valued $12.8 billion below its Bitcoin holdings. Its latest filing reveals how the company is allocating new capital.",
+      "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
+      "summary": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
       "source": "NewsBTC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796929907,
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796958391,
       "image_candidates": [],
       "license_url": null,
       "image": null,
       "image_local": null
     },
     {
-      "title": "Tempo forms 28-firm post-quantum group with Stripe and Coinbase for Q1 2027",
-      "link": "https://cryptonews.com/news/tempo-post-quantum-readiness-group-stripe-coinbase/",
-      "summary": "Stablecoin chain Tempo formed a Post-Quantum Readiness Group with 27 other projects including Stripe, Coinbase and Uniswap, targeting migration by Q1 2027.",
+      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
+      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
       "source": "Cryptonews",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796832934,
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796890028,
       "image_candidates": [],
       "license_url": null,
       "image": null,
