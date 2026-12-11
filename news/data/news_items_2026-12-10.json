@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-10",
-  "generated_at_utc": "2026-12-10 17:05:14 UTC",
+  "generated_at_utc": "2026-12-10 23:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-10T17:05:03.671736+00:00",
+    "collected_at": "2026-12-10T23:05:05.911029+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
+        "within_24h": 8,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -100,7 +100,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
+        "within_24h": 1,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -125,7 +125,7 @@
         "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
+        "within_24h": 0,
         "within_window": 2,
         "eligible": 2,
         "rejected": {
@@ -209,7 +209,7 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
+        "within_24h": 1,
         "within_window": 3,
         "eligible": 2,
         "rejected": {
@@ -249,13 +249,13 @@
   "count": 12,
   "items": [
     {
-      "title": "XRP Open Interest on Binance Plunges 22%: Is the Sell Off Losing Steam?",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-open-interest-binance-market-cap/",
-      "summary": "Binance XRP open interest averaged $229 million over seven days, down about 22%. Lower futures exposure and falling trading volume raise questions about the recovery.",
+      "title": "Strategy Stock Trades at a 32% Discount to Its Bitcoin Holdings",
+      "link": "https://www.newsbtc.com/bitcoin-news/strategy-stock-bitcoin-holdings-discount/",
+      "summary": "A December 10 treasury dashboard shows Strategy’s common equity valued $12.8 billion below its Bitcoin holdings. Its latest filing reveals how the company is allocating new capital.",
       "source": "NewsBTC",
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
-      "pub_ts": 1796918914,
+      "pub_ts": 1796929907,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -340,13 +340,13 @@
       "image_local": null
     },
     {
-      "title": "Trump Linked Crypto Firm Sinks Below $10 Million, Risks Nasdaq Delisting",
-      "link": "https://www.newsbtc.com/altcoin-news/trump-linked-crypto-firm-ai-financial/",
-      "summary": "AI Financial’s $1.5 billion World Liberty Financial deal has been followed by a steep decline in its stock. A reverse split is now scheduled as the firm faces a Nasdaq deadline.",
+      "title": "Bitwise: Crypto Market Could Hit New All Time Highs on One Condition",
+      "link": "https://www.newsbtc.com/bitcoin-news/crypto-market-quantum-upgrades/",
+      "summary": "Bitwise CIO Matt Hougan believes quantum-resistant blockchain upgrades could bring the crypto market back to record highs. Bitcoin, Ethereum and Solana face different challenges in getting there.",
       "source": "NewsBTC",
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
-      "pub_ts": 1796910475,
+      "pub_ts": 1796927154,
       "image_candidates": [],
       "license_url": null,
       "image": null,
@@ -392,13 +392,13 @@
       "image_local": null
     },
     {
-      "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
-      "link": "https://www.newsbtc.com/crypto-news/coinbase-paypal-quantum-security/",
-      "summary": "Coinbase, PayPal and Ripple are among 83 organizations pledging to publish quantum security plans. The biggest challenge may be getting exchanges, wallets and blockchains ready to work together.",
+      "title": "Bitcoin Quantum Risk Drops After 600,000 BTC Move to Safer Wallets",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-600000-btc/",
+      "summary": "More than 600,000 BTC have reportedly moved to addresses with hidden public keys. But moving coins alone cannot solve Bitcoin’s quantum computing problem.",
       "source": "NewsBTC",
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
-      "pub_ts": 1796908436,
+      "pub_ts": 1796926250,
       "image_candidates": [],
       "license_url": null,
       "image": null,

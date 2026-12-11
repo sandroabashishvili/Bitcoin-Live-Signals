@@ -1,0 +1,406 @@
+{
+  "day_iso": "2026-12-11",
+  "generated_at_utc": "2026-12-11 05:05:10 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-11T05:05:01.909411+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 9,
+        "within_window": 10,
+        "eligible": 10,
+        "rejected": {}
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 39
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 3,
+        "within_window": 7,
+        "eligible": 4,
+        "rejected": {
+          "topic_author_or_category": 3,
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 24
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 2,
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 2,
+        "eligible": 2,
+        "rejected": {
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 3,
+        "within_window": 3,
+        "eligible": 2,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 7
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 653,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 653
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 1,
+        "within_window": 3,
+        "eligible": 2,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 17
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 4,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1,
+      "Federal Reserve Board": 4
+    },
+    "unique_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 4,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1,
+      "Federal Reserve Board": 2
+    },
+    "selected_by_source": {
+      "NewsBTC": 3,
+      "Cryptonews": 3,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1,
+      "Federal Reserve Board": 2
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
+      "summary": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796958391,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
+      "link": "https://cryptonews.com/news/binance-cyber-mainnet-support-ends/",
+      "summary": "Binance has stopped CYBER deposits and withdrawals via the Cyber mainnet after the Cyber team decided to wind the network down.",
+      "source": "Cryptonews",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796945768,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
+      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all sizes.",
+      "source": "OCC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918401,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Iowa. Real personal income for the nation increased 2.5 percent in 2025.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796909400,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "summary": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796907644,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "summary": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796842800,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Transfers to Binance Reveal Where Traders Turn During a Crash",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-transfers-binance-crash/",
+      "summary": "Bitcoin transfers to Binance surged during December’s sell-off before falling back to 467. Trading volume and market share tell a more nuanced story about the exchange’s role in the crash.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796957062,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
+      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
+      "source": "Cryptonews",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796890028,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
+      "source": "OCC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918400,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796842800,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Strategy Stock Trades at a 32% Discount to Its Bitcoin Holdings",
+      "link": "https://www.newsbtc.com/bitcoin-news/strategy-stock-bitcoin-holdings-discount/",
+      "summary": "A December 10 treasury dashboard shows Strategy’s common equity valued $12.8 billion below its Bitcoin holdings. Its latest filing reveals how the company is allocating new capital.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796929907,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Tempo forms 28-firm post-quantum group with Stripe and Coinbase for Q1 2027",
+      "link": "https://cryptonews.com/news/tempo-post-quantum-readiness-group-stripe-coinbase/",
+      "summary": "Stablecoin chain Tempo formed a Post-Quantum Readiness Group with 27 other projects including Stripe, Coinbase and Uniswap, targeting migration by Q1 2027.",
+      "source": "Cryptonews",
+      "date": "2026-12-09",
+      "date_human": "Dec 9, 2026",
+      "pub_ts": 1796832934,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
