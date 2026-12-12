@@ -90,12 +90,30 @@
 
 .news-card-media,
 .news-card-placeholder {
+  position: relative;
+  overflow: hidden;
   display: block;
   aspect-ratio: 16 / 9;
   background:
     radial-gradient(circle at top left, rgba(115, 193, 255, 0.18), transparent 45%),
     linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01)),
     rgba(255,255,255,0.025);
+}
+
+.news-ai-badge {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 3px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(7, 13, 25, 0.76);
+  color: rgba(241, 245, 249, 0.88);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  pointer-events: none;
 }
 
 .news-card-media img {

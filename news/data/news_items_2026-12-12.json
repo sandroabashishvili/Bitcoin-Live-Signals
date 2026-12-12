@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-12",
-  "generated_at_utc": "2026-12-12 11:05:12 UTC",
+  "generated_at_utc": "2026-12-12 17:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-12T11:05:03.036122+00:00",
+    "collected_at": "2026-12-12T17:05:04.375287+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,10 +27,12 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 1,
-        "within_window": 10,
-        "eligible": 10,
-        "rejected": {}
+        "within_24h": 0,
+        "within_window": 8,
+        "eligible": 8,
+        "rejected": {
+          "older_than_window": 2
+        }
       },
       {
         "source": "NIST",
@@ -49,7 +51,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 4,
         "eligible": 3,
         "rejected": {
@@ -63,10 +65,10 @@
         "status": "ok",
         "entries": 12,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 11
+          "older_than_window": 12
         }
       },
       {
@@ -75,10 +77,10 @@
         "status": "ok",
         "entries": 51,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 50
+          "older_than_window": 51
         }
       },
       {
@@ -86,12 +88,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 4,
-        "within_window": 5,
+        "within_24h": 2,
+        "within_window": 4,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 5,
-          "older_than_window": 20
+          "topic_author_or_category": 4,
+          "older_than_window": 21
         }
       },
       {
@@ -136,11 +138,11 @@
         "status": "ok",
         "entries": 10,
         "within_24h": 0,
-        "within_window": 3,
-        "eligible": 2,
+        "within_window": 1,
+        "eligible": 0,
         "rejected": {
           "topic_author_or_category": 1,
-          "older_than_window": 7
+          "older_than_window": 9
         }
       },
       {
@@ -208,38 +210,29 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 1,
-        "within_window": 2,
+        "within_24h": 0,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 18
+          "topic_author_or_category": 1,
+          "older_than_window": 19
         }
       }
     ],
     "eligible_by_source": {
       "Cryptonews": 3,
-      "NewsBTC": 10,
-      "Bitcoin Optech": 1,
-      "OCC": 2,
-      "U.S. Bureau of Economic Analysis": 1,
-      "U.S. Bureau of Labor Statistics": 1
+      "NewsBTC": 8,
+      "Bitcoin Optech": 1
     },
     "unique_by_source": {
       "Cryptonews": 3,
-      "NewsBTC": 10,
-      "Bitcoin Optech": 1,
-      "OCC": 2,
-      "U.S. Bureau of Economic Analysis": 1,
-      "U.S. Bureau of Labor Statistics": 1
+      "NewsBTC": 8,
+      "Bitcoin Optech": 1
     },
     "selected_by_source": {
       "Cryptonews": 3,
-      "NewsBTC": 4,
-      "Bitcoin Optech": 1,
-      "OCC": 2,
-      "U.S. Bureau of Economic Analysis": 1,
-      "U.S. Bureau of Labor Statistics": 1
+      "NewsBTC": 8,
+      "Bitcoin Optech": 1
     }
   },
   "count": 12,
@@ -254,8 +247,8 @@
       "pub_ts": 1797005163,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_19fffbaa8789.webp",
+      "image_local": "../assets/news/2026-12-12/ai_19fffbaa8789.webp"
     },
     {
       "title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit",
@@ -267,8 +260,8 @@
       "pub_ts": 1796992632,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_f86d16db0cfc.webp",
+      "image_local": "../assets/news/2026-12-12/ai_f86d16db0cfc.webp"
     },
     {
       "title": "Bitcoin Optech Newsletter #435",
@@ -280,47 +273,8 @@
       "pub_ts": 1796947200,
       "image_candidates": [],
       "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
-      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all sizes.",
-      "source": "OCC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796918401,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Iowa. Real personal income for the nation increased 2.5 percent in 2025.",
-      "source": "U.S. Bureau of Economic Analysis",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796909400,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
-      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-      "summary": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).",
-      "source": "U.S. Bureau of Labor Statistics",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796907644,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_e73432a50c9f.webp",
+      "image_local": "../assets/news/2026-12-12/ai_e73432a50c9f.webp"
     },
     {
       "title": "Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware",
@@ -332,8 +286,8 @@
       "pub_ts": 1796976441,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_cfdfe4b30b4c.webp",
+      "image_local": "../assets/news/2026-12-12/ai_cfdfe4b30b4c.webp"
     },
     {
       "title": "Ethereum Open Interest Hits 2.8M ETH on Binance Despite the Price Slump",
@@ -345,21 +299,8 @@
       "pub_ts": 1796983164,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
-      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
-      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
-      "source": "OCC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796918400,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_db8d790bdfe0.webp",
+      "image_local": "../assets/news/2026-12-12/ai_db8d790bdfe0.webp"
     },
     {
       "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
@@ -371,8 +312,8 @@
       "pub_ts": 1796945768,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_40b1dfe3bcaf.webp",
+      "image_local": "../assets/news/2026-12-12/ai_40b1dfe3bcaf.webp"
     },
     {
       "title": "Bitcoin Quantum Risk: Can 33% of BTC Supply Be Protected?",
@@ -384,8 +325,8 @@
       "pub_ts": 1796971780,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_c457a98d72e6.webp",
+      "image_local": "../assets/news/2026-12-12/ai_c457a98d72e6.webp"
     },
     {
       "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
@@ -397,8 +338,60 @@
       "pub_ts": 1796958391,
       "image_candidates": [],
       "license_url": null,
-      "image": null,
-      "image_local": null
+      "image": "../assets/news/2026-12-12/ai_6c8fba835883.webp",
+      "image_local": "../assets/news/2026-12-12/ai_6c8fba835883.webp"
+    },
+    {
+      "title": "Bitcoin Transfers to Binance Reveal Where Traders Turn During a Crash",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-transfers-binance-crash/",
+      "summary": "Bitcoin transfers to Binance surged during December’s sell-off before falling back to 467. Trading volume and market share tell a more nuanced story about the exchange’s role in the crash.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796957062,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-12/ai_b2f1ad075ffe.webp",
+      "image_local": "../assets/news/2026-12-12/ai_b2f1ad075ffe.webp"
+    },
+    {
+      "title": "Strategy Stock Trades at a 32% Discount to Its Bitcoin Holdings",
+      "link": "https://www.newsbtc.com/bitcoin-news/strategy-stock-bitcoin-holdings-discount/",
+      "summary": "A December 10 treasury dashboard shows Strategy’s common equity valued $12.8 billion below its Bitcoin holdings. Its latest filing reveals how the company is allocating new capital.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796929907,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-12/ai_f638ffddbdfa.webp",
+      "image_local": "../assets/news/2026-12-12/ai_f638ffddbdfa.webp"
+    },
+    {
+      "title": "Bitwise: Crypto Market Could Hit New All Time Highs on One Condition",
+      "link": "https://www.newsbtc.com/bitcoin-news/crypto-market-quantum-upgrades/",
+      "summary": "Bitwise CIO Matt Hougan believes quantum-resistant blockchain upgrades could bring the crypto market back to record highs. Bitcoin, Ethereum and Solana face different challenges in getting there.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796927154,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-12/ai_9b286dfffecc.webp",
+      "image_local": "../assets/news/2026-12-12/ai_9b286dfffecc.webp"
+    },
+    {
+      "title": "Bitcoin Quantum Risk Drops After 600,000 BTC Move to Safer Wallets",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-600000-btc/",
+      "summary": "More than 600,000 BTC have reportedly moved to addresses with hidden public keys. But moving coins alone cannot solve Bitcoin’s quantum computing problem.",
+      "source": "NewsBTC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796926250,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-12/ai_c78652bbb1be.webp",
+      "image_local": "../assets/news/2026-12-12/ai_c78652bbb1be.webp"
     }
   ]
 }
