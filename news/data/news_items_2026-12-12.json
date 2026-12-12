@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-12",
-  "generated_at_utc": "2026-12-12 05:05:11 UTC",
+  "generated_at_utc": "2026-12-12 11:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-12T05:05:02.052579+00:00",
+    "collected_at": "2026-12-12T11:05:03.036122+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 3,
+        "within_24h": 1,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -49,12 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
-        "within_window": 6,
-        "eligible": 4,
+        "within_24h": 1,
+        "within_window": 4,
+        "eligible": 3,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 14
+          "topic_author_or_category": 1,
+          "older_than_window": 16
         }
       },
       {
@@ -100,11 +100,10 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 0,
-        "within_window": 1,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 1,
-          "older_than_window": 14
+          "older_than_window": 15
         }
       },
       {
@@ -219,7 +218,7 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 4,
+      "Cryptonews": 3,
       "NewsBTC": 10,
       "Bitcoin Optech": 1,
       "OCC": 2,
@@ -227,7 +226,7 @@
       "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
-      "Cryptonews": 4,
+      "Cryptonews": 3,
       "NewsBTC": 10,
       "Bitcoin Optech": 1,
       "OCC": 2,
@@ -235,8 +234,8 @@
       "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
-      "Cryptonews": 4,
-      "NewsBTC": 3,
+      "Cryptonews": 3,
+      "NewsBTC": 4,
       "Bitcoin Optech": 1,
       "OCC": 2,
       "U.S. Bureau of Economic Analysis": 1,
@@ -389,13 +388,13 @@
       "image_local": null
     },
     {
-      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
-      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
-      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
-      "source": "Cryptonews",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796890028,
+      "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
+      "summary": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796958391,
       "image_candidates": [],
       "license_url": null,
       "image": null,
