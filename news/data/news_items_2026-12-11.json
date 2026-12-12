@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-11",
-  "generated_at_utc": "2026-12-11 17:05:10 UTC",
+  "generated_at_utc": "2026-12-11 23:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-11T17:05:01.994479+00:00",
+    "collected_at": "2026-12-11T23:05:02.702176+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 5,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -86,12 +86,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 2,
-        "within_window": 3,
+        "within_24h": 4,
+        "within_window": 5,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 22
+          "topic_author_or_category": 5,
+          "older_than_window": 20
         }
       },
       {
@@ -100,11 +100,11 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "unreviewed_link": 2,
-          "older_than_window": 13
+          "unreviewed_link": 1,
+          "older_than_window": 14
         }
       },
       {
@@ -125,10 +125,10 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 0,
-        "within_window": 2,
-        "eligible": 2,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 13
+          "older_than_window": 15
         }
       },
       {
@@ -136,7 +136,7 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 3,
         "eligible": 2,
         "rejected": {
@@ -210,11 +210,11 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 1,
-        "within_window": 4,
-        "eligible": 2,
+        "within_window": 2,
+        "eligible": 0,
         "rejected": {
           "topic_author_or_category": 2,
-          "older_than_window": 16
+          "older_than_window": 18
         }
       }
     ],
@@ -224,8 +224,7 @@
       "Bitcoin Optech": 1,
       "OCC": 2,
       "U.S. Bureau of Economic Analysis": 1,
-      "U.S. Bureau of Labor Statistics": 1,
-      "Federal Reserve Board": 4
+      "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
       "Cryptonews": 4,
@@ -233,17 +232,15 @@
       "Bitcoin Optech": 1,
       "OCC": 2,
       "U.S. Bureau of Economic Analysis": 1,
-      "U.S. Bureau of Labor Statistics": 1,
-      "Federal Reserve Board": 2
+      "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
-      "Cryptonews": 3,
-      "NewsBTC": 2,
+      "Cryptonews": 4,
+      "NewsBTC": 3,
       "Bitcoin Optech": 1,
       "OCC": 2,
       "U.S. Bureau of Economic Analysis": 1,
-      "U.S. Bureau of Labor Statistics": 1,
-      "Federal Reserve Board": 2
+      "U.S. Bureau of Labor Statistics": 1
     }
   },
   "count": 12,
@@ -327,19 +324,6 @@
       "image_local": null
     },
     {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "summary": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve Board",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796842800,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware",
       "link": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
       "summary": "Robert Clarke says Ledger devices older than OS 2.6.0 can expose Taproot private keys; wallets holding bc1p addresses have reportedly been drained.",
@@ -379,19 +363,6 @@
       "image_local": null
     },
     {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Federal Reserve Board",
-      "date": "2026-12-09",
-      "date_human": "Dec 9, 2026",
-      "pub_ts": 1796842800,
-      "image_candidates": [],
-      "license_url": null,
-      "image": null,
-      "image_local": null
-    },
-    {
       "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
       "link": "https://cryptonews.com/news/binance-cyber-mainnet-support-ends/",
       "summary": "Binance has stopped CYBER deposits and withdrawals via the Cyber mainnet after the Cyber team decided to wind the network down.",
@@ -399,6 +370,32 @@
       "date": "2026-12-10",
       "date_human": "Dec 10, 2026",
       "pub_ts": 1796945768,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Quantum Risk: Can 33% of BTC Supply Be Protected?",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-exposed-supply/",
+      "summary": "A December 10 tracker puts Bitcoin with exposed public keys at 6.64 million BTC, or 33% of supply. Wallet changes can reduce exposure, but older coins pose a harder challenge.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796971780,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
+      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
+      "source": "Cryptonews",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796890028,
       "image_candidates": [],
       "license_url": null,
       "image": null,

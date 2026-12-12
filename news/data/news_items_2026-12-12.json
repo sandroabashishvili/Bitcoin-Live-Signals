@@ -1,0 +1,405 @@
+{
+  "day_iso": "2026-12-12",
+  "generated_at_utc": "2026-12-12 05:05:11 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-12T05:05:02.052579+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 3,
+        "within_window": 10,
+        "eligible": 10,
+        "rejected": {}
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 3,
+        "within_window": 6,
+        "eligible": 4,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 14
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 4,
+        "within_window": 5,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 5,
+          "older_than_window": 20
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 1,
+          "older_than_window": 14
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 3,
+        "eligible": 2,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 7
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 653,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 653
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 18
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "Cryptonews": 4,
+      "NewsBTC": 10,
+      "Bitcoin Optech": 1,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1
+    },
+    "unique_by_source": {
+      "Cryptonews": 4,
+      "NewsBTC": 10,
+      "Bitcoin Optech": 1,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1
+    },
+    "selected_by_source": {
+      "Cryptonews": 4,
+      "NewsBTC": 3,
+      "Bitcoin Optech": 1,
+      "OCC": 2,
+      "U.S. Bureau of Economic Analysis": 1,
+      "U.S. Bureau of Labor Statistics": 1
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "SEC staff grants no-action relief for Fiat Chain's ‘use it or lose it' WIT token",
+      "link": "https://cryptonews.com/news/sec-fiat-chain-wit-no-action-letter/",
+      "summary": "SEC staff told the Fiat Chain Foundation it will not recommend enforcement action over its unregistered WIT governance token, whose holders forfeit their tokens if they skip a quarterly grant vote.",
+      "source": "Cryptonews",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1797005163,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
+      "summary": "About 1.5 million ETH is waiting to exit Ethereum staking, more than three times the amount waiting to enter. The gap could increase liquid ETH supply if new deposits fail to keep up.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796992632,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Optech Newsletter #435",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
+      "summary": "This week’s newsletter summarizes a proposed design for a Bitcoin cryptography upgrade, describes a draft BIP defining a canonical form for output script descriptors, links to a draft BIP for the messages exchanged between wallets and hardware signing devices, and relays a proposal for a protocol that lets home miners mine directly against their own Bitcoin Core node. Also included are our regular sections describing recent changes to services and client software, summarizing popular questions and answers from the Bitcoin Stack Exchange, announcing new releases and release candidates, and desc",
+      "source": "Bitcoin Optech",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796947200,
+      "image_candidates": [],
+      "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
+      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all sizes.",
+      "source": "OCC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918401,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Iowa. Real personal income for the nation increased 2.5 percent in 2025.",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796909400,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "link": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "summary": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796907644,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware",
+      "link": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
+      "summary": "Robert Clarke says Ledger devices older than OS 2.6.0 can expose Taproot private keys; wallets holding bc1p addresses have reportedly been drained.",
+      "source": "Cryptonews",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796976441,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Ethereum Open Interest Hits 2.8M ETH on Binance Despite the Price Slump",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-open-interest-binance-2-8-million-eth/",
+      "summary": "Binance Ethereum open interest has reached its highest seven-day average in ETH terms since June, despite falling to $4 billion in dollar terms. The difference offers an important clue about futures market exposure.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796983164,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
+      "source": "OCC",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796918400,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
+      "link": "https://cryptonews.com/news/binance-cyber-mainnet-support-ends/",
+      "summary": "Binance has stopped CYBER deposits and withdrawals via the Cyber mainnet after the Cyber team decided to wind the network down.",
+      "source": "Cryptonews",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796945768,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "Bitcoin Quantum Risk: Can 33% of BTC Supply Be Protected?",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-exposed-supply/",
+      "summary": "A December 10 tracker puts Bitcoin with exposed public keys at 6.64 million BTC, or 33% of supply. Wallet changes can reduce exposure, but older coins pose a harder challenge.",
+      "source": "NewsBTC",
+      "date": "2026-12-11",
+      "date_human": "Dec 11, 2026",
+      "pub_ts": 1796971780,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    },
+    {
+      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
+      "link": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+      "summary": "ICE Futures U.S. told the CFTC its member firms can take Circle's USDC as futures margin collateral from December 21, the first stablecoin accepted at a major U.S. futures exchange.",
+      "source": "Cryptonews",
+      "date": "2026-12-10",
+      "date_human": "Dec 10, 2026",
+      "pub_ts": 1796890028,
+      "image_candidates": [],
+      "license_url": null,
+      "image": null,
+      "image_local": null
+    }
+  ]
+}
