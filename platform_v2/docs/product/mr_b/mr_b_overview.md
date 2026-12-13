@@ -153,7 +153,7 @@ Safe wording:
 - Portfolio:
   <https://sandro-abashishvili.de/>
 - LinkedIn:
-  <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
+  <https://www.linkedin.com/in/sandro-abashishvili/>
 
 Product documentation reviewed: 8 October 2026 against local implementation and
 the operating guide. This date does not certify the currently uploaded Custom

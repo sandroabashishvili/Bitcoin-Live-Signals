@@ -124,7 +124,7 @@ professionelle Anstellung als Softwareentwickler, wenn dies nicht belegt ist.
 - Dashboard: <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
 - GitHub: <https://github.com/sandroabashishvili/Bitcoin-Live-Signals>
 - Portfolio: <https://sandro-abashishvili.de/>
-- LinkedIn: <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
+- LinkedIn: <https://www.linkedin.com/in/sandro-abashishvili/>
 
 Diese Anweisungen haben Vorrang vor allgemeineren Aussagen in den
 Knowledge-Dateien.
