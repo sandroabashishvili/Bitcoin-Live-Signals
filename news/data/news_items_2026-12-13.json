@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-13",
-  "generated_at_utc": "2026-12-13 11:05:14 UTC",
+  "generated_at_utc": "2026-12-13 17:05:15 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-13T11:05:04.078077+00:00",
+    "collected_at": "2026-12-13T17:05:06.487264+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
+        "within_24h": 6,
         "within_window": 6,
         "eligible": 6,
         "rejected": {
@@ -51,7 +51,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
+        "within_24h": 4,
         "within_window": 4,
         "eligible": 3,
         "rejected": {
@@ -89,11 +89,11 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 0,
-        "within_window": 4,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 4,
-          "older_than_window": 21
+          "topic_author_or_category": 2,
+          "older_than_window": 23
         }
       },
       {
@@ -210,11 +210,10 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 0,
-        "within_window": 1,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 19
+          "older_than_window": 20
         }
       }
     ],
@@ -233,6 +232,32 @@
   },
   "count": 9,
   "items": [
+    {
+      "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
+      "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
+      "summary": "GameStop's fiscal Q3 filing shows it sold roughly 3,858 BTC for $328.7 million and holds zero digital assets, 18 months after its first purchase.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797180277,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-13/ai_49c28577bd70.webp",
+      "image_local": "../assets/news/2026-12-13/ai_49c28577bd70.webp"
+    },
+    {
+      "title": "Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19",
+      "link": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-wallet-upgrade/",
+      "summary": "Coinbase says most of the Bitcoin it holds is already resistant to quantum attacks, with a full cold-wallet upgrade targeted for January 19, 2027. But Bitcoin itself still needs a bigger security upgrade.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797167228,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-13/ai_1385f8c4fd72.webp",
+      "image_local": "../assets/news/2026-12-13/ai_1385f8c4fd72.webp"
+    },
     {
       "title": "Maxine Waters wins Financial Services chair nod 153-107, vows Trump crypto scrutiny",
       "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
@@ -286,19 +311,6 @@
       "image_local": "../assets/news/2026-12-13/ai_0f1737c3a29e.webp"
     },
     {
-      "title": "SEC staff grants no-action relief for Fiat Chain's ‘use it or lose it' WIT token",
-      "link": "https://cryptonews.com/news/sec-fiat-chain-wit-no-action-letter/",
-      "summary": "SEC staff told the Fiat Chain Foundation it will not recommend enforcement action over its unregistered WIT governance token, whose holders forfeit their tokens if they skip a quarterly grant vote.",
-      "source": "Cryptonews",
-      "date": "2026-12-11",
-      "date_human": "Dec 11, 2026",
-      "pub_ts": 1797005163,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-13/ai_19fffbaa8789.webp",
-      "image_local": "../assets/news/2026-12-13/ai_19fffbaa8789.webp"
-    },
-    {
       "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
       "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
@@ -336,19 +348,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-13/ai_23733c14d760.webp",
       "image_local": "../assets/news/2026-12-13/ai_23733c14d760.webp"
-    },
-    {
-      "title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
-      "summary": "About 1.5 million ETH is waiting to exit Ethereum staking, more than three times the amount waiting to enter. The gap could increase liquid ETH supply if new deposits fail to keep up.",
-      "source": "NewsBTC",
-      "date": "2026-12-11",
-      "date_human": "Dec 11, 2026",
-      "pub_ts": 1796992632,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-13/ai_f86d16db0cfc.webp",
-      "image_local": "../assets/news/2026-12-13/ai_f86d16db0cfc.webp"
     }
   ]
 }
