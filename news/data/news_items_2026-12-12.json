@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-12",
-  "generated_at_utc": "2026-12-12 17:05:14 UTC",
+  "generated_at_utc": "2026-12-12 23:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-12T17:05:04.375287+00:00",
+    "collected_at": "2026-12-12T23:05:05.086925+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -28,10 +28,10 @@
         "status": "ok",
         "entries": 10,
         "within_24h": 0,
-        "within_window": 8,
-        "eligible": 8,
+        "within_window": 5,
+        "eligible": 5,
         "rejected": {
-          "older_than_window": 2
+          "older_than_window": 5
         }
       },
       {
@@ -88,7 +88,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 2,
+        "within_24h": 0,
         "within_window": 4,
         "eligible": 0,
         "rejected": {
@@ -138,11 +138,10 @@
         "status": "ok",
         "entries": 10,
         "within_24h": 0,
-        "within_window": 1,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 9
+          "older_than_window": 10
         }
       },
       {
@@ -221,21 +220,21 @@
     ],
     "eligible_by_source": {
       "Cryptonews": 3,
-      "NewsBTC": 8,
+      "NewsBTC": 5,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
       "Cryptonews": 3,
-      "NewsBTC": 8,
+      "NewsBTC": 5,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {
       "Cryptonews": 3,
-      "NewsBTC": 8,
+      "NewsBTC": 5,
       "Bitcoin Optech": 1
     }
   },
-  "count": 12,
+  "count": 9,
   "items": [
     {
       "title": "SEC staff grants no-action relief for Fiat Chain's ‘use it or lose it' WIT token",
@@ -353,45 +352,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-12/ai_b2f1ad075ffe.webp",
       "image_local": "../assets/news/2026-12-12/ai_b2f1ad075ffe.webp"
-    },
-    {
-      "title": "Strategy Stock Trades at a 32% Discount to Its Bitcoin Holdings",
-      "link": "https://www.newsbtc.com/bitcoin-news/strategy-stock-bitcoin-holdings-discount/",
-      "summary": "A December 10 treasury dashboard shows Strategy’s common equity valued $12.8 billion below its Bitcoin holdings. Its latest filing reveals how the company is allocating new capital.",
-      "source": "NewsBTC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796929907,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-12/ai_f638ffddbdfa.webp",
-      "image_local": "../assets/news/2026-12-12/ai_f638ffddbdfa.webp"
-    },
-    {
-      "title": "Bitwise: Crypto Market Could Hit New All Time Highs on One Condition",
-      "link": "https://www.newsbtc.com/bitcoin-news/crypto-market-quantum-upgrades/",
-      "summary": "Bitwise CIO Matt Hougan believes quantum-resistant blockchain upgrades could bring the crypto market back to record highs. Bitcoin, Ethereum and Solana face different challenges in getting there.",
-      "source": "NewsBTC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796927154,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-12/ai_9b286dfffecc.webp",
-      "image_local": "../assets/news/2026-12-12/ai_9b286dfffecc.webp"
-    },
-    {
-      "title": "Bitcoin Quantum Risk Drops After 600,000 BTC Move to Safer Wallets",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-600000-btc/",
-      "summary": "More than 600,000 BTC have reportedly moved to addresses with hidden public keys. But moving coins alone cannot solve Bitcoin’s quantum computing problem.",
-      "source": "NewsBTC",
-      "date": "2026-12-10",
-      "date_human": "Dec 10, 2026",
-      "pub_ts": 1796926250,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-12/ai_c78652bbb1be.webp",
-      "image_local": "../assets/news/2026-12-12/ai_c78652bbb1be.webp"
     }
   ]
 }
