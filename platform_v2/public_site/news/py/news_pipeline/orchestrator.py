@@ -11,6 +11,10 @@ from __future__ import annotations
 from dataclasses import asdict
 from datetime import datetime, timezone
 import json
+import os
+from pathlib import Path
+import subprocess
+import tempfile
 
 from platform_v2.shared.backend.persistence import read_news_batch, replace_news_batch_safely
 
@@ -20,8 +24,10 @@ from .daily_page_builder import DailyNewsPageBuilder
 from .feed_collector import NEWS_WINDOW_HOURS, NEWS_SOURCES, collect_top_news
 from .index_builder import NewsIndexBuilder
 from .models import NewsCollectionResult, NewsItem
-from .paths import daily_news_json_path, news_archive_dir, news_assets_dir, news_data_dir
+from .paths import daily_news_assets_dir, daily_news_json_path, news_archive_dir, news_assets_dir, news_data_dir
 from .retention import apply_news_retention
+
+DEFAULT_ILLUSTRATOR_SCRIPT = Path.home() / "workspace_tools" / "video_studio" / "run_illustrate.sh"
 
 
 def run_news_generation(config: V2NewsPipelineConfig | None = None) -> dict[str, object]:
@@ -66,6 +72,8 @@ def run_news_generation(config: V2NewsPipelineConfig | None = None) -> dict[str,
         source_names=list(NEWS_SOURCES.keys()),
         lookback_hours=[NEWS_WINDOW_HOURS],
     )
+    if resolved.use_local_ai_illustrations and resolved.generate_ai_illustrations and items and not os.environ.get("SSH_SKIP_AI_IMAGES"):
+        _generate_local_ai_illustrations(items, day_iso=day_iso, config=resolved)
     daily_archive_path, render_ready_items = DailyNewsPageBuilder().build(items, day_iso, resolved)
     replace_news_batch_safely(
         day_iso=day_iso,
@@ -116,6 +124,45 @@ def run_news_generation(config: V2NewsPipelineConfig | None = None) -> dict[str,
         "news_retention_cutoff": retention_result.cutoff_day,
         "news_retention_removed_count": retention_result.removed_count,
     }
+
+
+def _generate_local_ai_illustrations(
+    items: list[NewsItem],
+    *,
+    day_iso: str,
+    config: V2NewsPipelineConfig,
+) -> None:
+    """Invoke Universal Video Studio's local GPU illustrator (fail-open, GPU-locked)."""
+    script = DEFAULT_ILLUSTRATOR_SCRIPT
+    if not script.is_file():
+        return
+    out_dir = daily_news_assets_dir(config, day_iso)
+    assets_root = news_assets_dir(config)
+    prev_dirs = sorted(
+        (d for d in assets_root.iterdir() if d.is_dir() and d.name != day_iso),
+        key=lambda p: p.name,
+        reverse=True,
+    )[:3] if assets_root.is_dir() else []
+
+    with tempfile.NamedTemporaryFile("w", suffix=".json", encoding="utf-8", delete=False) as tf:
+        json.dump({"items": [asdict(it) for it in items[: config.max_news_items]]}, tf, ensure_ascii=False)
+        tmp_path = Path(tf.name)
+    try:
+        cmd = [
+            str(script),
+            "--input", str(tmp_path),
+            "--output-dir", str(out_dir),
+            "--site-type", "crypto",
+            "--max-items", str(config.max_news_items),
+            "--non-blocking",
+        ]
+        for prev in prev_dirs:
+            cmd.extend(["--cache-dir", str(prev)])
+        subprocess.run(cmd, check=False, timeout=900)
+    except Exception:
+        pass
+    finally:
+        tmp_path.unlink(missing_ok=True)
 
 
 def _news_item_from_row(row: dict[str, object]) -> NewsItem:

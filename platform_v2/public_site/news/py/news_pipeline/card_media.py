@@ -8,7 +8,8 @@ def render_card_media(*, title: str, link: str, source: str, image_path: str | N
     href = html.escape(link, quote=True)
     if image_path:
         src = html.escape(asset_prefix + image_path.removeprefix("../"), quote=True)
-        content = f'<img src="{src}" alt="" loading="lazy" />'
+        badge = '<span class="news-ai-badge" aria-hidden="true">AI ILLUSTRATION</span>' if "/ai_" in image_path else ""
+        content = f'<img src="{src}" alt="" width="768" height="432" loading="lazy" decoding="async" />{badge}'
         css = "news-card-media"
     else:
         content = render_editorial_visual(source, title=title, identity=link)

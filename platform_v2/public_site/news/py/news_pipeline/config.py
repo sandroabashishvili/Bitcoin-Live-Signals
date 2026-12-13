@@ -26,6 +26,8 @@ class V2NewsPipelineConfig:
     publication_rights_reviewed: bool = False
     reuse_publisher_images: bool = False
     reuse_publisher_summaries: bool = False
+    use_local_ai_illustrations: bool = True
+    generate_ai_illustrations: bool = False
 
 
 def load_config() -> V2NewsPipelineConfig:
@@ -43,4 +45,6 @@ def load_config() -> V2NewsPipelineConfig:
         image_quality=82,
         publication_rights_reviewed=True,
         reuse_publisher_summaries=True,
+        use_local_ai_illustrations=True,
+        generate_ai_illustrations=True,
     )

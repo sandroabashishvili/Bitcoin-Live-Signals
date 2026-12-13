@@ -13,6 +13,7 @@ from .source_policy import render_license
 
 from dataclasses import replace
 from datetime import datetime, timezone
+import hashlib
 import html
 from pathlib import Path
 
@@ -67,7 +68,9 @@ class DailyNewsPageBuilder:
                 # Clearing cached paths matters: download_images=False alone
                 # still used to display previously downloaded publisher photos.
                 item = replace(item, image=None, image_local=None, image_candidates=[])
-            image_info = self._resolve_image_info(item, day_iso, config)
+            image_info = self._ai_illustration_info(item, day_iso, config) if config.use_local_ai_illustrations else None
+            if image_info is None:
+                image_info = self._resolve_image_info(item, day_iso, config)
             if image_info is None:
                 prepared.append(item)
             else:
@@ -83,6 +86,30 @@ class DailyNewsPageBuilder:
                 break
 
         return prepared
+
+    def _ai_illustration_info(
+        self,
+        item: NewsItem,
+        day_iso: str,
+        config: V2NewsPipelineConfig,
+    ) -> dict[str, object] | None:
+        identity = (item.link or item.title or "").strip()
+        if not identity:
+            return None
+        key = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:12]
+        asset_path = daily_news_assets_dir(config, day_iso) / f"ai_{key}.webp"
+        if not asset_path.is_file() or asset_path.stat().st_size <= 2048:
+            return None
+        frontend_root = news_frontend_dir(config).parent
+        web_path = f"../{asset_path.relative_to(frontend_root).as_posix()}"
+        return {
+            "src_jpg": web_path,
+            "srcset_jpg": web_path,
+            "width": 768,
+            "height": 432,
+            "thumb_width": 768,
+            "thumb_height": 432,
+        }
 
     def _resolve_image_info(
         self,
