@@ -75,4 +75,4 @@ Sandro Abashishvili
 
 [Portfolio](https://sandro-abashishvili.de/) ·
 [GitHub](https://github.com/sandroabashishvili) ·
-[LinkedIn](https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/)
+[LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/)
