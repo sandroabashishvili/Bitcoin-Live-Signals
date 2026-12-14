@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-14",
-  "generated_at_utc": "2026-12-14 11:05:11 UTC",
+  "generated_at_utc": "2026-12-14 17:05:09 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-14T11:05:02.086403+00:00",
+    "collected_at": "2026-12-14T17:05:01.711156+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -49,7 +49,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
+        "within_24h": 3,
         "within_window": 7,
         "eligible": 6,
         "rejected": {
@@ -86,11 +86,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 25
+          "topic_author_or_category": 1,
+          "older_than_window": 24
         }
       },
       {
@@ -98,11 +99,12 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 2,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 15
+          "topic_author_or_category": 2,
+          "older_than_window": 13
         }
       },
       {
@@ -230,17 +232,17 @@
   "count": 12,
   "items": [
     {
-      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
-      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
-      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
+      "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
+      "link": "https://www.newsbtc.com/crypto-news/bnb-chain-new-blockchain-privacy-2027/",
+      "summary": "BNB Chain is testing broader private transaction support on its upcoming blockchain, opening the door to confidential stablecoin payments and new uses for BNB.",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797244842,
+      "pub_ts": 1797255602,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp",
-      "image_local": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp"
+      "image": "../assets/news/2026-12-14/ai_d829ffbaf037.webp",
+      "image_local": "../assets/news/2026-12-14/ai_d829ffbaf037.webp"
     },
     {
       "title": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit",
@@ -256,17 +258,17 @@
       "image_local": "../assets/news/2026-12-14/ai_f62773abe9cd.webp"
     },
     {
-      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
-      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
-      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
+      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
+      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797236041,
+      "pub_ts": 1797244842,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp",
-      "image_local": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp"
+      "image": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp",
+      "image_local": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp"
     },
     {
       "title": "Australian crypto app Bamboo enters administration, freezing A$28.3 million in user funds",
@@ -282,17 +284,17 @@
       "image_local": "../assets/news/2026-12-14/ai_02ca5dd5692c.webp"
     },
     {
-      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
-      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
+      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797227623,
+      "pub_ts": 1797236041,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_879698d92ca2.webp",
-      "image_local": "../assets/news/2026-12-14/ai_879698d92ca2.webp"
+      "image": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp",
+      "image_local": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp"
     },
     {
       "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
@@ -308,17 +310,17 @@
       "image_local": "../assets/news/2026-12-14/ai_fd9c0efd90b2.webp"
     },
     {
-      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
-      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
+      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797221449,
+      "pub_ts": 1797227623,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_6b3212a97402.webp",
-      "image_local": "../assets/news/2026-12-14/ai_6b3212a97402.webp"
+      "image": "../assets/news/2026-12-14/ai_879698d92ca2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_879698d92ca2.webp"
     },
     {
       "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
@@ -332,6 +334,19 @@
       "license_url": null,
       "image": "../assets/news/2026-12-14/ai_49c28577bd70.webp",
       "image_local": "../assets/news/2026-12-14/ai_49c28577bd70.webp"
+    },
+    {
+      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797221449,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_6b3212a97402.webp",
+      "image_local": "../assets/news/2026-12-14/ai_6b3212a97402.webp"
     },
     {
       "title": "Bitcoin's 22.5% Weekly Drop Was Worse Than the FTX Collapse",
@@ -371,19 +386,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-14/ai_1460db07f510.webp",
       "image_local": "../assets/news/2026-12-14/ai_1460db07f510.webp"
-    },
-    {
-      "title": "Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19",
-      "link": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-wallet-upgrade/",
-      "summary": "Coinbase says most of the Bitcoin it holds is already resistant to quantum attacks, with a full cold-wallet upgrade targeted for January 19, 2027. But Bitcoin itself still needs a bigger security upgrade.",
-      "source": "NewsBTC",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797167228,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_1385f8c4fd72.webp",
-      "image_local": "../assets/news/2026-12-14/ai_1385f8c4fd72.webp"
     }
   ]
 }
