@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-13",
-  "generated_at_utc": "2026-12-13 17:05:15 UTC",
+  "generated_at_utc": "2026-12-13 23:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-13T17:05:06.487264+00:00",
+    "collected_at": "2026-12-13T23:05:03.670591+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,11 +27,11 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
-        "within_window": 6,
-        "eligible": 6,
+        "within_24h": 8,
+        "within_window": 8,
+        "eligible": 8,
         "rejected": {
-          "older_than_window": 4
+          "older_than_window": 2
         }
       },
       {
@@ -51,12 +51,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 4,
-        "eligible": 3,
+        "within_24h": 5,
+        "within_window": 5,
+        "eligible": 4,
         "rejected": {
           "topic_author_or_category": 1,
-          "older_than_window": 16
+          "older_than_window": 15
         }
       },
       {
@@ -89,11 +89,10 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 23
+          "older_than_window": 25
         }
       },
       {
@@ -218,20 +217,59 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 3,
-      "NewsBTC": 6
+      "NewsBTC": 8,
+      "Cryptonews": 4
     },
     "unique_by_source": {
-      "Cryptonews": 3,
-      "NewsBTC": 6
+      "NewsBTC": 8,
+      "Cryptonews": 4
     },
     "selected_by_source": {
-      "Cryptonews": 3,
-      "NewsBTC": 6
+      "NewsBTC": 8,
+      "Cryptonews": 4
     }
   },
-  "count": 9,
+  "count": 12,
   "items": [
+    {
+      "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
+      "summary": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797200420,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-13/ai_0e95c6622da8.webp",
+      "image_local": "../assets/news/2026-12-13/ai_0e95c6622da8.webp"
+    },
+    {
+      "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
+      "link": "https://cryptonews.com/news/ledger-key-flaw-widens-seven-apps/",
+      "summary": "Ledger's signing flaw now covers seven more device apps including Kaspa and Qtum, and users who signed many transactions from one address must move their funds.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797184273,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-13/ai_fd9c0efd90b2.webp",
+      "image_local": "../assets/news/2026-12-13/ai_fd9c0efd90b2.webp"
+    },
+    {
+      "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
+      "summary": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797188432,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-13/ai_1460db07f510.webp",
+      "image_local": "../assets/news/2026-12-13/ai_1460db07f510.webp"
+    },
     {
       "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
       "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",

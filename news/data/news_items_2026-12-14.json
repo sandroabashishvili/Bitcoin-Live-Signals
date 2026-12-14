@@ -1,0 +1,389 @@
+{
+  "day_iso": "2026-12-14",
+  "generated_at_utc": "2026-12-14 05:05:10 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-14T05:05:01.722170+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 6,
+        "within_window": 10,
+        "eligible": 10,
+        "rejected": {}
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 5,
+        "within_window": 5,
+        "eligible": 4,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 51
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 25
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 653,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 653
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 4
+    },
+    "unique_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 4
+    },
+    "selected_by_source": {
+      "NewsBTC": 8,
+      "Cryptonews": 4
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797221449,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_6b3212a97402.webp",
+      "image_local": "../assets/news/2026-12-14/ai_6b3212a97402.webp"
+    },
+    {
+      "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
+      "link": "https://cryptonews.com/news/ledger-key-flaw-widens-seven-apps/",
+      "summary": "Ledger's signing flaw now covers seven more device apps including Kaspa and Qtum, and users who signed many transactions from one address must move their funds.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797184273,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_fd9c0efd90b2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_fd9c0efd90b2.webp"
+    },
+    {
+      "title": "Bitcoin's 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
+      "summary": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797219532,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_cd531d9c03f2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_cd531d9c03f2.webp"
+    },
+    {
+      "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
+      "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
+      "summary": "GameStop's fiscal Q3 filing shows it sold roughly 3,858 BTC for $328.7 million and holds zero digital assets, 18 months after its first purchase.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797180277,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_49c28577bd70.webp",
+      "image_local": "../assets/news/2026-12-14/ai_49c28577bd70.webp"
+    },
+    {
+      "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
+      "summary": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797200420,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_0e95c6622da8.webp",
+      "image_local": "../assets/news/2026-12-14/ai_0e95c6622da8.webp"
+    },
+    {
+      "title": "Maxine Waters wins Financial Services chair nod 153-107, vows Trump crypto scrutiny",
+      "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
+      "summary": "House Democrats picked Maxine Waters for Financial Services chair 153-107; she vows to investigate Trump's crypto ventures. The full House ratifies in January.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797153509,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_7cbca0b2541e.webp",
+      "image_local": "../assets/news/2026-12-14/ai_7cbca0b2541e.webp"
+    },
+    {
+      "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
+      "summary": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797188432,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_1460db07f510.webp",
+      "image_local": "../assets/news/2026-12-14/ai_1460db07f510.webp"
+    },
+    {
+      "title": "CoinShares: stablecoins moved $33 trillion in 2025 and issuers kept the reserve interest",
+      "link": "https://cryptonews.com/news/stablecoins-33-trillion-reserve-interest/",
+      "summary": "CoinShares paired Artemis data showing stablecoins moved about $33 trillion in 2025 with the argument that issuers, not holders, kept the reserve interest.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797153495,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_921294d499eb.webp",
+      "image_local": "../assets/news/2026-12-14/ai_921294d499eb.webp"
+    },
+    {
+      "title": "Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19",
+      "link": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-wallet-upgrade/",
+      "summary": "Coinbase says most of the Bitcoin it holds is already resistant to quantum attacks, with a full cold-wallet upgrade targeted for January 19, 2027. But Bitcoin itself still needs a bigger security upgrade.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797167228,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_1385f8c4fd72.webp",
+      "image_local": "../assets/news/2026-12-14/ai_1385f8c4fd72.webp"
+    },
+    {
+      "title": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers",
+      "link": "https://www.newsbtc.com/crypto-news/bitget-stock-futures-dividend-rules/",
+      "summary": "Bitget has expanded dividend settlements to Asian stocks, US preferred shares and ETFs, introducing new costs and risks for traders holding perpetual futures.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797152825,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_60077848c3f2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_60077848c3f2.webp"
+    },
+    {
+      "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/",
+      "summary": "Bitcoin deposits from short-term holders have fallen sharply on Binance and Coinbase. The latest price and ETF data show why easing selling pressure may not be enough for a lasting recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797134002,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_0f1737c3a29e.webp",
+      "image_local": "../assets/news/2026-12-14/ai_0f1737c3a29e.webp"
+    },
+    {
+      "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
+      "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
+      "source": "NewsBTC",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797133341,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_c1264449e07f.webp",
+      "image_local": "../assets/news/2026-12-14/ai_c1264449e07f.webp"
+    }
+  ]
+}
