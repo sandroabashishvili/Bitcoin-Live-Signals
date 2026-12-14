@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-14",
-  "generated_at_utc": "2026-12-14 05:05:10 UTC",
+  "generated_at_utc": "2026-12-14 11:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-14T05:05:01.722170+00:00",
+    "collected_at": "2026-12-14T11:05:02.086403+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
+        "within_24h": 8,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -49,12 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 5,
-        "within_window": 5,
-        "eligible": 4,
+        "within_24h": 4,
+        "within_window": 7,
+        "eligible": 6,
         "rejected": {
           "topic_author_or_category": 1,
-          "older_than_window": 15
+          "older_than_window": 13
         }
       },
       {
@@ -216,11 +216,11 @@
     ],
     "eligible_by_source": {
       "NewsBTC": 10,
-      "Cryptonews": 4
+      "Cryptonews": 6
     },
     "unique_by_source": {
       "NewsBTC": 10,
-      "Cryptonews": 4
+      "Cryptonews": 6
     },
     "selected_by_source": {
       "NewsBTC": 8,
@@ -230,17 +230,69 @@
   "count": 12,
   "items": [
     {
-      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
-      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
+      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
+      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797221449,
+      "pub_ts": 1797244842,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_6b3212a97402.webp",
-      "image_local": "../assets/news/2026-12-14/ai_6b3212a97402.webp"
+      "image": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp",
+      "image_local": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp"
+    },
+    {
+      "title": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit",
+      "link": "https://cryptonews.com/news/accretion-admits-hylo-audit-downgrade/",
+      "summary": "Accretion said on Sunday that its July Hylo audit caught the flaw behind the $9.86 million exploit, then downgraded it to informational after Hylo judged the risk low.",
+      "source": "Cryptonews",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797235750,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_f62773abe9cd.webp",
+      "image_local": "../assets/news/2026-12-14/ai_f62773abe9cd.webp"
+    },
+    {
+      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797236041,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp",
+      "image_local": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp"
+    },
+    {
+      "title": "Australian crypto app Bamboo enters administration, freezing A$28.3 million in user funds",
+      "link": "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds/",
+      "summary": "Australian crypto savings app Bamboo entered voluntary administration on December 11, freezing about A$28.3 million for 10,579 users who now rank as unsecured creditors.",
+      "source": "Cryptonews",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797235736,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_02ca5dd5692c.webp",
+      "image_local": "../assets/news/2026-12-14/ai_02ca5dd5692c.webp"
+    },
+    {
+      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
+      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797227623,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_879698d92ca2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_879698d92ca2.webp"
     },
     {
       "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
@@ -256,17 +308,17 @@
       "image_local": "../assets/news/2026-12-14/ai_fd9c0efd90b2.webp"
     },
     {
-      "title": "Bitcoin's 22.5% Weekly Drop Was Worse Than the FTX Collapse",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
-      "summary": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
+      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797219532,
+      "pub_ts": 1797221449,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_cd531d9c03f2.webp",
-      "image_local": "../assets/news/2026-12-14/ai_cd531d9c03f2.webp"
+      "image": "../assets/news/2026-12-14/ai_6b3212a97402.webp",
+      "image_local": "../assets/news/2026-12-14/ai_6b3212a97402.webp"
     },
     {
       "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
@@ -282,6 +334,19 @@
       "image_local": "../assets/news/2026-12-14/ai_49c28577bd70.webp"
     },
     {
+      "title": "Bitcoin's 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
+      "summary": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797219532,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_cd531d9c03f2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_cd531d9c03f2.webp"
+    },
+    {
       "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
       "summary": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
@@ -293,19 +358,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-14/ai_0e95c6622da8.webp",
       "image_local": "../assets/news/2026-12-14/ai_0e95c6622da8.webp"
-    },
-    {
-      "title": "Maxine Waters wins Financial Services chair nod 153-107, vows Trump crypto scrutiny",
-      "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
-      "summary": "House Democrats picked Maxine Waters for Financial Services chair 153-107; she vows to investigate Trump's crypto ventures. The full House ratifies in January.",
-      "source": "Cryptonews",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797153509,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_7cbca0b2541e.webp",
-      "image_local": "../assets/news/2026-12-14/ai_7cbca0b2541e.webp"
     },
     {
       "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
@@ -321,19 +373,6 @@
       "image_local": "../assets/news/2026-12-14/ai_1460db07f510.webp"
     },
     {
-      "title": "CoinShares: stablecoins moved $33 trillion in 2025 and issuers kept the reserve interest",
-      "link": "https://cryptonews.com/news/stablecoins-33-trillion-reserve-interest/",
-      "summary": "CoinShares paired Artemis data showing stablecoins moved about $33 trillion in 2025 with the argument that issuers, not holders, kept the reserve interest.",
-      "source": "Cryptonews",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797153495,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_921294d499eb.webp",
-      "image_local": "../assets/news/2026-12-14/ai_921294d499eb.webp"
-    },
-    {
       "title": "Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19",
       "link": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-wallet-upgrade/",
       "summary": "Coinbase says most of the Bitcoin it holds is already resistant to quantum attacks, with a full cold-wallet upgrade targeted for January 19, 2027. But Bitcoin itself still needs a bigger security upgrade.",
@@ -345,45 +384,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-14/ai_1385f8c4fd72.webp",
       "image_local": "../assets/news/2026-12-14/ai_1385f8c4fd72.webp"
-    },
-    {
-      "title": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers",
-      "link": "https://www.newsbtc.com/crypto-news/bitget-stock-futures-dividend-rules/",
-      "summary": "Bitget has expanded dividend settlements to Asian stocks, US preferred shares and ETFs, introducing new costs and risks for traders holding perpetual futures.",
-      "source": "NewsBTC",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797152825,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_60077848c3f2.webp",
-      "image_local": "../assets/news/2026-12-14/ai_60077848c3f2.webp"
-    },
-    {
-      "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/",
-      "summary": "Bitcoin deposits from short-term holders have fallen sharply on Binance and Coinbase. The latest price and ETF data show why easing selling pressure may not be enough for a lasting recovery.",
-      "source": "NewsBTC",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797134002,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_0f1737c3a29e.webp",
-      "image_local": "../assets/news/2026-12-14/ai_0f1737c3a29e.webp"
-    },
-    {
-      "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
-      "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
-      "source": "NewsBTC",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797133341,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_c1264449e07f.webp",
-      "image_local": "../assets/news/2026-12-14/ai_c1264449e07f.webp"
     }
   ]
 }
