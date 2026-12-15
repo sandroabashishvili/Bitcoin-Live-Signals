@@ -36,8 +36,8 @@ class OrderbookFuturesPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Futures Orderflow And Trade Pressure | SmartSignalHub",
-    description="Bitcoin futures orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for SmartSignalHub.",
+    title="Bitcoin Futures Orderflow And Trade Pressure | Bitcoin Live Signals",
+    description="Bitcoin futures orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for Bitcoin Live Signals.",
     canonical_path="/futures/dashboard/orderbook_futures/index.html",
     css_href="./css/styles.css",
     extra_css_hrefs=(
@@ -45,8 +45,8 @@ class OrderbookFuturesPageRenderer:
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
     favicon_prefix="../../../public_site/",
-    og_description="Monitor Bitcoin futures orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside SmartSignalHub.",
-    twitter_description="Monitor Bitcoin futures orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside SmartSignalHub.",
+    og_description="Monitor Bitcoin futures orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside Bitcoin Live Signals.",
+    twitter_description="Monitor Bitcoin futures orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside Bitcoin Live Signals.",
 )}
     <style>
       .futures-nav {{
@@ -206,7 +206,7 @@ class OrderbookFuturesPageRenderer:
 
         <nav class="global-nav" aria-label="Primary navigation">
 
-          <a class="global-brand" href="../../../public_site/">SmartSignalHub</a>
+          <a class="global-brand" href="../../../public_site/">Bitcoin Live Signals</a>
 
           <div class="global-nav-links"><a href="../../../public_site/">Home</a><a href="../../../spot/dashboard/overview_spot/">Spot</a><a class="active" href="../overview_futures/">Futures</a><a href="../../../futures_hedge/dashboard/overview_hedge/">Hedge</a><a href="../../../public_site/news/">News</a><a href="../../../public_site/resources/">Resources</a></div>
 

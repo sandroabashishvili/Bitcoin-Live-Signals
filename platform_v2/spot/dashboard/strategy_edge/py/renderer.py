@@ -45,8 +45,8 @@ class StrategyEdgePageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Strategy Edge | SmartSignalHub",
-    description="Signal-side strategy evaluation for Bitcoin: theoretical TP/SL outcomes, signal quality, and gate effectiveness inside SmartSignalHub.",
+    title="Bitcoin Strategy Edge | Bitcoin Live Signals",
+    description="Signal-side strategy evaluation for Bitcoin: theoretical TP/SL outcomes, signal quality, and gate effectiveness inside Bitcoin Live Signals.",
     canonical_path="/spot/dashboard/strategy_edge/index.html",
     css_href="./css/styles.css",
     favicon_prefix="../../../public_site/",
@@ -54,15 +54,15 @@ class StrategyEdgePageRenderer:
         "../../../shared/frontend/charts/charts.css",
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
-    og_description="Inspect strategy edge, theoretical TP/SL outcomes, and gate effectiveness inside SmartSignalHub.",
-    twitter_description="Inspect strategy edge, theoretical TP/SL outcomes, and gate effectiveness inside SmartSignalHub.",
+    og_description="Inspect strategy edge, theoretical TP/SL outcomes, and gate effectiveness inside Bitcoin Live Signals.",
+    twitter_description="Inspect strategy edge, theoretical TP/SL outcomes, and gate effectiveness inside Bitcoin Live Signals.",
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
         "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/strategy_edge/#webpage",
         "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/strategy_edge/",
-        "name": "Bitcoin Strategy Edge | SmartSignalHub",
-        "description": "Signal-side strategy evaluation for Bitcoin: theoretical TP/SL outcomes, signal quality, and gate effectiveness inside SmartSignalHub.",
+        "name": "Bitcoin Strategy Edge | Bitcoin Live Signals",
+        "description": "Signal-side strategy evaluation for Bitcoin: theoretical TP/SL outcomes, signal quality, and gate effectiveness inside Bitcoin Live Signals.",
         "isPartOf": {
           "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
         },

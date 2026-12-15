@@ -38,8 +38,8 @@ class PortfolioFuturesPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Futures Portfolio And Positions | SmartSignalHub",
-    description="Live Bitcoin futures capital state, open positions, confirmed exits, and realized portfolio outcomes inside SmartSignalHub.",
+    title="Bitcoin Futures Portfolio And Positions | Bitcoin Live Signals",
+    description="Live Bitcoin futures capital state, open positions, confirmed exits, and realized portfolio outcomes inside Bitcoin Live Signals.",
     canonical_path="/futures/dashboard/portfolio_futures/index.html",
     css_href="./css/styles.css",
     extra_css_hrefs=(
@@ -47,8 +47,8 @@ class PortfolioFuturesPageRenderer:
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
     favicon_prefix="../../../public_site/",
-    og_description="Track futures capital state, open Bitcoin futures exposure, confirmed exits, and realized outcomes for SmartSignalHub.",
-    twitter_description="Track futures capital state, open Bitcoin futures exposure, confirmed exits, and realized outcomes for SmartSignalHub.",
+    og_description="Track futures capital state, open Bitcoin futures exposure, confirmed exits, and realized outcomes for Bitcoin Live Signals.",
+    twitter_description="Track futures capital state, open Bitcoin futures exposure, confirmed exits, and realized outcomes for Bitcoin Live Signals.",
 )}
     <style>
       .futures-nav {{
@@ -266,7 +266,7 @@ class PortfolioFuturesPageRenderer:
 
         <nav class="global-nav" aria-label="Primary navigation">
 
-          <a class="global-brand" href="../../../public_site/">SmartSignalHub</a>
+          <a class="global-brand" href="../../../public_site/">Bitcoin Live Signals</a>
 
           <div class="global-nav-links"><a href="../../../public_site/">Home</a><a href="../../../spot/dashboard/overview_spot/">Spot</a><a class="active" href="../overview_futures/">Futures</a><a href="../../../futures_hedge/dashboard/overview_hedge/">Hedge</a><a href="../../../public_site/news/">News</a><a href="../../../public_site/resources/">Resources</a></div>
 

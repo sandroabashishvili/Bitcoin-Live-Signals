@@ -136,7 +136,7 @@ class NewsIndexBuilder:
     @staticmethod
     def _render_news_page_head(description: str) -> str:
         return render_page_head(
-            title="Bitcoin News And Market Context | SmartSignalHub",
+            title="Bitcoin News And Market Context | Bitcoin Live Signals",
             description=description,
             canonical_path="/news/index.html",
             css_href="./css/styles.css",
@@ -147,7 +147,7 @@ class NewsIndexBuilder:
           {{
             "@type": "Organization",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
-            "name": "SmartSignalHub",
+            "name": "Bitcoin Live Signals",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
             "description": "Bitcoin market analysis, simulated spot and futures strategies, and curated financial news."
           }},
@@ -155,7 +155,7 @@ class NewsIndexBuilder:
             "@type": "CollectionPage",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/#collectionpage",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/",
-            "name": "Bitcoin News And Market Context | SmartSignalHub",
+            "name": "Bitcoin News And Market Context | Bitcoin Live Signals",
             "description": "{html.escape(description, quote=True)}",
             "isPartOf": {{
               "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
@@ -230,14 +230,14 @@ class NewsIndexBuilder:
         archive_days = self._list_archive_days(archive_dir)
         archive_links = "\n".join(self._render_archive_day_link(day, base_prefix=".") for day in archive_days) or self._render_archive_empty_state()
         description = (
-            "Browse archived SmartSignalHub Bitcoin news batches, market context updates, and daily headline collections organized by date."
+            "Browse archived Bitcoin Live Signals Bitcoin news batches, market context updates, and daily headline collections organized by date."
         )
         return f"""<!DOCTYPE html>
 <!-- ssh-generator: news.py.news_pipeline.index_builder.v2026-03-31a -->
 <html lang="en">
   <head>
 {render_page_head(
-    title="News Archive Index | SmartSignalHub",
+    title="News Archive Index | Bitcoin Live Signals",
     description=description,
     canonical_path="/news/archive/index.html",
     css_href="../css/styles.css",
@@ -250,7 +250,7 @@ class NewsIndexBuilder:
         {render_content_hero(
             title="News Archive Index",
             href="../archive/",
-            intro="Daily archive access for older SmartSignalHub news batches.",
+            intro="Daily archive access for older Bitcoin Live Signals news batches.",
             note="",
             show_runtime=False,
         )}

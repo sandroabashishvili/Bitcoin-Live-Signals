@@ -43,8 +43,8 @@ class OverviewPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Spot Signals, Entry/TP/SL & Portfolio | SmartSignalHub",
-    description="Live Bitcoin Spot signals by SmartSignalHub with multi-timeframe context, Entry/TP/SL plans, daily runtime summary, and simulated portfolio tracking.",
+    title="Bitcoin Spot Signals, Entry/TP/SL & Portfolio | Bitcoin Live Signals",
+    description="Live Bitcoin Spot signals by Bitcoin Live Signals with multi-timeframe context, Entry/TP/SL plans, daily runtime summary, and simulated portfolio tracking.",
     canonical_path="/spot/dashboard/overview_spot/index.html",
     css_href="./css/styles.css",
     favicon_prefix="../../../public_site/",
@@ -60,7 +60,7 @@ class OverviewPageRenderer:
           {
             "@type": "Organization",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
-            "name": "SmartSignalHub",
+            "name": "Bitcoin Live Signals",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
             "description": "Bitcoin signal tracking system with live market context, simulated Spot, Futures and Hedge strategies, and transparent runtime tracking."
           },
@@ -68,8 +68,8 @@ class OverviewPageRenderer:
             "@type": "WebPage",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/overview_spot/#webpage",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/overview_spot/",
-            "name": "Bitcoin Spot Signals, Entry/TP/SL & Portfolio | SmartSignalHub",
-            "description": "Live Bitcoin Spot signals by SmartSignalHub with multi-timeframe context, Entry/TP/SL plans, daily runtime summary, and simulated portfolio tracking.",
+            "name": "Bitcoin Spot Signals, Entry/TP/SL & Portfolio | Bitcoin Live Signals",
+            "description": "Live Bitcoin Spot signals by Bitcoin Live Signals with multi-timeframe context, Entry/TP/SL plans, daily runtime summary, and simulated portfolio tracking.",
             "isPartOf": {
               "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#website"
             },

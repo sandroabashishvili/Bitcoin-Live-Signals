@@ -44,8 +44,8 @@ class PortfolioPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Portfolio And Positions | SmartSignalHub",
-    description="Live Bitcoin capital state, open positions, confirmed exits, and realized portfolio outcomes inside SmartSignalHub.",
+    title="Bitcoin Portfolio And Positions | Bitcoin Live Signals",
+    description="Live Bitcoin capital state, open positions, confirmed exits, and realized portfolio outcomes inside Bitcoin Live Signals.",
     canonical_path="/spot/dashboard/portfolio/index.html",
     css_href="./css/styles.css",
     favicon_prefix="../../../public_site/",
@@ -53,15 +53,15 @@ class PortfolioPageRenderer:
         "../../../shared/frontend/charts/charts.css",
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
-    og_description="Track capital state, open Bitcoin exposure, confirmed exits, and realized portfolio outcomes for SmartSignalHub.",
-    twitter_description="Track capital state, open Bitcoin exposure, confirmed exits, and realized portfolio outcomes for SmartSignalHub.",
+    og_description="Track capital state, open Bitcoin exposure, confirmed exits, and realized portfolio outcomes for Bitcoin Live Signals.",
+    twitter_description="Track capital state, open Bitcoin exposure, confirmed exits, and realized portfolio outcomes for Bitcoin Live Signals.",
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
         "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/portfolio/#webpage",
         "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/portfolio/",
-        "name": "Bitcoin Portfolio And Positions | SmartSignalHub",
-        "description": "Live Bitcoin capital state, open positions, confirmed exits, and realized portfolio outcomes inside SmartSignalHub.",
+        "name": "Bitcoin Portfolio And Positions | Bitcoin Live Signals",
+        "description": "Live Bitcoin capital state, open positions, confirmed exits, and realized portfolio outcomes inside Bitcoin Live Signals.",
         "isPartOf": {
           "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
         },

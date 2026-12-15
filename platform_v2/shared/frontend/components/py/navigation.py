@@ -1,4 +1,4 @@
-"""Shared site navigation for SmartSignalHub frontend pages."""
+"""Shared site navigation for Bitcoin Live Signals frontend pages."""
 
 from __future__ import annotations
 
@@ -115,7 +115,7 @@ def render_site_navigation(*, active_page: str, base_prefix: str = "..") -> str:
     global_navigation_html = f"""
       <div class="global-nav-shell">
         <nav class="global-nav" aria-label="Primary navigation">
-          <a class="global-brand" href="{escaped_public_root}/">SmartSignalHub</a>
+          <a class="global-brand" href="{escaped_public_root}/">Bitcoin Live Signals</a>
           <div class="global-nav-links">{global_links_html}</div>
         </nav>
       </div>

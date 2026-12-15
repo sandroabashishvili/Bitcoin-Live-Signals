@@ -37,8 +37,8 @@ class TradeOutcomesFuturesPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Futures Trade Outcomes | SmartSignalHub",
-    description="Execution-side futures trade results for Bitcoin: denied directional setups, closed-trade outcomes, and gate effectiveness inside SmartSignalHub.",
+    title="Bitcoin Futures Trade Outcomes | Bitcoin Live Signals",
+    description="Execution-side futures trade results for Bitcoin: denied directional setups, closed-trade outcomes, and gate effectiveness inside Bitcoin Live Signals.",
     canonical_path="/futures/dashboard/trade_outcomes_futures/index.html",
     css_href="./css/styles.css",
     extra_css_hrefs=(
@@ -46,8 +46,8 @@ class TradeOutcomesFuturesPageRenderer:
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
     favicon_prefix="../../../public_site/",
-    og_description="Inspect Bitcoin futures trade outcomes, denied directional setups, and gate effectiveness inside SmartSignalHub.",
-    twitter_description="Inspect Bitcoin futures trade outcomes, denied directional setups, and gate effectiveness inside SmartSignalHub.",
+    og_description="Inspect Bitcoin futures trade outcomes, denied directional setups, and gate effectiveness inside Bitcoin Live Signals.",
+    twitter_description="Inspect Bitcoin futures trade outcomes, denied directional setups, and gate effectiveness inside Bitcoin Live Signals.",
 )}
     <style>
       .futures-nav {{
@@ -145,7 +145,7 @@ class TradeOutcomesFuturesPageRenderer:
 
         <nav class="global-nav" aria-label="Primary navigation">
 
-          <a class="global-brand" href="../../../public_site/">SmartSignalHub</a>
+          <a class="global-brand" href="../../../public_site/">Bitcoin Live Signals</a>
 
           <div class="global-nav-links"><a href="../../../public_site/">Home</a><a href="../../../spot/dashboard/overview_spot/">Spot</a><a class="active" href="../overview_futures/">Futures</a><a href="../../../futures_hedge/dashboard/overview_hedge/">Hedge</a><a href="../../../public_site/news/">News</a><a href="../../../public_site/resources/">Resources</a></div>
 

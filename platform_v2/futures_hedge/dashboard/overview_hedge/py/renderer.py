@@ -42,7 +42,7 @@ class FuturesHedgeOverviewRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Futures Hedge Strategy & Basket PnL | SmartSignalHub",
+    title="Bitcoin Futures Hedge Strategy & Basket PnL | Bitcoin Live Signals",
     description="Independent Bitcoin Futures Hedge simulation with LONG and SHORT basket accounting, drawdown risk metrics, and equity delta history.",
     canonical_path="/futures_hedge/dashboard/overview_hedge/index.html",
     css_href="./css/styles.css",
@@ -57,7 +57,7 @@ class FuturesHedgeOverviewRenderer:
           {
             "@type": "Organization",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
-            "name": "SmartSignalHub",
+            "name": "Bitcoin Live Signals",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
             "description": "Bitcoin signal tracking system with live market context, simulated Spot, Futures and Hedge strategies, and transparent runtime tracking."
           },
@@ -65,7 +65,7 @@ class FuturesHedgeOverviewRenderer:
             "@type": "WebPage",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/futures_hedge/dashboard/overview_hedge/#webpage",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/futures_hedge/dashboard/overview_hedge/",
-            "name": "Bitcoin Futures Hedge Strategy & Basket PnL | SmartSignalHub",
+            "name": "Bitcoin Futures Hedge Strategy & Basket PnL | Bitcoin Live Signals",
             "description": "Independent Bitcoin Futures Hedge simulation with LONG and SHORT basket accounting, drawdown risk metrics, and equity delta history.",
             "isPartOf": {
               "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#website"

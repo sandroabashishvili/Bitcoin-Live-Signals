@@ -83,7 +83,7 @@
     banner.innerHTML = `
       <div class="analytics-consent-copy">
         <strong id="ssh-consent-title">Optional analytics</strong>
-        <p>With your consent, Google Analytics helps us understand how SmartSignalHub is used. The Google tag is not loaded before consent. <a href="${privacyUrl}">Privacy details</a></p>
+        <p>With your consent, Google Analytics helps us understand how Bitcoin Live Signals is used. The Google tag is not loaded before consent. <a href="${privacyUrl}">Privacy details</a></p>
       </div>
       <div class="analytics-consent-actions">
         <button type="button" class="analytics-consent-button" data-consent="denied">Decline</button>

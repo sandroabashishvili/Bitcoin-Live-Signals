@@ -43,8 +43,8 @@ class TradeOutcomesPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Trade Outcomes | SmartSignalHub",
-    description="Execution-side trade results for Bitcoin: denied BUY setups, closed-trade outcomes, and gate effectiveness inside SmartSignalHub.",
+    title="Bitcoin Trade Outcomes | Bitcoin Live Signals",
+    description="Execution-side trade results for Bitcoin: denied BUY setups, closed-trade outcomes, and gate effectiveness inside Bitcoin Live Signals.",
     canonical_path="/spot/dashboard/trade_outcomes/index.html",
     css_href="./css/styles.css",
     favicon_prefix="../../../public_site/",
@@ -52,15 +52,15 @@ class TradeOutcomesPageRenderer:
         "../../../shared/frontend/charts/charts.css",
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
-    og_description="Inspect Bitcoin trade outcomes, denied BUY setups, and gate effectiveness inside SmartSignalHub.",
-    twitter_description="Inspect Bitcoin trade outcomes, denied BUY setups, and gate effectiveness inside SmartSignalHub.",
+    og_description="Inspect Bitcoin trade outcomes, denied BUY setups, and gate effectiveness inside Bitcoin Live Signals.",
+    twitter_description="Inspect Bitcoin trade outcomes, denied BUY setups, and gate effectiveness inside Bitcoin Live Signals.",
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
         "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/trade_outcomes/#webpage",
         "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/trade_outcomes/",
-        "name": "Bitcoin Trade Outcomes | SmartSignalHub",
-        "description": "Execution-side trade results for Bitcoin: denied BUY setups, closed-trade outcomes, and gate effectiveness inside SmartSignalHub.",
+        "name": "Bitcoin Trade Outcomes | Bitcoin Live Signals",
+        "description": "Execution-side trade results for Bitcoin: denied BUY setups, closed-trade outcomes, and gate effectiveness inside Bitcoin Live Signals.",
         "isPartOf": {
           "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
         },

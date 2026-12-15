@@ -1,8 +1,8 @@
-# SmartSignalHub – Bitcoin Live Signals
+# Bitcoin Live Signals
 
-![SmartSignalHub – Bitcoin Live Signals](platform_v2/public_site/assets/site-social-og.png)
+![Bitcoin Live Signals](platform_v2/public_site/assets/site-social-og.png)
 
-SmartSignalHub ist ein langfristiges Entwicklungsprojekt für nachvollziehbare
+Bitcoin Live Signals ist ein langfristiges Entwicklungsprojekt für nachvollziehbare
 Bitcoin-Signale, Marktkontext und simulierte Strategieauswertung. Die Plattform
 trennt Spot-, Futures- und Hedge-Simulationen und macht Signale, blockierte
 Einstiege, TP-/SL-Strukturen, Positionen und Ergebnisse sichtbar.
@@ -72,7 +72,7 @@ Projektvertretung; sie führen keine Handelsaufträge aus.
 
 ## Status und Grenzen
 
-SmartSignalHub befindet sich in aktiver Entwicklung. Alle sichtbaren
+Bitcoin Live Signals befindet sich in aktiver Entwicklung. Alle sichtbaren
 Handelsergebnisse stammen aus Simulationen und dienen der technischen
 Demonstration und Strategieanalyse.
 

@@ -126,14 +126,14 @@ def render_page_head(
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <link rel="canonical" href="{html.escape(canonical_url, quote=True)}" />
     <meta name="theme-color" content="#09111a" />
-    <meta property="og:site_name" content="SmartSignalHub" />
+    <meta property="og:site_name" content="Bitcoin Live Signals" />
     <meta property="og:title" content="{html.escape(resolved_og_title, quote=True)}" />
     <meta property="og:description" content="{html.escape(resolved_og_description, quote=True)}" />
     <meta property="og:type" content="{html.escape(og_type, quote=True)}" />
     <meta property="og:url" content="{html.escape(canonical_url, quote=True)}" />
     <meta property="og:image" content="{html.escape(resolved_social_image, quote=True)}" />
     <meta property="og:image:secure_url" content="{html.escape(resolved_social_image, quote=True)}" />
-    <meta property="og:image:alt" content="SmartSignalHub social preview" />
+    <meta property="og:image:alt" content="Bitcoin Live Signals social preview" />
     <meta property="og:image:type" content="{_SOCIAL_IMAGE_TYPE}" />
     <meta property="og:image:width" content="{_SOCIAL_IMAGE_WIDTH}" />
     <meta property="og:image:height" content="{_SOCIAL_IMAGE_HEIGHT}" />
@@ -141,7 +141,7 @@ def render_page_head(
     <meta name="twitter:title" content="{html.escape(resolved_twitter_title, quote=True)}" />
     <meta name="twitter:description" content="{html.escape(resolved_twitter_description, quote=True)}" />{schema_block}
     <meta name="twitter:image" content="{html.escape(resolved_social_image, quote=True)}" />
-    <meta name="twitter:image:alt" content="SmartSignalHub social preview" />
+    <meta name="twitter:image:alt" content="Bitcoin Live Signals social preview" />
 {analytics_script}
     <link rel="icon" type="image/png" href="{html.escape(favicon_prefix, quote=True)}assets/site-favicon.png" />
     <link rel="icon" type="image/x-icon" href="{html.escape(favicon_prefix, quote=True)}assets/site-favicon.ico" />

@@ -120,8 +120,8 @@ class ResourcesPageBuilder:
 
     def _render_head(self) -> str:
         return render_page_head(
-            title="Best Crypto Tools And Resources | SmartSignalHub",
-            description="Curated crypto tools, market resources, charts, research links, and practical references for SmartSignalHub Bitcoin Live Signals.",
+            title="Best Crypto Tools And Resources | Bitcoin Live Signals",
+            description="Curated crypto tools, market resources, charts, research links, and practical references for Bitcoin Live Signals.",
             canonical_path="/resources/index.html",
             css_href="./css/styles.css",
             schema_json_ld="""      {
@@ -129,8 +129,8 @@ class ResourcesPageBuilder:
         "@type": "WebPage",
         "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/resources/#webpage",
         "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/resources/",
-        "name": "Best Crypto Tools And Resources | SmartSignalHub",
-        "description": "Curated crypto tools, market resources, charts, research links, and practical references for SmartSignalHub Bitcoin Live Signals.",
+        "name": "Best Crypto Tools And Resources | Bitcoin Live Signals",
+        "description": "Curated crypto tools, market resources, charts, research links, and practical references for Bitcoin Live Signals.",
         "isPartOf": {
           "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
         },

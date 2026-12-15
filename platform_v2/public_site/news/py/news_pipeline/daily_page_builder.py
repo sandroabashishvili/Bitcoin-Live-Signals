@@ -172,7 +172,7 @@ class DailyNewsPageBuilder:
 <html lang="en">
   <head>
 {render_page_head(
-    title=f"Bitcoin News Highlights | {day_human} | SmartSignalHub",
+    title=f"Bitcoin News Highlights | {day_human} | Bitcoin Live Signals",
     description=description,
     canonical_path=f"/news/archive/{day_iso}.html",
     css_href="../css/styles.css",

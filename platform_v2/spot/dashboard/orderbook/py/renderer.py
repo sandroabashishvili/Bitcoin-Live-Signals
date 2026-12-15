@@ -42,8 +42,8 @@ class OrderbookPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Orderflow And Trade Pressure | SmartSignalHub",
-    description="Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for SmartSignalHub.",
+    title="Bitcoin Orderflow And Trade Pressure | Bitcoin Live Signals",
+    description="Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for Bitcoin Live Signals.",
     canonical_path="/spot/dashboard/orderbook/index.html",
     css_href="./css/styles.css",
     favicon_prefix="../../../public_site/",
@@ -51,15 +51,15 @@ class OrderbookPageRenderer:
         "../../../shared/frontend/charts/charts.css",
         "../../../shared/frontend/explanation_system/css/drawer.css",
     ),
-    og_description="Monitor Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside SmartSignalHub.",
-    twitter_description="Monitor Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside SmartSignalHub.",
+    og_description="Monitor Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside Bitcoin Live Signals.",
+    twitter_description="Monitor Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow shifts inside Bitcoin Live Signals.",
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
         "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/orderbook/#webpage",
         "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/orderbook/",
-        "name": "Bitcoin Orderflow And Trade Pressure | SmartSignalHub",
-        "description": "Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for SmartSignalHub.",
+        "name": "Bitcoin Orderflow And Trade Pressure | Bitcoin Live Signals",
+        "description": "Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for Bitcoin Live Signals.",
         "isPartOf": {
           "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
         },

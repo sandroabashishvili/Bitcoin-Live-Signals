@@ -37,7 +37,7 @@ class OverviewFuturesPageRenderer:
 <html lang="en">
   <head>
 {render_page_head(
-    title="Bitcoin Futures Long/Short Signals & Execution | SmartSignalHub",
+    title="Bitcoin Futures Long/Short Signals & Execution | Bitcoin Live Signals",
     description="Live Bitcoin Futures LONG/SHORT signals with multi-timeframe context, Entry/TP/SL gates, simulated execution metrics, and equity history.",
     canonical_path="/futures/dashboard/overview_futures/index.html",
     css_href="./css/styles.css",
@@ -52,7 +52,7 @@ class OverviewFuturesPageRenderer:
           {
             "@type": "Organization",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
-            "name": "SmartSignalHub",
+            "name": "Bitcoin Live Signals",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
             "description": "Bitcoin signal tracking system with live market context, simulated Spot, Futures and Hedge strategies, and transparent runtime tracking."
           },
@@ -60,7 +60,7 @@ class OverviewFuturesPageRenderer:
             "@type": "WebPage",
             "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/futures/dashboard/overview_futures/#webpage",
             "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/futures/dashboard/overview_futures/",
-            "name": "Bitcoin Futures Long/Short Signals & Execution | SmartSignalHub",
+            "name": "Bitcoin Futures Long/Short Signals & Execution | Bitcoin Live Signals",
             "description": "Live Bitcoin Futures LONG/SHORT signals with multi-timeframe context, Entry/TP/SL gates, simulated execution metrics, and equity history.",
             "isPartOf": {
               "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#website"
@@ -276,7 +276,7 @@ class OverviewFuturesPageRenderer:
 
         <nav class="global-nav" aria-label="Primary navigation">
 
-          <a class="global-brand" href="../../../public_site/">SmartSignalHub</a>
+          <a class="global-brand" href="../../../public_site/">Bitcoin Live Signals</a>
 
           <div class="global-nav-links"><a href="../../../public_site/">Home</a><a href="../../../spot/dashboard/overview_spot/">Spot</a><a class="active" href="../overview_futures/">Futures</a><a href="../../../futures_hedge/dashboard/overview_hedge/">Hedge</a><a href="../../../public_site/news/">News</a><a href="../../../public_site/resources/">Resources</a></div>
 
