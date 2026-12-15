@@ -1,0 +1,391 @@
+{
+  "day_iso": "2026-12-15",
+  "generated_at_utc": "2026-12-15 05:05:11 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-15T05:05:03.180587+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 6,
+        "within_window": 10,
+        "eligible": 10,
+        "rejected": {}
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 3,
+        "within_window": 8,
+        "eligible": 6,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 51
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 24
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 653,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 653
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 6
+    },
+    "unique_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 6
+    },
+    "selected_by_source": {
+      "NewsBTC": 8,
+      "Cryptonews": 4
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December's Gains",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
+      "summary": "Bitcoin has given back most of its December rally. Fresh futures selling and declining open interest suggest the recovery is still struggling to gain momentum.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797309663,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_92045cd13721.webp",
+      "image_local": "../assets/news/2026-12-15/ai_92045cd13721.webp"
+    },
+    {
+      "title": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit",
+      "link": "https://cryptonews.com/news/accretion-admits-hylo-audit-downgrade/",
+      "summary": "Accretion said on Sunday that its July Hylo audit caught the flaw behind the $9.86 million exploit, then downgraded it to informational after Hylo judged the risk low.",
+      "source": "Cryptonews",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797235750,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_f62773abe9cd.webp",
+      "image_local": "../assets/news/2026-12-15/ai_f62773abe9cd.webp"
+    },
+    {
+      "title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?",
+      "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
+      "summary": "Trezor says 114,133 customers are affected across two datasets in the Skladon breach. Most of the older records date to 2021, raising fresh privacy and phishing concerns.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797267411,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_94522eecc437.webp",
+      "image_local": "../assets/news/2026-12-15/ai_94522eecc437.webp"
+    },
+    {
+      "title": "Australian crypto app Bamboo enters administration, freezing A$28.3 million in user funds",
+      "link": "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds/",
+      "summary": "Australian crypto savings app Bamboo entered voluntary administration on December 11, freezing about A$28.3 million for 10,579 users who now rank as unsecured creditors.",
+      "source": "Cryptonews",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797235736,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_02ca5dd5692c.webp",
+      "image_local": "../assets/news/2026-12-15/ai_02ca5dd5692c.webp"
+    },
+    {
+      "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
+      "link": "https://www.newsbtc.com/crypto-news/bnb-chain-new-blockchain-privacy-2027/",
+      "summary": "BNB Chain is testing broader private transaction support on its upcoming blockchain, opening the door to confidential stablecoin payments and new uses for BNB.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797255602,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_d829ffbaf037.webp",
+      "image_local": "../assets/news/2026-12-15/ai_d829ffbaf037.webp"
+    },
+    {
+      "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
+      "link": "https://cryptonews.com/news/ledger-key-flaw-widens-seven-apps/",
+      "summary": "Ledger's signing flaw now covers seven more device apps including Kaspa and Qtum, and users who signed many transactions from one address must move their funds.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797184273,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_fd9c0efd90b2.webp",
+      "image_local": "../assets/news/2026-12-15/ai_fd9c0efd90b2.webp"
+    },
+    {
+      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
+      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
+      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797244842,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_de0f8176cfc1.webp",
+      "image_local": "../assets/news/2026-12-15/ai_de0f8176cfc1.webp"
+    },
+    {
+      "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
+      "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
+      "summary": "GameStop's fiscal Q3 filing shows it sold roughly 3,858 BTC for $328.7 million and holds zero digital assets, 18 months after its first purchase.",
+      "source": "Cryptonews",
+      "date": "2026-12-13",
+      "date_human": "Dec 13, 2026",
+      "pub_ts": 1797180277,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_49c28577bd70.webp",
+      "image_local": "../assets/news/2026-12-15/ai_49c28577bd70.webp"
+    },
+    {
+      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797236041,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_7d7e11da39bc.webp",
+      "image_local": "../assets/news/2026-12-15/ai_7d7e11da39bc.webp"
+    },
+    {
+      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
+      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797227623,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_879698d92ca2.webp",
+      "image_local": "../assets/news/2026-12-15/ai_879698d92ca2.webp"
+    },
+    {
+      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797221449,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_6b3212a97402.webp",
+      "image_local": "../assets/news/2026-12-15/ai_6b3212a97402.webp"
+    },
+    {
+      "title": "Bitcoin's 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
+      "summary": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797219532,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_cd531d9c03f2.webp",
+      "image_local": "../assets/news/2026-12-15/ai_cd531d9c03f2.webp"
+    }
+  ]
+}

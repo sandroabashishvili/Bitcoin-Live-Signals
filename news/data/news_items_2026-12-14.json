@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-14",
-  "generated_at_utc": "2026-12-14 17:05:09 UTC",
+  "generated_at_utc": "2026-12-14 23:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-14T17:05:01.711156+00:00",
+    "collected_at": "2026-12-14T23:05:03.132952+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 8,
+        "within_24h": 7,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -50,11 +50,11 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 3,
-        "within_window": 7,
+        "within_window": 8,
         "eligible": 6,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 13
+          "topic_author_or_category": 2,
+          "older_than_window": 12
         }
       },
       {
@@ -206,14 +206,12 @@
       {
         "source": "Federal Reserve Board",
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-        "status": "ok",
-        "entries": 20,
+        "status": "failed",
+        "entries": 0,
         "within_24h": 0,
         "within_window": 0,
         "eligible": 0,
-        "rejected": {
-          "older_than_window": 20
-        }
+        "rejected": {}
       }
     ],
     "eligible_by_source": {
@@ -232,17 +230,17 @@
   "count": 12,
   "items": [
     {
-      "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
-      "link": "https://www.newsbtc.com/crypto-news/bnb-chain-new-blockchain-privacy-2027/",
-      "summary": "BNB Chain is testing broader private transaction support on its upcoming blockchain, opening the door to confidential stablecoin payments and new uses for BNB.",
+      "title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?",
+      "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
+      "summary": "Trezor says 114,133 customers are affected across two datasets in the Skladon breach. Most of the older records date to 2021, raising fresh privacy and phishing concerns.",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797255602,
+      "pub_ts": 1797267411,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_d829ffbaf037.webp",
-      "image_local": "../assets/news/2026-12-14/ai_d829ffbaf037.webp"
+      "image": "../assets/news/2026-12-14/ai_94522eecc437.webp",
+      "image_local": "../assets/news/2026-12-14/ai_94522eecc437.webp"
     },
     {
       "title": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit",
@@ -258,17 +256,17 @@
       "image_local": "../assets/news/2026-12-14/ai_f62773abe9cd.webp"
     },
     {
-      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
-      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
-      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
+      "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
+      "link": "https://www.newsbtc.com/crypto-news/bnb-chain-new-blockchain-privacy-2027/",
+      "summary": "BNB Chain is testing broader private transaction support on its upcoming blockchain, opening the door to confidential stablecoin payments and new uses for BNB.",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797244842,
+      "pub_ts": 1797255602,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp",
-      "image_local": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp"
+      "image": "../assets/news/2026-12-14/ai_d829ffbaf037.webp",
+      "image_local": "../assets/news/2026-12-14/ai_d829ffbaf037.webp"
     },
     {
       "title": "Australian crypto app Bamboo enters administration, freezing A$28.3 million in user funds",
@@ -284,17 +282,17 @@
       "image_local": "../assets/news/2026-12-14/ai_02ca5dd5692c.webp"
     },
     {
-      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
-      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
-      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
+      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
+      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797236041,
+      "pub_ts": 1797244842,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp",
-      "image_local": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp"
+      "image": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp",
+      "image_local": "../assets/news/2026-12-14/ai_de0f8176cfc1.webp"
     },
     {
       "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
@@ -310,17 +308,17 @@
       "image_local": "../assets/news/2026-12-14/ai_fd9c0efd90b2.webp"
     },
     {
-      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
-      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
+      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
       "source": "NewsBTC",
       "date": "2026-12-14",
       "date_human": "Dec 14, 2026",
-      "pub_ts": 1797227623,
+      "pub_ts": 1797236041,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_879698d92ca2.webp",
-      "image_local": "../assets/news/2026-12-14/ai_879698d92ca2.webp"
+      "image": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp",
+      "image_local": "../assets/news/2026-12-14/ai_7d7e11da39bc.webp"
     },
     {
       "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
@@ -334,6 +332,19 @@
       "license_url": null,
       "image": "../assets/news/2026-12-14/ai_49c28577bd70.webp",
       "image_local": "../assets/news/2026-12-14/ai_49c28577bd70.webp"
+    },
+    {
+      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
+      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797227623,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-14/ai_879698d92ca2.webp",
+      "image_local": "../assets/news/2026-12-14/ai_879698d92ca2.webp"
     },
     {
       "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
@@ -373,19 +384,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-14/ai_0e95c6622da8.webp",
       "image_local": "../assets/news/2026-12-14/ai_0e95c6622da8.webp"
-    },
-    {
-      "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
-      "summary": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook.",
-      "source": "NewsBTC",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797188432,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-14/ai_1460db07f510.webp",
-      "image_local": "../assets/news/2026-12-14/ai_1460db07f510.webp"
     }
   ]
 }
