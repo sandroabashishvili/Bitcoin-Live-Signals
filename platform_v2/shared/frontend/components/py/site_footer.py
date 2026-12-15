@@ -14,7 +14,7 @@ def render_site_footer(legal_prefix: str = "../../../public_site/legal") -> str:
           <a class="social-telegram" href="https://t.me/bitcoin_live_signals_bot" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram</a>
           <a class="social-youtube" href="https://www.youtube.com/@BitcoinLiveSignalsOfficial" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
         </div>
-        <p class="footer-copy">© 2026 Smart Signal Hub • Educational use only. Not financial advice.</p>
+        <p class="footer-copy">© 2026 Bitcoin Live Signals • Educational use only. Not financial advice.</p>
         <nav class="footer-legal" aria-label="Legal links">
           <a href="{legal_prefix}/impressum.html">Impressum</a>
           <a href="{legal_prefix}/datenschutz.html">Datenschutz</a>
