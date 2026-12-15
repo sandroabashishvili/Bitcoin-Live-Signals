@@ -9,6 +9,18 @@ Einstiege, TP-/SL-Strukturen, Positionen und Ergebnisse sichtbar.
 
 **Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://sandro-abashishvili.de/Bitcoin-Live-Signals/)
 
+## Architektur
+
+```mermaid
+flowchart LR
+    A["Binance Market Data<br/>Spot · Futures · Orderbook"] --> B["Python Services (platform_v2)<br/>Signal-Logik · Scoring · Risk Gates"]
+    B --> C["Simulations-Engines<br/>Spot · Futures · Hedge"]
+    B --> D["News & Telegram Layer<br/>Curated Crypto News · Bot Alerts"]
+    C --> E["Static Dashboard Publisher<br/>HTML · ECharts · Sitemap & SEO"]
+    D --> E
+    E --> F["GitHub Pages (gh-pages)<br/>sandro-abashishvili.de/Bitcoin-Live-Signals"]
+```
+
 ## Projekt und Veröffentlichung
 
 Der Entwicklungsordner enthält den öffentlichen Quellcode von `Bitcoin-Live-Signals` auf `main`.
@@ -73,6 +85,9 @@ Demonstration und Strategieanalyse.
 
 Sandro Abashishvili
 
-[Portfolio](https://sandroabashishvili.github.io/) ·
+[Portfolio](https://sandro-abashishvili.de/) ·
 [GitHub](https://github.com/sandroabashishvili) ·
-[LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/)
+[LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/) ·
+[YouTube](https://www.youtube.com/@BitcoinLiveSignalsOfficial) ·
+[X (@BTC_LiveSignals)](https://x.com/BTC_LiveSignals) ·
+[Facebook](https://www.facebook.com/BitcoinLiveSignalsOfficial)
