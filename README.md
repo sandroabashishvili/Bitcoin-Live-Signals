@@ -1,8 +1,8 @@
-# SmartSignalHub – Bitcoin Live Signals
+# Bitcoin Live Signals
 
-![SmartSignalHub – Bitcoin Live Signals](assets/site-social-og.png)
+![Bitcoin Live Signals](assets/site-social-og.png)
 
-SmartSignalHub ist ein langfristiges Software- und Datenprojekt rund um Bitcoin-Marktdaten und regelbasierte Handelsentscheidungen.
+Bitcoin Live Signals ist ein langfristiges Software- und Datenprojekt rund um Bitcoin-Marktdaten und regelbasierte Handelsentscheidungen.
 
 Die öffentliche Plattform verfolgt dabei drei einfache Ziele:
 
@@ -10,7 +10,7 @@ Die öffentliche Plattform verfolgt dabei drei einfache Ziele:
 2. **Positionsmanagement sichtbar machen** – Entry, Stop-Loss, Take-Profit und der weitere Verlauf einer simulierten Position werden gemeinsam betrachtet.
 3. **Strategielogik beobachtbar machen** – Nutzer können sehen, wann ein Einstieg erlaubt, blockiert oder verworfen wird und wie sich die zugrunde liegenden Regeln im Zeitverlauf verhalten.
 
-SmartSignalHub ist damit weder ein Versprechen auf profitable Trades noch ein fertiger Trading-Bot, sondern eine transparente technische Plattform zum Beobachten, Testen und Weiterentwickeln von Handelslogik.
+Bitcoin Live Signals ist damit weder ein Versprechen auf profitable Trades noch ein fertiger Trading-Bot, sondern eine transparente technische Plattform zum Beobachten, Testen und Weiterentwickeln von Handelslogik.
 
 **Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://sandro-abashishvili.de/Bitcoin-Live-Signals/)
 
@@ -63,7 +63,7 @@ Dieses Repository enthält die für GitHub Pages veröffentlichte statische Vers
 
 ## Status und Grenzen
 
-SmartSignalHub befindet sich in aktiver Entwicklung. Die öffentlich sichtbaren Bereiche dienen der technischen Demonstration, Beobachtung und Auswertung simulierter Strategielogik.
+Bitcoin Live Signals befindet sich in aktiver Entwicklung. Die öffentlich sichtbaren Bereiche dienen der technischen Demonstration, Beobachtung und Auswertung simulierter Strategielogik.
 
 - kein Trading-Bot für fremde Konten
 - keine Anlage- oder Finanzberatung

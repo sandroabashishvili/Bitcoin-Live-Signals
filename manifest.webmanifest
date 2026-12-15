@@ -1,6 +1,6 @@
 {
-  "name": "SmartSignalHub – Bitcoin Live Signals",
-  "short_name": "SmartSignalHub",
+  "name": "Bitcoin Live Signals",
+  "short_name": "Bitcoin Live Signals",
   "start_url": "/Bitcoin-Live-Signals/",
   "scope": "/Bitcoin-Live-Signals/",
   "display": "standalone",
