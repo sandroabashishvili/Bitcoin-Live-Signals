@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-15",
-  "generated_at_utc": "2026-12-15 11:05:12 UTC",
+  "generated_at_utc": "2026-12-15 17:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-15T11:05:03.810675+00:00",
+    "collected_at": "2026-12-15T17:05:04.556673+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
+        "within_24h": 5,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -49,12 +49,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 8,
-        "eligible": 6,
+        "within_24h": 8,
+        "within_window": 11,
+        "eligible": 7,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 12
+          "unreviewed_link": 1,
+          "topic_author_or_category": 3,
+          "older_than_window": 9
         }
       },
       {
@@ -86,7 +87,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 0,
         "rejected": {
@@ -99,7 +100,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
+        "within_24h": 0,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -136,11 +137,12 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 10
+          "topic_author_or_category": 1,
+          "older_than_window": 8
         }
       },
       {
@@ -172,11 +174,11 @@
         "url": "https://www.bls.gov/feed/ppi.rss",
         "status": "ok",
         "entries": 12,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 12
+          "older_than_window": 11
         }
       },
       {
@@ -217,20 +219,117 @@
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 6,
-      "NewsBTC": 10
+      "NewsBTC": 10,
+      "Cryptonews": 7,
+      "U.S. Bureau of Labor Statistics": 1,
+      "OCC": 1
     },
     "unique_by_source": {
-      "Cryptonews": 6,
-      "NewsBTC": 10
+      "NewsBTC": 10,
+      "Cryptonews": 7,
+      "U.S. Bureau of Labor Statistics": 1,
+      "OCC": 1
     },
     "selected_by_source": {
+      "NewsBTC": 6,
       "Cryptonews": 4,
-      "NewsBTC": 8
+      "U.S. Bureau of Labor Statistics": 1,
+      "OCC": 1
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
+      "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797352528,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_919fa8cae223.webp",
+      "image_local": "../assets/news/2026-12-15/ai_919fa8cae223.webp"
+    },
+    {
+      "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
+      "link": "https://cryptonews.com/news/sec-broker-dealer-crypto-custody-rules/",
+      "summary": "The SEC proposed letting a single broker-dealer custody securities, tokenized securities and non-security crypto, with a 20% haircut for qualifying tokens and 2% for GENIUS Act stablecoins.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797350834,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_0f5128a41d8d.webp",
+      "image_local": "../assets/news/2026-12-15/ai_0f5128a41d8d.webp"
+    },
+    {
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "summary": "The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797339026,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_dc2dfb05d960.webp",
+      "image_local": "../assets/news/2026-12-15/ai_dc2dfb05d960.webp"
+    },
+    {
+      "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+      "summary": "The Office of the Comptroller of the Currency (OCC) today published a booklet of its Comptroller's Licensing Manual on granting licenses to payment stablecoin issuers and announced it is accepting applications and waiver requests under the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
+      "source": "OCC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797267600,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_b8a2f3c74f44.webp",
+      "image_local": "../assets/news/2026-12-15/ai_b8a2f3c74f44.webp"
+    },
+    {
+      "title": "US Stablecoin Market Opens to New Players Under the GENIUS Act",
+      "link": "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
+      "summary": "US regulators have opened stablecoin issuer applications to eligible nonbanks, setting the stage for new competition ahead of the January 2027 deadline.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797339314,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_8410e19ab2b6.webp",
+      "image_local": "../assets/news/2026-12-15/ai_8410e19ab2b6.webp"
+    },
+    {
+      "title": "Hong Kong extends fund tax exemptions to crypto, backdated to April 2025",
+      "link": "https://cryptonews.com/news/hong-kong-passes-crypto-tax-exemption-bill/",
+      "summary": "Hong Kong's Legislative Council passed a bill on December 9 extending tax exemptions for private funds and single family offices to qualifying crypto investments, backdated to April 1, 2025.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797350819,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_6158914d5b6c.webp",
+      "image_local": "../assets/news/2026-12-15/ai_6158914d5b6c.webp"
+    },
+    {
+      "title": "Tether's $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
+      "link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
+      "summary": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797336421,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_88cd028be385.webp",
+      "image_local": "../assets/news/2026-12-15/ai_88cd028be385.webp"
+    },
     {
       "title": "Massachusetts high court unanimously upholds injunction blocking Kalshi sports contracts",
       "link": "https://cryptonews.com/news/kalshi-massachusetts-sjc-sports-contracts-injunction/",
@@ -284,19 +383,6 @@
       "image_local": "../assets/news/2026-12-15/ai_92045cd13721.webp"
     },
     {
-      "title": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit",
-      "link": "https://cryptonews.com/news/accretion-admits-hylo-audit-downgrade/",
-      "summary": "Accretion said on Sunday that its July Hylo audit caught the flaw behind the $9.86 million exploit, then downgraded it to informational after Hylo judged the risk low.",
-      "source": "Cryptonews",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797235750,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_f62773abe9cd.webp",
-      "image_local": "../assets/news/2026-12-15/ai_f62773abe9cd.webp"
-    },
-    {
       "title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?",
       "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
       "summary": "Trezor says 114,133 customers are affected across two datasets in the Skladon breach. Most of the older records date to 2021, raising fresh privacy and phishing concerns.",
@@ -308,84 +394,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-15/ai_94522eecc437.webp",
       "image_local": "../assets/news/2026-12-15/ai_94522eecc437.webp"
-    },
-    {
-      "title": "Australian crypto app Bamboo enters administration, freezing A$28.3 million in user funds",
-      "link": "https://cryptonews.com/news/bamboo-crypto-app-administration-frozen-funds/",
-      "summary": "Australian crypto savings app Bamboo entered voluntary administration on December 11, freezing about A$28.3 million for 10,579 users who now rank as unsecured creditors.",
-      "source": "Cryptonews",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797235736,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_02ca5dd5692c.webp",
-      "image_local": "../assets/news/2026-12-15/ai_02ca5dd5692c.webp"
-    },
-    {
-      "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
-      "link": "https://www.newsbtc.com/crypto-news/bnb-chain-new-blockchain-privacy-2027/",
-      "summary": "BNB Chain is testing broader private transaction support on its upcoming blockchain, opening the door to confidential stablecoin payments and new uses for BNB.",
-      "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797255602,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_d829ffbaf037.webp",
-      "image_local": "../assets/news/2026-12-15/ai_d829ffbaf037.webp"
-    },
-    {
-      "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
-      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
-      "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
-      "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797244842,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_de0f8176cfc1.webp",
-      "image_local": "../assets/news/2026-12-15/ai_de0f8176cfc1.webp"
-    },
-    {
-      "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
-      "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
-      "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
-      "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797236041,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_7d7e11da39bc.webp",
-      "image_local": "../assets/news/2026-12-15/ai_7d7e11da39bc.webp"
-    },
-    {
-      "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
-      "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared.",
-      "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797227623,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_879698d92ca2.webp",
-      "image_local": "../assets/news/2026-12-15/ai_879698d92ca2.webp"
-    },
-    {
-      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
-      "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
-      "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797221449,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_6b3212a97402.webp",
-      "image_local": "../assets/news/2026-12-15/ai_6b3212a97402.webp"
     }
   ]
 }
