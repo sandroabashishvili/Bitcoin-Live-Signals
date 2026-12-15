@@ -10,7 +10,7 @@ from .subscribers import SUBSCRIBERS_PATH, list_subscribers
 
 
 BOT_COMMANDS: list[dict[str, str]] = [
-    {"command": "start", "description": "Enable SmartSignalHub alerts"},
+    {"command": "start", "description": "Enable Bitcoin Live Signals alerts"},
     {"command": "status", "description": "Check whether alerts are active"},
     {"command": "summary", "description": "Show short Spot/Futures/Hedge summary"},
     {"command": "health", "description": "Check runtime and data health"},
@@ -19,7 +19,7 @@ BOT_COMMANDS: list[dict[str, str]] = [
     {"command": "hedge", "description": "Show Hedge account snapshot"},
     {"command": "capital", "description": "Show Spot/Futures/Hedge capital snapshot"},
     {"command": "positions", "description": "Show Spot/Futures/Hedge positions"},
-    {"command": "stop", "description": "Disable SmartSignalHub alerts"},
+    {"command": "stop", "description": "Disable Bitcoin Live Signals alerts"},
     {"command": "help", "description": "Show available bot commands"},
 ]
 

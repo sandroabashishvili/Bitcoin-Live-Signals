@@ -158,7 +158,7 @@ def build_capital_snapshot_reply() -> str:
         hedge_net_pnl = hedge_equity - hedge_starting_capital
         hedge_return_pct = hedge_net_pnl / hedge_starting_capital * 100.0
     return (
-        "<b>SmartSignalHub · Capital</b>\n\n"
+        "<b>Bitcoin Live Signals · Capital</b>\n\n"
         f"Spot: Equity {_money(_as_float(spot.get('equity')))} | Available {_money(_as_float(spot.get('available_balance')))} | PnL {_signed_money(_as_float(spot.get('total_net_pnl')))}\n"
         f"Futures: Equity {_money(_as_float(futures.get('equity')))} | Available {_money(_as_float(futures.get('available_balance')))} | PnL {_signed_money(_as_float(futures.get('total_net_pnl')))}\n"
         f"Hedge: Equity {_money(hedge_equity)} | Available {_money(_as_float(hedge.get('available_capital_usdt')))} | Margin {_money(_as_float(hedge.get('used_margin_usdt')))} | PnL {_signed_money(hedge_net_pnl)}"
@@ -185,12 +185,12 @@ def _build_system_snapshot_reply(*, title: str, payload: dict[str, Any]) -> str:
 
 def build_spot_reply() -> str:
     payload = load_latest_spot_document(SPOT_METRICS_FAMILY)
-    return _build_system_snapshot_reply(title="SmartSignalHub · Spot", payload=payload if isinstance(payload, dict) else {})
+    return _build_system_snapshot_reply(title="Bitcoin Live Signals · Spot", payload=payload if isinstance(payload, dict) else {})
 
 
 def build_futures_reply() -> str:
     payload = load_latest_futures_document(FUTURES_METRICS_FAMILY)
-    return _build_system_snapshot_reply(title="SmartSignalHub · Futures", payload=payload if isinstance(payload, dict) else {})
+    return _build_system_snapshot_reply(title="Bitcoin Live Signals · Futures", payload=payload if isinstance(payload, dict) else {})
 
 
 def build_hedge_reply() -> str:
@@ -199,7 +199,7 @@ def build_hedge_reply() -> str:
     starting = _as_float(hedge.get("starting_capital_usdt"))
     pnl = equity - starting if equity is not None and starting is not None else None
     return (
-        "<b>SmartSignalHub · Hedge</b>\n"
+        "<b>Bitcoin Live Signals · Hedge</b>\n"
         f"Date: <b>{_h(hedge.get('date') or hedge.get('as_of_date') or '—')}</b>\n\n"
         f"{_line_money('Starting Capital', starting)}\n"
         f"{_line_money('Open Equity', equity)}\n"
@@ -223,7 +223,7 @@ def build_health_reply() -> str:
             return f"🔴 {label}: no runtime snapshot"
         return f"🟢 {label}: {_h(payload.get('date') or payload.get('datetime') or 'snapshot available')}"
     return (
-        "<b>SmartSignalHub · Health</b>\n\n"
+        "<b>Bitcoin Live Signals · Health</b>\n\n"
         f"{state('Spot', spot)}\n"
         f"{state('Futures', futures)}\n"
         f"{state('Hedge', hedge)}\n\n"
@@ -254,7 +254,7 @@ def build_summary_reply() -> str:
         total_pnl = sum(known_pnls)
 
     return (
-        "<b>SmartSignalHub Summary</b>\n"
+        "<b>Bitcoin Live Signals Summary</b>\n"
         f"Total: <b>{_pnl_icon(total_pnl)} {_signed_money(total_pnl)}</b>\n\n"
         f"Spot: <b>{_pnl_icon(spot_pnl)} {_signed_money(spot_pnl)}</b> | "
         f"Equity {_money(_as_float(spot.get('equity')))} | Open {_h(_as_int(spot.get('open_positions')) or 0)}\n"
@@ -339,7 +339,7 @@ def build_open_positions_reply() -> str:
     ]
 
     return (
-        "<b>SmartSignalHub Open Positions</b>\n\n"
+        "<b>Bitcoin Live Signals Open Positions</b>\n\n"
         "<b>Spot</b>\n"
         + "\n".join(spot_lines)
         + "\n\n<b>Futures</b>\n"

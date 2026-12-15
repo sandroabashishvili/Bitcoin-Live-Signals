@@ -111,7 +111,7 @@ def _build_snapshot_block(
 
 def build_start_reply() -> str:
     return (
-        "SmartSignalHub alerts are now enabled.\n\n"
+        "Bitcoin Live Signals alerts are now enabled.\n\n"
         "You will receive live trade alerts in this chat.\n"
         f"Website: {SITE_URL}\n\n"
         "Use /status to check your subscription, /stop to disable alerts, or /help to see available commands."
@@ -119,24 +119,24 @@ def build_start_reply() -> str:
 
 
 def build_stop_reply() -> str:
-    return "SmartSignalHub alerts are now disabled. Use /start to enable them again."
+    return "Bitcoin Live Signals alerts are now disabled. Use /start to enable them again."
 
 
 def build_status_reply(*, active: bool) -> str:
     if active:
         return (
-            "Your SmartSignalHub Telegram alerts are active.\n"
+            "Your Bitcoin Live Signals Telegram alerts are active.\n"
             f"Website: {SITE_URL}"
         )
     return (
-        "Your SmartSignalHub Telegram alerts are not active. Use /start to enable them.\n"
+        "Your Bitcoin Live Signals Telegram alerts are not active. Use /start to enable them.\n"
         f"Website: {SITE_URL}"
     )
 
 
 def build_help_reply() -> str:
     return (
-        "<b>SmartSignalHub</b> · Command guide\n\n"
+        "<b>Bitcoin Live Signals</b> · Command guide\n\n"
         "<b>Overview</b>\n"
         "/summary — short account overview\n"
         "/health — runtime/data health\n\n"
