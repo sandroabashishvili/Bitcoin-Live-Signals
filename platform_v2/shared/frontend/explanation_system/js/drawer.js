@@ -56,6 +56,12 @@ const bindHoverTitles = () => {
     if (!item) continue;
     const hoverText = item.summary || item.title || "";
     if (!hoverText) continue;
+    if (!trigger.hasAttribute("role") && trigger.tagName !== "BUTTON" && trigger.tagName !== "A") {
+      trigger.setAttribute("role", "button");
+      if (!trigger.hasAttribute("tabindex")) {
+        trigger.setAttribute("tabindex", "0");
+      }
+    }
     trigger.setAttribute("data-expl-hover", hoverText);
     trigger.setAttribute("aria-label", item.title || hoverText);
     trigger.removeAttribute("title");
@@ -63,6 +69,18 @@ const bindHoverTitles = () => {
     trigger.addEventListener("mouseleave", hideHoverTooltip);
     trigger.addEventListener("focus", () => showHoverTooltip(trigger));
     trigger.addEventListener("blur", hideHoverTooltip);
+    trigger.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openDrawer(key);
+      }
+    });
+  }
+  for (const chart of document.querySelectorAll(".chart-canvas[aria-label]:not([role])")) {
+    chart.setAttribute("role", "img");
+  }
+  for (const shell of document.querySelectorAll(".table-shell:not([tabindex])")) {
+    shell.setAttribute("tabindex", "0");
   }
 };
 

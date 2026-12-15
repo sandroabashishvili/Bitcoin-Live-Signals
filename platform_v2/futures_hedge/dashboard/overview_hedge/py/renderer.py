@@ -111,7 +111,7 @@ class FuturesHedgeOverviewRenderer:
         </div>
         <p class="panel-intro">Hedge equity movement from starting capital across Hedge-owned timeline snapshots.</p>
         <div class="chart-shell">
-          <div id="overview-equity-chart" class="chart-canvas" aria-label="Hedge equity delta chart"></div>
+          <div id="overview-equity-chart" class="chart-canvas" role="img" aria-label="Hedge equity delta chart"></div>
         </div>
       </section>
 
@@ -151,7 +151,7 @@ class FuturesHedgeOverviewRenderer:
             <small>Updated from Hedge basket snapshots</small>
           </div>
           <div class="chart-shell basket-chart-shell">
-            <div id="hedge-{self._escape(side.lower())}-basket-chart" class="chart-canvas" aria-label="{self._escape(side)} basket unrealized PnL chart"></div>
+            <div id="hedge-{self._escape(side.lower())}-basket-chart" class="chart-canvas" role="img" aria-label="{self._escape(side)} basket unrealized PnL chart"></div>
           </div>
           <div class="rows">
             {self._render_row("Entries", basket.get("count"), "")}
@@ -262,7 +262,7 @@ class FuturesHedgeOverviewRenderer:
             </select>
           </label>
         </div>
-        <div class="table-shell">
+        <div class="table-shell" tabindex="0">
           <table class="runtime-table hedge-entries-table">
             <thead>
               <tr>

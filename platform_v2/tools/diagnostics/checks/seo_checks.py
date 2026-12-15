@@ -116,7 +116,7 @@ def duplicate_meta_findings(html_pages: list[Path]) -> list[FileFinding]:
         if html_path.name == "404.html":
             continue
         text = html_path.read_text(encoding="utf-8")
-        if '<meta http-equiv="refresh"' in text.lower():
+        if '<meta http-equiv="refresh"' in text.lower() or "noindex" in text.lower():
             continue
         path_str = str(html_path.relative_to(V2_ROOT.parent))
 
@@ -197,7 +197,7 @@ def sitemap_coverage_findings(html_pages: list[Path]) -> list[FileFinding]:
         if html_path.name == "404.html":
             continue
         text = html_path.read_text(encoding="utf-8")
-        if '<meta http-equiv="refresh"' in text.lower():
+        if '<meta http-equiv="refresh"' in text.lower() or "noindex" in text.lower():
             continue
         expected = expected_canonical_url(html_path)
         if expected and expected not in sitemap_urls:
@@ -262,6 +262,8 @@ def publish_sitemap_coverage_findings(html_pages: list[Path]) -> list[FileFindin
     sitemap_urls = {normalize_meta_value(value) for value in SITEMAP_LOC_PATTERN.findall(sitemap_text)}
     for html_path in html_pages:
         if _is_skipped_publish_page(html_path):
+            continue
+        if "noindex" in html_path.read_text(encoding="utf-8", errors="ignore").lower():
             continue
         expected = expected_publish_url(html_path)
         if expected and expected not in sitemap_urls:

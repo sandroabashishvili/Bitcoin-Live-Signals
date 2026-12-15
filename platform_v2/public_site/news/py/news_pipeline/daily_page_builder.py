@@ -179,6 +179,7 @@ class DailyNewsPageBuilder:
     favicon_prefix="../../",
     twitter_card="summary_large_image",
 )}
+    <meta name="robots" content="noindex, follow">
   </head>
   <body>
     <main class="page">

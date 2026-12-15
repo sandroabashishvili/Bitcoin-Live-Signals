@@ -3,9 +3,11 @@ from __future__ import annotations
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
+import re
 
 
 DEFAULT_BASE_URL = "https://sandro-abashishvili.de/Bitcoin-Live-Signals"
+_DAILY_NEWS_ARCHIVE_RE = re.compile(r"^news/archive/\d{4}-\d{2}-\d{2}\.html$")
 
 _EXCLUDED_PATHS = {
     "404.html",
@@ -74,6 +76,8 @@ def _collect_urls(*, html_root: Path, base_url: str) -> list[tuple[str, str]]:
         if rel_path in _EXCLUDED_PATHS:
             continue
         if rel_path.startswith("assets/"):
+            continue
+        if _DAILY_NEWS_ARCHIVE_RE.match(rel_path):
             continue
         entries.append((_html_path_to_url(rel_path=rel_path, base_url=base_url), _file_lastmod(html_path)))
     return entries

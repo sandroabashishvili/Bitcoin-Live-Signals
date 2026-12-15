@@ -150,7 +150,7 @@ def render_main_grid(
           </div>
           {render_panel_intro("Equity drift from starting capital across recorded daily metric snapshots.")}
           <div class="chart-shell">
-            <div id="overview-equity-chart" class="chart-canvas" aria-label="Equity delta chart"></div>
+            <div id="overview-equity-chart" class="chart-canvas" role="img" aria-label="Equity delta chart"></div>
           </div>
         </article>
       </section>
