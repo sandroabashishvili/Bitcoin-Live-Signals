@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-15",
-  "generated_at_utc": "2026-12-15 05:05:11 UTC",
+  "generated_at_utc": "2026-12-15 11:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-15T05:05:03.180587+00:00",
+    "collected_at": "2026-12-15T11:05:03.810675+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 6,
+        "within_24h": 4,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -49,7 +49,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
+        "within_24h": 4,
         "within_window": 8,
         "eligible": 6,
         "rejected": {
@@ -217,20 +217,59 @@
       }
     ],
     "eligible_by_source": {
-      "NewsBTC": 10,
-      "Cryptonews": 6
+      "Cryptonews": 6,
+      "NewsBTC": 10
     },
     "unique_by_source": {
-      "NewsBTC": 10,
-      "Cryptonews": 6
+      "Cryptonews": 6,
+      "NewsBTC": 10
     },
     "selected_by_source": {
-      "NewsBTC": 8,
-      "Cryptonews": 4
+      "Cryptonews": 4,
+      "NewsBTC": 8
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Massachusetts high court unanimously upholds injunction blocking Kalshi sports contracts",
+      "link": "https://cryptonews.com/news/kalshi-massachusetts-sjc-sports-contracts-injunction/",
+      "summary": "The Massachusetts Supreme Judicial Court unanimously upheld an injunction blocking Kalshi's sports event contracts without a state license.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797322112,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_08f06dbf86e8.webp",
+      "image_local": "../assets/news/2026-12-15/ai_08f06dbf86e8.webp"
+    },
+    {
+      "title": "Australia's Crypto ATM Crackdown Wipes Out 70% of Operators",
+      "link": "https://www.newsbtc.com/news/australia-crypto-atm-crackdown/",
+      "summary": "Australia has cancelled Cryptolink’s registration, leaving just three crypto ATM operators in a market that handles around A$275 million annually.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797311702,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_63fa3e1c919e.webp",
+      "image_local": "../assets/news/2026-12-15/ai_63fa3e1c919e.webp"
+    },
+    {
+      "title": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms",
+      "link": "https://cryptonews.com/news/akira-ransomware-conti-reborn-court-filings/",
+      "summary": "Unsealed DOJ filings say Akira ransomware is a rebrand of the Conti enterprise, with five old names and roughly $400 million in US ransoms paid.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797322060,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-15/ai_0d74321d416a.webp",
+      "image_local": "../assets/news/2026-12-15/ai_0d74321d416a.webp"
+    },
     {
       "title": "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December's Gains",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
@@ -297,19 +336,6 @@
       "image_local": "../assets/news/2026-12-15/ai_d829ffbaf037.webp"
     },
     {
-      "title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum",
-      "link": "https://cryptonews.com/news/ledger-key-flaw-widens-seven-apps/",
-      "summary": "Ledger's signing flaw now covers seven more device apps including Kaspa and Qtum, and users who signed many transactions from one address must move their funds.",
-      "source": "Cryptonews",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797184273,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_fd9c0efd90b2.webp",
-      "image_local": "../assets/news/2026-12-15/ai_fd9c0efd90b2.webp"
-    },
-    {
       "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
       "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
       "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?",
@@ -321,19 +347,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-15/ai_de0f8176cfc1.webp",
       "image_local": "../assets/news/2026-12-15/ai_de0f8176cfc1.webp"
-    },
-    {
-      "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
-      "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
-      "summary": "GameStop's fiscal Q3 filing shows it sold roughly 3,858 BTC for $328.7 million and holds zero digital assets, 18 months after its first purchase.",
-      "source": "Cryptonews",
-      "date": "2026-12-13",
-      "date_human": "Dec 13, 2026",
-      "pub_ts": 1797180277,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_49c28577bd70.webp",
-      "image_local": "../assets/news/2026-12-15/ai_49c28577bd70.webp"
     },
     {
       "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
@@ -373,19 +386,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-15/ai_6b3212a97402.webp",
       "image_local": "../assets/news/2026-12-15/ai_6b3212a97402.webp"
-    },
-    {
-      "title": "Bitcoin's 22.5% Weekly Drop Was Worse Than the FTX Collapse",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
-      "summary": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
-      "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797219532,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-15/ai_cd531d9c03f2.webp",
-      "image_local": "../assets/news/2026-12-15/ai_cd531d9c03f2.webp"
     }
   ]
 }
