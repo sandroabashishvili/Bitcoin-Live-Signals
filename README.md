@@ -14,6 +14,18 @@ SmartSignalHub ist damit weder ein Versprechen auf profitable Trades noch ein fe
 
 **Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://sandro-abashishvili.de/Bitcoin-Live-Signals/)
 
+## Architektur
+
+```mermaid
+flowchart LR
+    A["Binance Market Data<br/>Spot · Futures · Orderbook"] --> B["Python Services (platform_v2)<br/>Signal-Logik · Scoring · Risk Gates"]
+    B --> C["Simulations-Engines<br/>Spot · Futures · Hedge"]
+    B --> D["News & Telegram Layer<br/>Curated Crypto News · Bot Alerts"]
+    C --> E["Static Dashboard Publisher<br/>HTML · ECharts · Sitemap & SEO"]
+    D --> E
+    E --> F["GitHub Pages<br/>sandro-abashishvili.de/Bitcoin-Live-Signals"]
+```
+
 ## Was die Plattform zeigt
 
 - getrennte Ansichten für Spot, Futures und Hedge
@@ -75,4 +87,7 @@ Sandro Abashishvili
 
 [Portfolio](https://sandro-abashishvili.de/) ·
 [GitHub](https://github.com/sandroabashishvili) ·
-[LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/)
+[LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/) ·
+[YouTube](https://www.youtube.com/@BitcoinLiveSignalsOfficial) ·
+[X (@BTC_LiveSignals)](https://x.com/BTC_LiveSignals) ·
+[Facebook](https://www.facebook.com/BitcoinLiveSignalsOfficial)
