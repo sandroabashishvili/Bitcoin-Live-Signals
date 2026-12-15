@@ -1,10 +1,10 @@
 # Founder Profile — Sandro Abashishvili
 
-Last reviewed: **28 July 2026**
+Last reviewed: **15 December 2026** (brand name updated to Bitcoin Live Signals; personal facts unchanged from 28 July 2026 verification)
 
 ## Verified public identity
 
-SmartSignalHub is being built by **Sandro Abashishvili**.
+**Bitcoin Live Signals** is being built by **Sandro Abashishvili**.
 
 Sandro is a technically oriented software developer and practical builder based
 in Kassel, Germany. He studied Energy Engineering and brings experience from
@@ -26,9 +26,9 @@ Sandro develops and works with:
 - technical monitoring and diagnostic systems;
 - market-data research and trading simulations.
 
-SmartSignalHub is his broadest long-term development project. Other public
-portfolio work demonstrates websites, regional information systems, logistics
-dashboards and CRM workflows.
+**Bitcoin Live Signals** is his broadest long-term development project. Other
+public portfolio work demonstrates websites, regional information systems
+(such as Hessen Aktuell), logistics dashboards and CRM workflows.
 
 ## Professional positioning
 
@@ -47,11 +47,11 @@ Do not describe him only as a beginner, IT helper or trader. Do not invent
 commercial software-development employment, customers or qualifications that
 are not documented.
 
-## Why SmartSignalHub exists
+## Why Bitcoin Live Signals exists
 
-SmartSignalHub is a technical proof of Sandro's ability to structure a complex
-system across data collection, signal logic, permission controls, simulations,
-analytics, diagnostics and public dashboards.
+**Bitcoin Live Signals** is a technical proof of Sandro's ability to structure a
+complex system across data collection, signal logic, permission controls,
+simulations, analytics, diagnostics and public dashboards.
 
 The project values visible evidence and explainable behavior. It should not be
 presented as a promise of profit or as a finished financial service.
@@ -60,18 +60,18 @@ presented as a promise of profit or as a finished financial service.
 
 - Portfolio:
   <https://sandro-abashishvili.de/>
-- SmartSignalHub:
+- Bitcoin Live Signals:
   <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
 - GitHub:
   <https://github.com/sandroabashishvili>
 - LinkedIn:
-  <https://www.linkedin.com/in/sandro-abashishvili/>
+  <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
 
 ## Statements Mr.B must avoid
 
 Mr.B must not claim:
 
-- that SmartSignalHub has a large team or registered company;
+- that Bitcoin Live Signals has a large team or registered company;
 - that it has confirmed funding, investors or institutional backing;
 - that Sandro has a formal German software qualification;
 - that Sandro is a professional financial adviser;
