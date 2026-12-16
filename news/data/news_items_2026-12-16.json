@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-16",
-  "generated_at_utc": "2026-12-16 05:05:10 UTC",
+  "generated_at_utc": "2026-12-16 11:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-16T05:05:01.894561+00:00",
+    "collected_at": "2026-12-16T11:05:02.362379+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
+        "within_24h": 7,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -49,13 +49,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 7,
-        "within_window": 10,
-        "eligible": 6,
+        "within_24h": 4,
+        "within_window": 8,
+        "eligible": 4,
         "rejected": {
           "unreviewed_link": 1,
           "topic_author_or_category": 3,
-          "older_than_window": 10
+          "older_than_window": 12
         }
       },
       {
@@ -221,13 +221,13 @@
     ],
     "eligible_by_source": {
       "NewsBTC": 10,
-      "Cryptonews": 6,
+      "Cryptonews": 4,
       "U.S. Bureau of Labor Statistics": 1,
       "OCC": 1
     },
     "unique_by_source": {
       "NewsBTC": 10,
-      "Cryptonews": 6,
+      "Cryptonews": 4,
       "U.S. Bureau of Labor Statistics": 1,
       "OCC": 1
     },
@@ -241,17 +241,17 @@
   "count": 12,
   "items": [
     {
-      "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
-      "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
-      "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact.",
+      "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-outflows-open-interest/",
+      "summary": "Bitcoin recorded 46,601 BTC in net exchange outflows in a week, with nearly half coming on December 15. Futures open interest also fell to a one-year low, but BTC remained under pressure.",
       "source": "NewsBTC",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797352528,
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797418470,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_919fa8cae223.webp",
-      "image_local": "../assets/news/2026-12-16/ai_919fa8cae223.webp"
+      "image": "../assets/news/2026-12-16/ai_cedc6203ce06.webp",
+      "image_local": "../assets/news/2026-12-16/ai_cedc6203ce06.webp"
     },
     {
       "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
@@ -293,17 +293,17 @@
       "image_local": "../assets/news/2026-12-16/ai_b8a2f3c74f44.webp"
     },
     {
-      "title": "US Stablecoin Market Opens to New Players Under the GENIUS Act",
-      "link": "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
-      "summary": "US regulators have opened stablecoin issuer applications to eligible nonbanks, setting the stage for new competition ahead of the January 2027 deadline.",
+      "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-outflows-binance-six-year-low/",
+      "summary": "XRP whale withdrawals from Binance have fallen to a reported low since 2020. The 76% drop since October offers little evidence that large buyers are returning.",
       "source": "NewsBTC",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797339314,
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797410044,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp",
-      "image_local": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp"
+      "image": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp",
+      "image_local": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp"
     },
     {
       "title": "Hong Kong extends fund tax exemptions to crypto, backdated to April 2025",
@@ -319,17 +319,17 @@
       "image_local": "../assets/news/2026-12-16/ai_6158914d5b6c.webp"
     },
     {
-      "title": "Tether's $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
-      "link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
-      "summary": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
+      "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/",
+      "summary": "Binance's Ethereum futures buy volume has fallen almost 50% in a week to $2.92 billion a day. Outstanding ETH futures exposure barely changed.",
       "source": "NewsBTC",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797336421,
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797399997,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_88cd028be385.webp",
-      "image_local": "../assets/news/2026-12-16/ai_88cd028be385.webp"
+      "image": "../assets/news/2026-12-16/ai_3829a700566b.webp",
+      "image_local": "../assets/news/2026-12-16/ai_3829a700566b.webp"
     },
     {
       "title": "Massachusetts high court unanimously upholds injunction blocking Kalshi sports contracts",
@@ -345,17 +345,17 @@
       "image_local": "../assets/news/2026-12-16/ai_08f06dbf86e8.webp"
     },
     {
-      "title": "Australia's Crypto ATM Crackdown Wipes Out 70% of Operators",
-      "link": "https://www.newsbtc.com/news/australia-crypto-atm-crackdown/",
-      "summary": "Australia has cancelled Cryptolink’s registration, leaving just three crypto ATM operators in a market that handles around A$275 million annually.",
+      "title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
+      "summary": "Bitcoin fell below $45,000 before edging back around that level. Binance’s loss-linked inflow pressure has rebounded to 14,600 BTC, still roughly half its December 5 level.",
       "source": "NewsBTC",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797311702,
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797397947,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_63fa3e1c919e.webp",
-      "image_local": "../assets/news/2026-12-16/ai_63fa3e1c919e.webp"
+      "image": "../assets/news/2026-12-16/ai_2bddee280868.webp",
+      "image_local": "../assets/news/2026-12-16/ai_2bddee280868.webp"
     },
     {
       "title": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms",
@@ -371,30 +371,30 @@
       "image_local": "../assets/news/2026-12-16/ai_0d74321d416a.webp"
     },
     {
-      "title": "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December's Gains",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
-      "summary": "Bitcoin has given back most of its December rally. Fresh futures selling and declining open interest suggest the recovery is still struggling to gain momentum.",
+      "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
+      "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact.",
       "source": "NewsBTC",
       "date": "2026-12-15",
       "date_human": "Dec 15, 2026",
-      "pub_ts": 1797309663,
+      "pub_ts": 1797352528,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_92045cd13721.webp",
-      "image_local": "../assets/news/2026-12-16/ai_92045cd13721.webp"
+      "image": "../assets/news/2026-12-16/ai_919fa8cae223.webp",
+      "image_local": "../assets/news/2026-12-16/ai_919fa8cae223.webp"
     },
     {
-      "title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?",
-      "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
-      "summary": "Trezor says 114,133 customers are affected across two datasets in the Skladon breach. Most of the older records date to 2021, raising fresh privacy and phishing concerns.",
+      "title": "US Stablecoin Market Opens to New Players Under the GENIUS Act",
+      "link": "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
+      "summary": "US regulators have opened stablecoin issuer applications to eligible nonbanks, setting the stage for new competition ahead of the January 2027 deadline.",
       "source": "NewsBTC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797267411,
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797339314,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_94522eecc437.webp",
-      "image_local": "../assets/news/2026-12-16/ai_94522eecc437.webp"
+      "image": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp",
+      "image_local": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp"
     }
   ]
 }
