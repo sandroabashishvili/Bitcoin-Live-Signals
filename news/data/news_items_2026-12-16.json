@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-16",
-  "generated_at_utc": "2026-12-16 11:05:12 UTC",
+  "generated_at_utc": "2026-12-16 17:05:09 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-16T11:05:02.362379+00:00",
+    "collected_at": "2026-12-16T17:05:01.687673+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 7,
+        "within_24h": 6,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -49,7 +49,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
+        "within_24h": 0,
         "within_window": 8,
         "eligible": 4,
         "rejected": {
@@ -87,7 +87,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 1,
+        "within_24h": 2,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -101,11 +101,10 @@
         "status": "ok",
         "entries": 15,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 0,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 13
+          "older_than_window": 15
         }
       },
       {
@@ -138,12 +137,12 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 1,
-        "within_window": 2,
-        "eligible": 1,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
         "rejected": {
           "topic_author_or_category": 1,
-          "older_than_window": 8
+          "older_than_window": 9
         }
       },
       {
@@ -175,7 +174,7 @@
         "url": "https://www.bls.gov/feed/ppi.rss",
         "status": "ok",
         "entries": 12,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 1,
         "eligible": 1,
         "rejected": {
@@ -222,36 +221,33 @@
     "eligible_by_source": {
       "NewsBTC": 10,
       "Cryptonews": 4,
-      "U.S. Bureau of Labor Statistics": 1,
-      "OCC": 1
+      "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
       "NewsBTC": 10,
       "Cryptonews": 4,
-      "U.S. Bureau of Labor Statistics": 1,
-      "OCC": 1
+      "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
-      "NewsBTC": 6,
+      "NewsBTC": 7,
       "Cryptonews": 4,
-      "U.S. Bureau of Labor Statistics": 1,
-      "OCC": 1
+      "U.S. Bureau of Labor Statistics": 1
     }
   },
   "count": 12,
   "items": [
     {
-      "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-outflows-open-interest/",
-      "summary": "Bitcoin recorded 46,601 BTC in net exchange outflows in a week, with nearly half coming on December 15. Futures open interest also fell to a one-year low, but BTC remained under pressure.",
+      "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
+      "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
+      "summary": "North Korea-linked hackers stole a record $7.41 billion in crypto through December 7. Removing the largest breach in each year reveals how other thefts have grown.",
       "source": "NewsBTC",
       "date": "2026-12-16",
       "date_human": "Dec 16, 2026",
-      "pub_ts": 1797418470,
+      "pub_ts": 1797438753,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_cedc6203ce06.webp",
-      "image_local": "../assets/news/2026-12-16/ai_cedc6203ce06.webp"
+      "image": "../assets/news/2026-12-16/ai_bcb3370b6d92.webp",
+      "image_local": "../assets/news/2026-12-16/ai_bcb3370b6d92.webp"
     },
     {
       "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
@@ -280,30 +276,17 @@
       "image_local": "../assets/news/2026-12-16/ai_dc2dfb05d960.webp"
     },
     {
-      "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today published a booklet of its Comptroller's Licensing Manual on granting licenses to payment stablecoin issuers and announced it is accepting applications and waiver requests under the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
-      "source": "OCC",
-      "date": "2026-12-14",
-      "date_human": "Dec 14, 2026",
-      "pub_ts": 1797267600,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_b8a2f3c74f44.webp",
-      "image_local": "../assets/news/2026-12-16/ai_b8a2f3c74f44.webp"
-    },
-    {
-      "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-outflows-binance-six-year-low/",
-      "summary": "XRP whale withdrawals from Binance have fallen to a reported low since 2020. The 76% drop since October offers little evidence that large buyers are returning.",
+      "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-deposits-upbit/",
+      "summary": "Large XRP deposits on Upbit have almost vanished, even though tracked exchange wallets still hold 6.46 billion XRP. The latest data shows why fewer transfers do not necessarily mean a price recovery.",
       "source": "NewsBTC",
       "date": "2026-12-16",
       "date_human": "Dec 16, 2026",
-      "pub_ts": 1797410044,
+      "pub_ts": 1797427572,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp",
-      "image_local": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp"
+      "image": "../assets/news/2026-12-16/ai_9136dbabe16b.webp",
+      "image_local": "../assets/news/2026-12-16/ai_9136dbabe16b.webp"
     },
     {
       "title": "Hong Kong extends fund tax exemptions to crypto, backdated to April 2025",
@@ -319,17 +302,17 @@
       "image_local": "../assets/news/2026-12-16/ai_6158914d5b6c.webp"
     },
     {
-      "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/",
-      "summary": "Binance's Ethereum futures buy volume has fallen almost 50% in a week to $2.92 billion a day. Outstanding ETH futures exposure barely changed.",
+      "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-outflows-open-interest/",
+      "summary": "Bitcoin recorded 46,601 BTC in net exchange outflows in a week, with nearly half coming on December 15. Futures open interest also fell to a one-year low, but BTC remained under pressure.",
       "source": "NewsBTC",
       "date": "2026-12-16",
       "date_human": "Dec 16, 2026",
-      "pub_ts": 1797399997,
+      "pub_ts": 1797418470,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_3829a700566b.webp",
-      "image_local": "../assets/news/2026-12-16/ai_3829a700566b.webp"
+      "image": "../assets/news/2026-12-16/ai_cedc6203ce06.webp",
+      "image_local": "../assets/news/2026-12-16/ai_cedc6203ce06.webp"
     },
     {
       "title": "Massachusetts high court unanimously upholds injunction blocking Kalshi sports contracts",
@@ -345,17 +328,17 @@
       "image_local": "../assets/news/2026-12-16/ai_08f06dbf86e8.webp"
     },
     {
-      "title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
-      "summary": "Bitcoin fell below $45,000 before edging back around that level. Binance’s loss-linked inflow pressure has rebounded to 14,600 BTC, still roughly half its December 5 level.",
+      "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-outflows-binance-six-year-low/",
+      "summary": "XRP whale withdrawals from Binance have fallen to a reported low since 2020. The 76% drop since October offers little evidence that large buyers are returning.",
       "source": "NewsBTC",
       "date": "2026-12-16",
       "date_human": "Dec 16, 2026",
-      "pub_ts": 1797397947,
+      "pub_ts": 1797410044,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_2bddee280868.webp",
-      "image_local": "../assets/news/2026-12-16/ai_2bddee280868.webp"
+      "image": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp",
+      "image_local": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp"
     },
     {
       "title": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms",
@@ -371,6 +354,32 @@
       "image_local": "../assets/news/2026-12-16/ai_0d74321d416a.webp"
     },
     {
+      "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/",
+      "summary": "Binance's Ethereum futures buy volume has fallen almost 50% in a week to $2.92 billion a day. Outstanding ETH futures exposure barely changed.",
+      "source": "NewsBTC",
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797399997,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_3829a700566b.webp",
+      "image_local": "../assets/news/2026-12-16/ai_3829a700566b.webp"
+    },
+    {
+      "title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
+      "summary": "Bitcoin fell below $45,000 before edging back around that level. Binance’s loss-linked inflow pressure has rebounded to 14,600 BTC, still roughly half its December 5 level.",
+      "source": "NewsBTC",
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797397947,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_2bddee280868.webp",
+      "image_local": "../assets/news/2026-12-16/ai_2bddee280868.webp"
+    },
+    {
       "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
       "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
       "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact.",
@@ -382,19 +391,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-16/ai_919fa8cae223.webp",
       "image_local": "../assets/news/2026-12-16/ai_919fa8cae223.webp"
-    },
-    {
-      "title": "US Stablecoin Market Opens to New Players Under the GENIUS Act",
-      "link": "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
-      "summary": "US regulators have opened stablecoin issuer applications to eligible nonbanks, setting the stage for new competition ahead of the January 2027 deadline.",
-      "source": "NewsBTC",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797339314,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp",
-      "image_local": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp"
     }
   ]
 }
