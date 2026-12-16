@@ -1,0 +1,400 @@
+{
+  "day_iso": "2026-12-16",
+  "generated_at_utc": "2026-12-16 05:05:10 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-16T05:05:01.894561+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 4,
+        "within_window": 10,
+        "eligible": 10,
+        "rejected": {}
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 40
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 7,
+        "within_window": 10,
+        "eligible": 6,
+        "rejected": {
+          "unreviewed_link": 1,
+          "topic_author_or_category": 3,
+          "older_than_window": 10
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 51
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 23
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 13
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 1,
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 1,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 8
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 653,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 653
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 20
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 6,
+      "U.S. Bureau of Labor Statistics": 1,
+      "OCC": 1
+    },
+    "unique_by_source": {
+      "NewsBTC": 10,
+      "Cryptonews": 6,
+      "U.S. Bureau of Labor Statistics": 1,
+      "OCC": 1
+    },
+    "selected_by_source": {
+      "NewsBTC": 6,
+      "Cryptonews": 4,
+      "U.S. Bureau of Labor Statistics": 1,
+      "OCC": 1
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
+      "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797352528,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_919fa8cae223.webp",
+      "image_local": "../assets/news/2026-12-16/ai_919fa8cae223.webp"
+    },
+    {
+      "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
+      "link": "https://cryptonews.com/news/sec-broker-dealer-crypto-custody-rules/",
+      "summary": "The SEC proposed letting a single broker-dealer custody securities, tokenized securities and non-security crypto, with a 20% haircut for qualifying tokens and 2% for GENIUS Act stablecoins.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797350834,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_0f5128a41d8d.webp",
+      "image_local": "../assets/news/2026-12-16/ai_0f5128a41d8d.webp"
+    },
+    {
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "summary": "The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",
+      "source": "U.S. Bureau of Labor Statistics",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797339026,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_dc2dfb05d960.webp",
+      "image_local": "../assets/news/2026-12-16/ai_dc2dfb05d960.webp"
+    },
+    {
+      "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+      "summary": "The Office of the Comptroller of the Currency (OCC) today published a booklet of its Comptroller's Licensing Manual on granting licenses to payment stablecoin issuers and announced it is accepting applications and waiver requests under the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
+      "source": "OCC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797267600,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_b8a2f3c74f44.webp",
+      "image_local": "../assets/news/2026-12-16/ai_b8a2f3c74f44.webp"
+    },
+    {
+      "title": "US Stablecoin Market Opens to New Players Under the GENIUS Act",
+      "link": "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
+      "summary": "US regulators have opened stablecoin issuer applications to eligible nonbanks, setting the stage for new competition ahead of the January 2027 deadline.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797339314,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp",
+      "image_local": "../assets/news/2026-12-16/ai_8410e19ab2b6.webp"
+    },
+    {
+      "title": "Hong Kong extends fund tax exemptions to crypto, backdated to April 2025",
+      "link": "https://cryptonews.com/news/hong-kong-passes-crypto-tax-exemption-bill/",
+      "summary": "Hong Kong's Legislative Council passed a bill on December 9 extending tax exemptions for private funds and single family offices to qualifying crypto investments, backdated to April 1, 2025.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797350819,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_6158914d5b6c.webp",
+      "image_local": "../assets/news/2026-12-16/ai_6158914d5b6c.webp"
+    },
+    {
+      "title": "Tether's $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
+      "link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
+      "summary": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797336421,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_88cd028be385.webp",
+      "image_local": "../assets/news/2026-12-16/ai_88cd028be385.webp"
+    },
+    {
+      "title": "Massachusetts high court unanimously upholds injunction blocking Kalshi sports contracts",
+      "link": "https://cryptonews.com/news/kalshi-massachusetts-sjc-sports-contracts-injunction/",
+      "summary": "The Massachusetts Supreme Judicial Court unanimously upheld an injunction blocking Kalshi's sports event contracts without a state license.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797322112,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_08f06dbf86e8.webp",
+      "image_local": "../assets/news/2026-12-16/ai_08f06dbf86e8.webp"
+    },
+    {
+      "title": "Australia's Crypto ATM Crackdown Wipes Out 70% of Operators",
+      "link": "https://www.newsbtc.com/news/australia-crypto-atm-crackdown/",
+      "summary": "Australia has cancelled Cryptolink’s registration, leaving just three crypto ATM operators in a market that handles around A$275 million annually.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797311702,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_63fa3e1c919e.webp",
+      "image_local": "../assets/news/2026-12-16/ai_63fa3e1c919e.webp"
+    },
+    {
+      "title": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms",
+      "link": "https://cryptonews.com/news/akira-ransomware-conti-reborn-court-filings/",
+      "summary": "Unsealed DOJ filings say Akira ransomware is a rebrand of the Conti enterprise, with five old names and roughly $400 million in US ransoms paid.",
+      "source": "Cryptonews",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797322060,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_0d74321d416a.webp",
+      "image_local": "../assets/news/2026-12-16/ai_0d74321d416a.webp"
+    },
+    {
+      "title": "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December's Gains",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
+      "summary": "Bitcoin has given back most of its December rally. Fresh futures selling and declining open interest suggest the recovery is still struggling to gain momentum.",
+      "source": "NewsBTC",
+      "date": "2026-12-15",
+      "date_human": "Dec 15, 2026",
+      "pub_ts": 1797309663,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_92045cd13721.webp",
+      "image_local": "../assets/news/2026-12-16/ai_92045cd13721.webp"
+    },
+    {
+      "title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?",
+      "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
+      "summary": "Trezor says 114,133 customers are affected across two datasets in the Skladon breach. Most of the older records date to 2021, raising fresh privacy and phishing concerns.",
+      "source": "NewsBTC",
+      "date": "2026-12-14",
+      "date_human": "Dec 14, 2026",
+      "pub_ts": 1797267411,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_94522eecc437.webp",
+      "image_local": "../assets/news/2026-12-16/ai_94522eecc437.webp"
+    }
+  ]
+}
