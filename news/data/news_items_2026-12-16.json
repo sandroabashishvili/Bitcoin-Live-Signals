@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-16",
-  "generated_at_utc": "2026-12-16 17:05:09 UTC",
+  "generated_at_utc": "2026-12-16 23:05:10 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-16T17:05:01.687673+00:00",
+    "collected_at": "2026-12-16T23:05:01.074395+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -49,13 +49,13 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 0,
-        "within_window": 8,
-        "eligible": 4,
+        "within_24h": 3,
+        "within_window": 10,
+        "eligible": 6,
         "rejected": {
-          "unreviewed_link": 1,
           "topic_author_or_category": 3,
-          "older_than_window": 12
+          "unreviewed_link": 1,
+          "older_than_window": 10
         }
       },
       {
@@ -87,7 +87,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 2,
+        "within_24h": 1,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -219,23 +219,36 @@
       }
     ],
     "eligible_by_source": {
+      "Cryptonews": 6,
       "NewsBTC": 10,
-      "Cryptonews": 4,
       "U.S. Bureau of Labor Statistics": 1
     },
     "unique_by_source": {
+      "Cryptonews": 6,
       "NewsBTC": 10,
-      "Cryptonews": 4,
       "U.S. Bureau of Labor Statistics": 1
     },
     "selected_by_source": {
-      "NewsBTC": 7,
       "Cryptonews": 4,
+      "NewsBTC": 7,
       "U.S. Bureau of Labor Statistics": 1
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
+      "link": "https://cryptonews.com/news/nyc-council-prediction-market-hearing-polymarket-subpoena/",
+      "summary": "A five-hour NYC Council hearing ended with Speaker Julie Menin threatening Polymarket with a subpoena, after the city's inquiry found individual Kalshi users lost $52.5 million in ten months.",
+      "source": "Cryptonews",
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797458880,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_9dcb5ba1e4ac.webp",
+      "image_local": "../assets/news/2026-12-16/ai_9dcb5ba1e4ac.webp"
+    },
     {
       "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
       "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
@@ -248,19 +261,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-16/ai_bcb3370b6d92.webp",
       "image_local": "../assets/news/2026-12-16/ai_bcb3370b6d92.webp"
-    },
-    {
-      "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
-      "link": "https://cryptonews.com/news/sec-broker-dealer-crypto-custody-rules/",
-      "summary": "The SEC proposed letting a single broker-dealer custody securities, tokenized securities and non-security crypto, with a 20% haircut for qualifying tokens and 2% for GENIUS Act stablecoins.",
-      "source": "Cryptonews",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797350834,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_0f5128a41d8d.webp",
-      "image_local": "../assets/news/2026-12-16/ai_0f5128a41d8d.webp"
     },
     {
       "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
@@ -276,6 +276,19 @@
       "image_local": "../assets/news/2026-12-16/ai_dc2dfb05d960.webp"
     },
     {
+      "title": "SEC staff issue no-action letter for WisdomTree's tokenized 500-stock ETF shares",
+      "link": "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/",
+      "summary": "The SEC's investment management staff told WisdomTree they would not recommend enforcement if it issues tokenized shares of a 500-stock ETF alongside traditional ones.",
+      "source": "Cryptonews",
+      "date": "2026-12-16",
+      "date_human": "Dec 16, 2026",
+      "pub_ts": 1797458861,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-16/ai_9c8a98c37628.webp",
+      "image_local": "../assets/news/2026-12-16/ai_9c8a98c37628.webp"
+    },
+    {
       "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
       "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-deposits-upbit/",
       "summary": "Large XRP deposits on Upbit have almost vanished, even though tracked exchange wallets still hold 6.46 billion XRP. The latest data shows why fewer transfers do not necessarily mean a price recovery.",
@@ -289,17 +302,17 @@
       "image_local": "../assets/news/2026-12-16/ai_9136dbabe16b.webp"
     },
     {
-      "title": "Hong Kong extends fund tax exemptions to crypto, backdated to April 2025",
-      "link": "https://cryptonews.com/news/hong-kong-passes-crypto-tax-exemption-bill/",
-      "summary": "Hong Kong's Legislative Council passed a bill on December 9 extending tax exemptions for private funds and single family offices to qualifying crypto investments, backdated to April 1, 2025.",
+      "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
+      "link": "https://cryptonews.com/news/sec-broker-dealer-crypto-custody-rules/",
+      "summary": "The SEC proposed letting a single broker-dealer custody securities, tokenized securities and non-security crypto, with a 20% haircut for qualifying tokens and 2% for GENIUS Act stablecoins.",
       "source": "Cryptonews",
       "date": "2026-12-15",
       "date_human": "Dec 15, 2026",
-      "pub_ts": 1797350819,
+      "pub_ts": 1797350834,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_6158914d5b6c.webp",
-      "image_local": "../assets/news/2026-12-16/ai_6158914d5b6c.webp"
+      "image": "../assets/news/2026-12-16/ai_0f5128a41d8d.webp",
+      "image_local": "../assets/news/2026-12-16/ai_0f5128a41d8d.webp"
     },
     {
       "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
@@ -315,17 +328,17 @@
       "image_local": "../assets/news/2026-12-16/ai_cedc6203ce06.webp"
     },
     {
-      "title": "Massachusetts high court unanimously upholds injunction blocking Kalshi sports contracts",
-      "link": "https://cryptonews.com/news/kalshi-massachusetts-sjc-sports-contracts-injunction/",
-      "summary": "The Massachusetts Supreme Judicial Court unanimously upheld an injunction blocking Kalshi's sports event contracts without a state license.",
+      "title": "Hong Kong extends fund tax exemptions to crypto, backdated to April 2025",
+      "link": "https://cryptonews.com/news/hong-kong-passes-crypto-tax-exemption-bill/",
+      "summary": "Hong Kong's Legislative Council passed a bill on December 9 extending tax exemptions for private funds and single family offices to qualifying crypto investments, backdated to April 1, 2025.",
       "source": "Cryptonews",
       "date": "2026-12-15",
       "date_human": "Dec 15, 2026",
-      "pub_ts": 1797322112,
+      "pub_ts": 1797350819,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_08f06dbf86e8.webp",
-      "image_local": "../assets/news/2026-12-16/ai_08f06dbf86e8.webp"
+      "image": "../assets/news/2026-12-16/ai_6158914d5b6c.webp",
+      "image_local": "../assets/news/2026-12-16/ai_6158914d5b6c.webp"
     },
     {
       "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
@@ -339,19 +352,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp",
       "image_local": "../assets/news/2026-12-16/ai_d0ef8a6561c4.webp"
-    },
-    {
-      "title": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms",
-      "link": "https://cryptonews.com/news/akira-ransomware-conti-reborn-court-filings/",
-      "summary": "Unsealed DOJ filings say Akira ransomware is a rebrand of the Conti enterprise, with five old names and roughly $400 million in US ransoms paid.",
-      "source": "Cryptonews",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797322060,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-16/ai_0d74321d416a.webp",
-      "image_local": "../assets/news/2026-12-16/ai_0d74321d416a.webp"
     },
     {
       "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
