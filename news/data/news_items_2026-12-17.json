@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-17",
-  "generated_at_utc": "2026-12-17 11:05:10 UTC",
+  "generated_at_utc": "2026-12-17 17:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-17T11:05:01.784639+00:00",
+    "collected_at": "2026-12-17T17:05:02.040448+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -49,13 +49,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 5,
-        "within_window": 9,
-        "eligible": 5,
+        "within_24h": 7,
+        "within_window": 7,
+        "eligible": 4,
         "rejected": {
           "topic_author_or_category": 3,
-          "unreviewed_link": 1,
-          "older_than_window": 11
+          "older_than_window": 13
         }
       },
       {
@@ -87,7 +86,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -100,11 +99,13 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 2,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 15
+          "unreviewed_link": 1,
+          "title_filter": 1,
+          "older_than_window": 13
         }
       },
       {
@@ -136,12 +137,12 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 0,
-        "within_window": 1,
+        "within_24h": 2,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 9
+          "topic_author_or_category": 2,
+          "older_than_window": 8
         }
       },
       {
@@ -174,10 +175,10 @@
         "status": "ok",
         "entries": 12,
         "within_24h": 0,
-        "within_window": 1,
-        "eligible": 1,
+        "within_window": 0,
+        "eligible": 0,
         "rejected": {
-          "older_than_window": 11
+          "older_than_window": 12
         }
       },
       {
@@ -209,32 +210,56 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 2,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 20
+          "topic_author_or_category": 2,
+          "older_than_window": 18
         }
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 5,
-      "NewsBTC": 10,
-      "U.S. Bureau of Labor Statistics": 1
+      "Cryptonews": 4,
+      "NewsBTC": 10
     },
     "unique_by_source": {
-      "Cryptonews": 5,
-      "NewsBTC": 10,
-      "U.S. Bureau of Labor Statistics": 1
+      "Cryptonews": 4,
+      "NewsBTC": 10
     },
     "selected_by_source": {
       "Cryptonews": 4,
-      "NewsBTC": 7,
-      "U.S. Bureau of Labor Statistics": 1
+      "NewsBTC": 8
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
+      "link": "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/",
+      "summary": "Coinbase launched 57 stock and ETF perps on its US derivatives exchange on December 15 and seven USDC-settled stock perps outside the US a day later.",
+      "source": "Cryptonews",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797523675,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-17/ai_86fd64a88f46.webp",
+      "image_local": "../assets/news/2026-12-17/ai_86fd64a88f46.webp"
+    },
+    {
+      "title": "Ethereum Beats Solana and Base in S&P's Risk Test, Scoring 12 Out of 12",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
+      "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
+      "source": "NewsBTC",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797516276,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-17/ai_f27b743e0220.webp",
+      "image_local": "../assets/news/2026-12-17/ai_f27b743e0220.webp"
+    },
     {
       "title": "Senators press OCC's Gould on World Liberty bank charter after USD1 depeg",
       "link": "https://cryptonews.com/news/senators-press-occ-world-liberty-financial-bank-charter/",
@@ -249,30 +274,17 @@
       "image_local": "../assets/news/2026-12-17/ai_6680d2caffe4.webp"
     },
     {
-      "title": "Hyperliquid (HYPE): 21Shares' $50.8M Position Is 56% Staked",
-      "link": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
-      "summary": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
+      "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
+      "summary": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
       "source": "NewsBTC",
       "date": "2026-12-17",
       "date_human": "Dec 17, 2026",
-      "pub_ts": 1797486522,
+      "pub_ts": 1797507590,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-17/ai_fde10e3aa772.webp",
-      "image_local": "../assets/news/2026-12-17/ai_fde10e3aa772.webp"
-    },
-    {
-      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
-      "link": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
-      "summary": "The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",
-      "source": "U.S. Bureau of Labor Statistics",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797339026,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-17/ai_dc2dfb05d960.webp",
-      "image_local": "../assets/news/2026-12-17/ai_dc2dfb05d960.webp"
+      "image": "../assets/news/2026-12-17/ai_ebf00d1f1ef3.webp",
+      "image_local": "../assets/news/2026-12-17/ai_ebf00d1f1ef3.webp"
     },
     {
       "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
@@ -288,17 +300,17 @@
       "image_local": "../assets/news/2026-12-17/ai_9dcb5ba1e4ac.webp"
     },
     {
-      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
-      "link": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/",
-      "summary": "Zcash activated NU8 at block 3,685,000, introducing quantum-resistant public payments. The upgrade changes older privacy pools and future ZEC supply, but existing holdings do not automatically gain protection.",
+      "title": "Hyperliquid (HYPE): 21Shares' $50.8M Position Is 56% Staked",
+      "link": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
+      "summary": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
       "source": "NewsBTC",
       "date": "2026-12-17",
       "date_human": "Dec 17, 2026",
-      "pub_ts": 1797484345,
+      "pub_ts": 1797486522,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-17/ai_0939386f4a10.webp",
-      "image_local": "../assets/news/2026-12-17/ai_0939386f4a10.webp"
+      "image": "../assets/news/2026-12-17/ai_fde10e3aa772.webp",
+      "image_local": "../assets/news/2026-12-17/ai_fde10e3aa772.webp"
     },
     {
       "title": "SEC staff issue no-action letter for WisdomTree's tokenized 500-stock ETF shares",
@@ -314,6 +326,19 @@
       "image_local": "../assets/news/2026-12-17/ai_9c8a98c37628.webp"
     },
     {
+      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
+      "link": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/",
+      "summary": "Zcash activated NU8 at block 3,685,000, introducing quantum-resistant public payments. The upgrade changes older privacy pools and future ZEC supply, but existing holdings do not automatically gain protection.",
+      "source": "NewsBTC",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797484345,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-17/ai_0939386f4a10.webp",
+      "image_local": "../assets/news/2026-12-17/ai_0939386f4a10.webp"
+    },
+    {
       "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
       "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
       "summary": "North Korea-linked hackers stole a record $7.41 billion in crypto through December 7. Removing the largest breach in each year reveals how other thefts have grown.",
@@ -325,19 +350,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-17/ai_bcb3370b6d92.webp",
       "image_local": "../assets/news/2026-12-17/ai_bcb3370b6d92.webp"
-    },
-    {
-      "title": "SEC Proposes Broker-Dealer Crypto Custody Rules: 20% and 2% Haircuts",
-      "link": "https://cryptonews.com/news/sec-broker-dealer-crypto-custody-rules/",
-      "summary": "The SEC proposed letting a single broker-dealer custody securities, tokenized securities and non-security crypto, with a 20% haircut for qualifying tokens and 2% for GENIUS Act stablecoins.",
-      "source": "Cryptonews",
-      "date": "2026-12-15",
-      "date_human": "Dec 15, 2026",
-      "pub_ts": 1797350834,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-17/ai_0f5128a41d8d.webp",
-      "image_local": "../assets/news/2026-12-17/ai_0f5128a41d8d.webp"
     },
     {
       "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
@@ -377,19 +389,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-17/ai_d0ef8a6561c4.webp",
       "image_local": "../assets/news/2026-12-17/ai_d0ef8a6561c4.webp"
-    },
-    {
-      "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/",
-      "summary": "Binance's Ethereum futures buy volume has fallen almost 50% in a week to $2.92 billion a day. Outstanding ETH futures exposure barely changed.",
-      "source": "NewsBTC",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797399997,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-17/ai_3829a700566b.webp",
-      "image_local": "../assets/news/2026-12-17/ai_3829a700566b.webp"
     }
   ]
 }
