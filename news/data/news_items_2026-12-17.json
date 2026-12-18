@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-17",
-  "generated_at_utc": "2026-12-17 17:05:11 UTC",
+  "generated_at_utc": "2026-12-17 23:05:10 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-17T17:05:02.040448+00:00",
+    "collected_at": "2026-12-17T23:05:01.864270+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
+        "within_24h": 5,
         "within_window": 10,
         "eligible": 10,
         "rejected": {}
@@ -37,11 +37,12 @@
         "url": "https://www.nist.gov/news-events/news/rss.xml",
         "status": "ok",
         "entries": 40,
-        "within_24h": 0,
-        "within_window": 0,
+        "within_24h": 1,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "older_than_window": 40
+          "topic_author_or_category": 1,
+          "older_than_window": 39
         }
       },
       {
@@ -49,7 +50,7 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 7,
+        "within_24h": 4,
         "within_window": 7,
         "eligible": 4,
         "rejected": {
@@ -87,11 +88,11 @@
         "status": "ok",
         "entries": 25,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 23
+          "topic_author_or_category": 1,
+          "older_than_window": 24
         }
       },
       {
@@ -137,7 +138,7 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 2,
+        "within_24h": 1,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -210,30 +211,43 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 2,
-        "within_window": 2,
+        "within_24h": 3,
+        "within_window": 3,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 18
+          "topic_author_or_category": 3,
+          "older_than_window": 17
         }
       }
     ],
     "eligible_by_source": {
-      "Cryptonews": 4,
-      "NewsBTC": 10
+      "NewsBTC": 10,
+      "Cryptonews": 4
     },
     "unique_by_source": {
-      "Cryptonews": 4,
-      "NewsBTC": 10
+      "NewsBTC": 10,
+      "Cryptonews": 4
     },
     "selected_by_source": {
-      "Cryptonews": 4,
-      "NewsBTC": 8
+      "NewsBTC": 8,
+      "Cryptonews": 4
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
+      "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
+      "summary": "Binance says 80% of its first planned quantum security upgrades are complete. The exchange has set a January 31 target and plans to move eligible cold wallets to fresh addresses by March.",
+      "source": "NewsBTC",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797527248,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-17/ai_4e06c49bf92b.webp",
+      "image_local": "../assets/news/2026-12-17/ai_4e06c49bf92b.webp"
+    },
     {
       "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
       "link": "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/",
@@ -376,19 +390,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-17/ai_cedc6203ce06.webp",
       "image_local": "../assets/news/2026-12-17/ai_cedc6203ce06.webp"
-    },
-    {
-      "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-outflows-binance-six-year-low/",
-      "summary": "XRP whale withdrawals from Binance have fallen to a reported low since 2020. The 76% drop since October offers little evidence that large buyers are returning.",
-      "source": "NewsBTC",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797410044,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-17/ai_d0ef8a6561c4.webp",
-      "image_local": "../assets/news/2026-12-17/ai_d0ef8a6561c4.webp"
     }
   ]
 }
