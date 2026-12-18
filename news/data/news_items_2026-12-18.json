@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-18",
-  "generated_at_utc": "2026-12-18 05:05:12 UTC",
+  "generated_at_utc": "2026-12-18 11:05:12 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-18T05:05:03.276428+00:00",
+    "collected_at": "2026-12-18T11:05:03.477316+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,10 +27,12 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
-        "within_window": 10,
-        "eligible": 10,
-        "rejected": {}
+        "within_24h": 4,
+        "within_window": 8,
+        "eligible": 8,
+        "rejected": {
+          "older_than_window": 2
+        }
       },
       {
         "source": "NIST",
@@ -50,12 +52,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
-        "within_window": 7,
-        "eligible": 4,
+        "within_24h": 5,
+        "within_window": 10,
+        "eligible": 6,
         "rejected": {
-          "topic_author_or_category": 3,
-          "older_than_window": 13
+          "topic_author_or_category": 4,
+          "older_than_window": 10
         }
       },
       {
@@ -100,13 +102,14 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
-        "within_window": 2,
+        "within_24h": 3,
+        "within_window": 3,
         "eligible": 0,
         "rejected": {
+          "topic_author_or_category": 1,
           "unreviewed_link": 1,
           "title_filter": 1,
-          "older_than_window": 13
+          "older_than_window": 12
         }
       },
       {
@@ -221,20 +224,59 @@
       }
     ],
     "eligible_by_source": {
-      "NewsBTC": 10,
-      "Cryptonews": 4
+      "Cryptonews": 6,
+      "NewsBTC": 8
     },
     "unique_by_source": {
-      "NewsBTC": 10,
-      "Cryptonews": 4
+      "Cryptonews": 6,
+      "NewsBTC": 8
     },
     "selected_by_source": {
-      "NewsBTC": 8,
-      "Cryptonews": 4
+      "Cryptonews": 6,
+      "NewsBTC": 6
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Kraken parent Payward plans $1 billion private-company token sales in January",
+      "link": "https://cryptonews.com/news/kraken-payward-xpo-private-markets/",
+      "summary": "xPO tokens track shares in private companies held in a Bermuda vehicle, carry no voting rights and cannot be sold in the US, EU or UK.",
+      "source": "Cryptonews",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797590639,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-18/ai_699f3f2965ef.webp",
+      "image_local": "../assets/news/2026-12-18/ai_699f3f2965ef.webp"
+    },
+    {
+      "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
+      "summary": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.",
+      "source": "NewsBTC",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797582323,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-18/ai_554d494dc853.webp",
+      "image_local": "../assets/news/2026-12-18/ai_554d494dc853.webp"
+    },
+    {
+      "title": "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
+      "link": "https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/",
+      "summary": "DOJ charged Block over Cash App's anti-money laundering failures. Block pays about $764 million in new money after a $200 million credit for 2025 settlements.",
+      "source": "Cryptonews",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797590625,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-18/ai_cc078233c880.webp",
+      "image_local": "../assets/news/2026-12-18/ai_cc078233c880.webp"
+    },
     {
       "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
       "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
@@ -301,19 +343,6 @@
       "image_local": "../assets/news/2026-12-18/ai_ebf00d1f1ef3.webp"
     },
     {
-      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
-      "link": "https://cryptonews.com/news/nyc-council-prediction-market-hearing-polymarket-subpoena/",
-      "summary": "A five-hour NYC Council hearing ended with Speaker Julie Menin threatening Polymarket with a subpoena, after the city's inquiry found individual Kalshi users lost $52.5 million in ten months.",
-      "source": "Cryptonews",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797458880,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_9dcb5ba1e4ac.webp",
-      "image_local": "../assets/news/2026-12-18/ai_9dcb5ba1e4ac.webp"
-    },
-    {
       "title": "Hyperliquid (HYPE): 21Shares' $50.8M Position Is 56% Staked",
       "link": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
       "summary": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
@@ -325,19 +354,6 @@
       "license_url": null,
       "image": "../assets/news/2026-12-18/ai_fde10e3aa772.webp",
       "image_local": "../assets/news/2026-12-18/ai_fde10e3aa772.webp"
-    },
-    {
-      "title": "SEC staff issue no-action letter for WisdomTree's tokenized 500-stock ETF shares",
-      "link": "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/",
-      "summary": "The SEC's investment management staff told WisdomTree they would not recommend enforcement if it issues tokenized shares of a 500-stock ETF alongside traditional ones.",
-      "source": "Cryptonews",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797458861,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_9c8a98c37628.webp",
-      "image_local": "../assets/news/2026-12-18/ai_9c8a98c37628.webp"
     },
     {
       "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
@@ -353,43 +369,30 @@
       "image_local": "../assets/news/2026-12-18/ai_0939386f4a10.webp"
     },
     {
-      "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
-      "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
-      "summary": "North Korea-linked hackers stole a record $7.41 billion in crypto through December 7. Removing the largest breach in each year reveals how other thefts have grown.",
-      "source": "NewsBTC",
+      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
+      "link": "https://cryptonews.com/news/nyc-council-prediction-market-hearing-polymarket-subpoena/",
+      "summary": "A five-hour NYC Council hearing ended with Speaker Julie Menin threatening Polymarket with a subpoena, after the city's inquiry found individual Kalshi users lost $52.5 million in ten months.",
+      "source": "Cryptonews",
       "date": "2026-12-16",
       "date_human": "Dec 16, 2026",
-      "pub_ts": 1797438753,
+      "pub_ts": 1797458880,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_bcb3370b6d92.webp",
-      "image_local": "../assets/news/2026-12-18/ai_bcb3370b6d92.webp"
+      "image": "../assets/news/2026-12-18/ai_9dcb5ba1e4ac.webp",
+      "image_local": "../assets/news/2026-12-18/ai_9dcb5ba1e4ac.webp"
     },
     {
-      "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-deposits-upbit/",
-      "summary": "Large XRP deposits on Upbit have almost vanished, even though tracked exchange wallets still hold 6.46 billion XRP. The latest data shows why fewer transfers do not necessarily mean a price recovery.",
-      "source": "NewsBTC",
+      "title": "SEC staff issue no-action letter for WisdomTree's tokenized 500-stock ETF shares",
+      "link": "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/",
+      "summary": "The SEC's investment management staff told WisdomTree they would not recommend enforcement if it issues tokenized shares of a 500-stock ETF alongside traditional ones.",
+      "source": "Cryptonews",
       "date": "2026-12-16",
       "date_human": "Dec 16, 2026",
-      "pub_ts": 1797427572,
+      "pub_ts": 1797458861,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_9136dbabe16b.webp",
-      "image_local": "../assets/news/2026-12-18/ai_9136dbabe16b.webp"
-    },
-    {
-      "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-outflows-open-interest/",
-      "summary": "Bitcoin recorded 46,601 BTC in net exchange outflows in a week, with nearly half coming on December 15. Futures open interest also fell to a one-year low, but BTC remained under pressure.",
-      "source": "NewsBTC",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797418470,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_cedc6203ce06.webp",
-      "image_local": "../assets/news/2026-12-18/ai_cedc6203ce06.webp"
+      "image": "../assets/news/2026-12-18/ai_9c8a98c37628.webp",
+      "image_local": "../assets/news/2026-12-18/ai_9c8a98c37628.webp"
     }
   ]
 }
