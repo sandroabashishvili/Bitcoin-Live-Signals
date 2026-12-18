@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-18",
-  "generated_at_utc": "2026-12-18 11:05:12 UTC",
+  "generated_at_utc": "2026-12-18 17:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-18T11:05:03.477316+00:00",
+    "collected_at": "2026-12-18T17:05:03.601076+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,11 +27,11 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
-        "within_window": 8,
-        "eligible": 8,
+        "within_24h": 5,
+        "within_window": 9,
+        "eligible": 9,
         "rejected": {
-          "older_than_window": 2
+          "older_than_window": 1
         }
       },
       {
@@ -40,11 +40,11 @@
         "status": "ok",
         "entries": 40,
         "within_24h": 1,
-        "within_window": 1,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 39
+          "topic_author_or_category": 2,
+          "older_than_window": 38
         }
       },
       {
@@ -52,12 +52,12 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 5,
-        "within_window": 10,
+        "within_24h": 4,
+        "within_window": 11,
         "eligible": 6,
         "rejected": {
-          "topic_author_or_category": 4,
-          "older_than_window": 10
+          "topic_author_or_category": 5,
+          "older_than_window": 9
         }
       },
       {
@@ -77,11 +77,11 @@
         "url": "https://apps.bea.gov/rss/rss.xml",
         "status": "ok",
         "entries": 51,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 51
+          "older_than_window": 50
         }
       },
       {
@@ -89,7 +89,7 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 0,
+        "within_24h": 1,
         "within_window": 1,
         "eligible": 0,
         "rejected": {
@@ -102,14 +102,14 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 3,
-        "within_window": 3,
+        "within_24h": 2,
+        "within_window": 4,
         "eligible": 0,
         "rejected": {
+          "unreviewed_link": 2,
           "topic_author_or_category": 1,
-          "unreviewed_link": 1,
           "title_filter": 1,
-          "older_than_window": 12
+          "older_than_window": 11
         }
       },
       {
@@ -117,11 +117,11 @@
         "url": "https://bitcoinops.org/feed.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 0,
-        "within_window": 0,
-        "eligible": 0,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
         "rejected": {
-          "older_than_window": 10
+          "older_than_window": 9
         }
       },
       {
@@ -141,7 +141,7 @@
         "url": "https://www.occ.gov/rss/occ_news.xml",
         "status": "ok",
         "entries": 10,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 2,
         "eligible": 0,
         "rejected": {
@@ -214,7 +214,7 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 3,
+        "within_24h": 1,
         "within_window": 3,
         "eligible": 0,
         "rejected": {
@@ -224,20 +224,52 @@
       }
     ],
     "eligible_by_source": {
+      "NewsBTC": 9,
+      "U.S. Bureau of Economic Analysis": 1,
       "Cryptonews": 6,
-      "NewsBTC": 8
+      "Bitcoin Optech": 1
     },
     "unique_by_source": {
+      "NewsBTC": 9,
+      "U.S. Bureau of Economic Analysis": 1,
       "Cryptonews": 6,
-      "NewsBTC": 8
+      "Bitcoin Optech": 1
     },
     "selected_by_source": {
-      "Cryptonews": 6,
-      "NewsBTC": 6
+      "NewsBTC": 6,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "World Liberty's $36,523 Fee Deal Won't End Justin Sun's WLFI Fight",
+      "link": "https://www.newsbtc.com/altcoin-news/world-liberty-justin-sun-wlfi-lawsuit/",
+      "summary": "World Liberty Financial agreed to reimburse $36,523 in legal fees. The federal case may end, but Justin Sun’s claims over frozen WLFI tokens remain unresolved.",
+      "source": "NewsBTC",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797607368,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-18/ai_3e59d2b7fc9f.webp",
+      "image_local": "../assets/news/2026-12-18/ai_3e59d2b7fc9f.webp"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "link": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "summary": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was $260.0 billion. The third-quarter deficit was 4.4 percent of current-dollar gross domestic product, up from 3.2 percent in the second quarter.The U.S. net international investment position, the difference between U.S. residents' foreign financial assets and liabilities, was -$23.18 trillion at the end of",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797600600,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-18/ai_0041b60e8b87.webp",
+      "image_local": "../assets/news/2026-12-18/ai_0041b60e8b87.webp"
+    },
     {
       "title": "Kraken parent Payward plans $1 billion private-company token sales in January",
       "link": "https://cryptonews.com/news/kraken-payward-xpo-private-markets/",
@@ -252,17 +284,30 @@
       "image_local": "../assets/news/2026-12-18/ai_699f3f2965ef.webp"
     },
     {
-      "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
-      "summary": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.",
+      "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+      "summary": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026.",
+      "source": "Bitcoin Optech",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797552000,
+      "image_candidates": [],
+      "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
+      "image": "../assets/news/2026-12-18/ai_65ceda520d4a.webp",
+      "image_local": "../assets/news/2026-12-18/ai_65ceda520d4a.webp"
+    },
+    {
+      "title": "Citi's $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+      "link": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
+      "summary": "Citi sees Bitcoin near $72,600 in 12 months, with no projected net crypto ETF inflows in 2027. Recent US fund flows show why that assumption matters.",
       "source": "NewsBTC",
       "date": "2026-12-18",
       "date_human": "Dec 18, 2026",
-      "pub_ts": 1797582323,
+      "pub_ts": 1797601550,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_554d494dc853.webp",
-      "image_local": "../assets/news/2026-12-18/ai_554d494dc853.webp"
+      "image": "../assets/news/2026-12-18/ai_d503408132fe.webp",
+      "image_local": "../assets/news/2026-12-18/ai_d503408132fe.webp"
     },
     {
       "title": "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
@@ -278,17 +323,17 @@
       "image_local": "../assets/news/2026-12-18/ai_cc078233c880.webp"
     },
     {
-      "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
-      "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
-      "summary": "Binance says 80% of its first planned quantum security upgrades are complete. The exchange has set a January 31 target and plans to move eligible cold wallets to fresh addresses by March.",
+      "title": "Forward Industries' Solana Treasury Loses $518 Million in Just 72 Days",
+      "link": "https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/",
+      "summary": "Forward Industries held 8.48 million SOL and equivalents as of December 11, but its treasury value fell by more than half since September. Its $548 million annual loss and new loan terms reveal the cost of the downturn.",
       "source": "NewsBTC",
-      "date": "2026-12-17",
-      "date_human": "Dec 17, 2026",
-      "pub_ts": 1797527248,
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797598058,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_4e06c49bf92b.webp",
-      "image_local": "../assets/news/2026-12-18/ai_4e06c49bf92b.webp"
+      "image": "../assets/news/2026-12-18/ai_ba05d73fff62.webp",
+      "image_local": "../assets/news/2026-12-18/ai_ba05d73fff62.webp"
     },
     {
       "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
@@ -304,17 +349,17 @@
       "image_local": "../assets/news/2026-12-18/ai_86fd64a88f46.webp"
     },
     {
-      "title": "Ethereum Beats Solana and Base in S&P's Risk Test, Scoring 12 Out of 12",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
-      "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
+      "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
+      "summary": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.",
       "source": "NewsBTC",
-      "date": "2026-12-17",
-      "date_human": "Dec 17, 2026",
-      "pub_ts": 1797516276,
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797582323,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_f27b743e0220.webp",
-      "image_local": "../assets/news/2026-12-18/ai_f27b743e0220.webp"
+      "image": "../assets/news/2026-12-18/ai_554d494dc853.webp",
+      "image_local": "../assets/news/2026-12-18/ai_554d494dc853.webp"
     },
     {
       "title": "Senators press OCC's Gould on World Liberty bank charter after USD1 depeg",
@@ -330,69 +375,30 @@
       "image_local": "../assets/news/2026-12-18/ai_6680d2caffe4.webp"
     },
     {
-      "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
-      "summary": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
+      "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
+      "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
+      "summary": "Binance says 80% of its first planned quantum security upgrades are complete. The exchange has set a January 31 target and plans to move eligible cold wallets to fresh addresses by March.",
       "source": "NewsBTC",
       "date": "2026-12-17",
       "date_human": "Dec 17, 2026",
-      "pub_ts": 1797507590,
+      "pub_ts": 1797527248,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_ebf00d1f1ef3.webp",
-      "image_local": "../assets/news/2026-12-18/ai_ebf00d1f1ef3.webp"
+      "image": "../assets/news/2026-12-18/ai_4e06c49bf92b.webp",
+      "image_local": "../assets/news/2026-12-18/ai_4e06c49bf92b.webp"
     },
     {
-      "title": "Hyperliquid (HYPE): 21Shares' $50.8M Position Is 56% Staked",
-      "link": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
-      "summary": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values.",
+      "title": "Ethereum Beats Solana and Base in S&P's Risk Test, Scoring 12 Out of 12",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
+      "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
       "source": "NewsBTC",
       "date": "2026-12-17",
       "date_human": "Dec 17, 2026",
-      "pub_ts": 1797486522,
+      "pub_ts": 1797516276,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_fde10e3aa772.webp",
-      "image_local": "../assets/news/2026-12-18/ai_fde10e3aa772.webp"
-    },
-    {
-      "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
-      "link": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/",
-      "summary": "Zcash activated NU8 at block 3,685,000, introducing quantum-resistant public payments. The upgrade changes older privacy pools and future ZEC supply, but existing holdings do not automatically gain protection.",
-      "source": "NewsBTC",
-      "date": "2026-12-17",
-      "date_human": "Dec 17, 2026",
-      "pub_ts": 1797484345,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_0939386f4a10.webp",
-      "image_local": "../assets/news/2026-12-18/ai_0939386f4a10.webp"
-    },
-    {
-      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
-      "link": "https://cryptonews.com/news/nyc-council-prediction-market-hearing-polymarket-subpoena/",
-      "summary": "A five-hour NYC Council hearing ended with Speaker Julie Menin threatening Polymarket with a subpoena, after the city's inquiry found individual Kalshi users lost $52.5 million in ten months.",
-      "source": "Cryptonews",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797458880,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_9dcb5ba1e4ac.webp",
-      "image_local": "../assets/news/2026-12-18/ai_9dcb5ba1e4ac.webp"
-    },
-    {
-      "title": "SEC staff issue no-action letter for WisdomTree's tokenized 500-stock ETF shares",
-      "link": "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/",
-      "summary": "The SEC's investment management staff told WisdomTree they would not recommend enforcement if it issues tokenized shares of a 500-stock ETF alongside traditional ones.",
-      "source": "Cryptonews",
-      "date": "2026-12-16",
-      "date_human": "Dec 16, 2026",
-      "pub_ts": 1797458861,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-18/ai_9c8a98c37628.webp",
-      "image_local": "../assets/news/2026-12-18/ai_9c8a98c37628.webp"
+      "image": "../assets/news/2026-12-18/ai_f27b743e0220.webp",
+      "image_local": "../assets/news/2026-12-18/ai_f27b743e0220.webp"
     }
   ]
 }
