@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-18",
-  "generated_at_utc": "2026-12-18 17:05:11 UTC",
+  "generated_at_utc": "2026-12-18 23:05:11 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-18T17:05:03.601076+00:00",
+    "collected_at": "2026-12-18T23:05:04.321145+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,7 +27,7 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 5,
+        "within_24h": 4,
         "within_window": 9,
         "eligible": 9,
         "rejected": {
@@ -53,11 +53,11 @@
         "status": "ok",
         "entries": 20,
         "within_24h": 4,
-        "within_window": 11,
-        "eligible": 6,
+        "within_window": 8,
+        "eligible": 4,
         "rejected": {
-          "topic_author_or_category": 5,
-          "older_than_window": 9
+          "topic_author_or_category": 4,
+          "older_than_window": 12
         }
       },
       {
@@ -89,12 +89,12 @@
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "ok",
         "entries": 25,
-        "within_24h": 1,
-        "within_window": 1,
+        "within_24h": 2,
+        "within_window": 2,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 1,
-          "older_than_window": 24
+          "topic_author_or_category": 2,
+          "older_than_window": 23
         }
       },
       {
@@ -142,11 +142,11 @@
         "status": "ok",
         "entries": 10,
         "within_24h": 0,
-        "within_window": 2,
+        "within_window": 1,
         "eligible": 0,
         "rejected": {
-          "topic_author_or_category": 2,
-          "older_than_window": 8
+          "topic_author_or_category": 1,
+          "older_than_window": 9
         }
       },
       {
@@ -214,7 +214,7 @@
         "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "status": "ok",
         "entries": 20,
-        "within_24h": 1,
+        "within_24h": 0,
         "within_window": 3,
         "eligible": 0,
         "rejected": {
@@ -226,13 +226,13 @@
     "eligible_by_source": {
       "NewsBTC": 9,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 6,
+      "Cryptonews": 4,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
       "NewsBTC": 9,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 6,
+      "Cryptonews": 4,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {

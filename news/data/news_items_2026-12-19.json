@@ -1,0 +1,404 @@
+{
+  "day_iso": "2026-12-19",
+  "generated_at_utc": "2026-12-19 05:05:14 UTC",
+  "source_names": [
+    "NewsBTC",
+    "NIST",
+    "Cryptonews",
+    "U.S. Bureau of Labor Statistics",
+    "U.S. Bureau of Economic Analysis",
+    "SEC",
+    "European Central Bank",
+    "Bitcoin Optech",
+    "Federal Reserve Board",
+    "OCC",
+    "Bitcoin Core",
+    "Ethereum Foundation"
+  ],
+  "lookback_hours": [
+    48
+  ],
+  "collection_diagnostics": {
+    "collected_at": "2026-12-19T05:05:03.963367+00:00",
+    "window_hours": 48,
+    "feeds": [
+      {
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/feed/",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 4,
+        "within_window": 9,
+        "eligible": 9,
+        "rejected": {
+          "older_than_window": 1
+        }
+      },
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "status": "ok",
+        "entries": 40,
+        "within_24h": 1,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 38
+        }
+      },
+      {
+        "source": "Cryptonews",
+        "url": "https://cryptonews.com/feed/",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 4,
+        "within_window": 8,
+        "eligible": 4,
+        "rejected": {
+          "topic_author_or_category": 4,
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/cpi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Economic Analysis",
+        "url": "https://apps.bea.gov/rss/rss.xml",
+        "status": "ok",
+        "entries": 51,
+        "within_24h": 1,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 50
+        }
+      },
+      {
+        "source": "SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "status": "ok",
+        "entries": 25,
+        "within_24h": 2,
+        "within_window": 2,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 2,
+          "older_than_window": 23
+        }
+      },
+      {
+        "source": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 2,
+        "within_window": 4,
+        "eligible": 0,
+        "rejected": {
+          "unreviewed_link": 2,
+          "topic_author_or_category": 1,
+          "title_filter": 1,
+          "older_than_window": 11
+        }
+      },
+      {
+        "source": "Bitcoin Optech",
+        "url": "https://bitcoinops.org/feed.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 1,
+        "rejected": {
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "status": "ok",
+        "entries": 15,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 15
+        }
+      },
+      {
+        "source": "OCC",
+        "url": "https://www.occ.gov/rss/occ_news.xml",
+        "status": "ok",
+        "entries": 10,
+        "within_24h": 0,
+        "within_window": 1,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 1,
+          "older_than_window": 9
+        }
+      },
+      {
+        "source": "Bitcoin Core",
+        "url": "https://bitcoincore.org/en/rss.xml",
+        "status": "ok",
+        "entries": 125,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 125
+        }
+      },
+      {
+        "source": "Ethereum Foundation",
+        "url": "https://blog.ethereum.org/feed.xml",
+        "status": "ok",
+        "entries": 653,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 653
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/ppi.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/empsit.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/feed/jolts.rss",
+        "status": "ok",
+        "entries": 12,
+        "within_24h": 0,
+        "within_window": 0,
+        "eligible": 0,
+        "rejected": {
+          "older_than_window": 12
+        }
+      },
+      {
+        "source": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "status": "ok",
+        "entries": 20,
+        "within_24h": 0,
+        "within_window": 3,
+        "eligible": 0,
+        "rejected": {
+          "topic_author_or_category": 3,
+          "older_than_window": 17
+        }
+      }
+    ],
+    "eligible_by_source": {
+      "NewsBTC": 9,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
+    },
+    "unique_by_source": {
+      "NewsBTC": 9,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
+    },
+    "selected_by_source": {
+      "NewsBTC": 6,
+      "U.S. Bureau of Economic Analysis": 1,
+      "Cryptonews": 4,
+      "Bitcoin Optech": 1
+    }
+  },
+  "count": 12,
+  "items": [
+    {
+      "title": "World Liberty's $36,523 Fee Deal Won't End Justin Sun's WLFI Fight",
+      "link": "https://www.newsbtc.com/altcoin-news/world-liberty-justin-sun-wlfi-lawsuit/",
+      "summary": "World Liberty Financial agreed to reimburse $36,523 in legal fees. The federal case may end, but Justin Sun’s claims over frozen WLFI tokens remain unresolved.",
+      "source": "NewsBTC",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797607368,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_3e59d2b7fc9f.webp",
+      "image_local": "../assets/news/2026-12-19/ai_3e59d2b7fc9f.webp"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "link": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "summary": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was $260.0 billion. The third-quarter deficit was 4.4 percent of current-dollar gross domestic product, up from 3.2 percent in the second quarter.The U.S. net international investment position, the difference between U.S. residents' foreign financial assets and liabilities, was -$23.18 trillion at the end of",
+      "source": "U.S. Bureau of Economic Analysis",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797600600,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_0041b60e8b87.webp",
+      "image_local": "../assets/news/2026-12-19/ai_0041b60e8b87.webp"
+    },
+    {
+      "title": "Kraken parent Payward plans $1 billion private-company token sales in January",
+      "link": "https://cryptonews.com/news/kraken-payward-xpo-private-markets/",
+      "summary": "xPO tokens track shares in private companies held in a Bermuda vehicle, carry no voting rights and cannot be sold in the US, EU or UK.",
+      "source": "Cryptonews",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797590639,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_699f3f2965ef.webp",
+      "image_local": "../assets/news/2026-12-19/ai_699f3f2965ef.webp"
+    },
+    {
+      "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+      "summary": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026.",
+      "source": "Bitcoin Optech",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797552000,
+      "image_candidates": [],
+      "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
+      "image": "../assets/news/2026-12-19/ai_65ceda520d4a.webp",
+      "image_local": "../assets/news/2026-12-19/ai_65ceda520d4a.webp"
+    },
+    {
+      "title": "Citi's $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+      "link": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
+      "summary": "Citi sees Bitcoin near $72,600 in 12 months, with no projected net crypto ETF inflows in 2027. Recent US fund flows show why that assumption matters.",
+      "source": "NewsBTC",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797601550,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_d503408132fe.webp",
+      "image_local": "../assets/news/2026-12-19/ai_d503408132fe.webp"
+    },
+    {
+      "title": "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
+      "link": "https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/",
+      "summary": "DOJ charged Block over Cash App's anti-money laundering failures. Block pays about $764 million in new money after a $200 million credit for 2025 settlements.",
+      "source": "Cryptonews",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797590625,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_cc078233c880.webp",
+      "image_local": "../assets/news/2026-12-19/ai_cc078233c880.webp"
+    },
+    {
+      "title": "Forward Industries' Solana Treasury Loses $518 Million in Just 72 Days",
+      "link": "https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/",
+      "summary": "Forward Industries held 8.48 million SOL and equivalents as of December 11, but its treasury value fell by more than half since September. Its $548 million annual loss and new loan terms reveal the cost of the downturn.",
+      "source": "NewsBTC",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797598058,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_ba05d73fff62.webp",
+      "image_local": "../assets/news/2026-12-19/ai_ba05d73fff62.webp"
+    },
+    {
+      "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
+      "link": "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/",
+      "summary": "Coinbase launched 57 stock and ETF perps on its US derivatives exchange on December 15 and seven USDC-settled stock perps outside the US a day later.",
+      "source": "Cryptonews",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797523675,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_86fd64a88f46.webp",
+      "image_local": "../assets/news/2026-12-19/ai_86fd64a88f46.webp"
+    },
+    {
+      "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
+      "summary": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.",
+      "source": "NewsBTC",
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797582323,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_554d494dc853.webp",
+      "image_local": "../assets/news/2026-12-19/ai_554d494dc853.webp"
+    },
+    {
+      "title": "Senators press OCC's Gould on World Liberty bank charter after USD1 depeg",
+      "link": "https://cryptonews.com/news/senators-press-occ-world-liberty-financial-bank-charter/",
+      "summary": "Gould said USD1 always had the reserves to redeem at $1, as House Democrats asked the OCC to hold final approval until it reviews the November 28 crash.",
+      "source": "Cryptonews",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797494881,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_6680d2caffe4.webp",
+      "image_local": "../assets/news/2026-12-19/ai_6680d2caffe4.webp"
+    },
+    {
+      "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
+      "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
+      "summary": "Binance says 80% of its first planned quantum security upgrades are complete. The exchange has set a January 31 target and plans to move eligible cold wallets to fresh addresses by March.",
+      "source": "NewsBTC",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797527248,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_4e06c49bf92b.webp",
+      "image_local": "../assets/news/2026-12-19/ai_4e06c49bf92b.webp"
+    },
+    {
+      "title": "Ethereum Beats Solana and Base in S&P's Risk Test, Scoring 12 Out of 12",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
+      "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
+      "source": "NewsBTC",
+      "date": "2026-12-17",
+      "date_human": "Dec 17, 2026",
+      "pub_ts": 1797516276,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_f27b743e0220.webp",
+      "image_local": "../assets/news/2026-12-19/ai_f27b743e0220.webp"
+    }
+  ]
+}
