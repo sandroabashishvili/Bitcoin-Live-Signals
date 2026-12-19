@@ -1,11 +1,15 @@
 # Bitcoin Live Signals
 
+[![CI](https://github.com/sandroabashishvili/Bitcoin-Live-Signals/actions/workflows/ci.yml/badge.svg)](https://github.com/sandroabashishvili/Bitcoin-Live-Signals/actions/workflows/ci.yml)
+
 ![Bitcoin Live Signals](platform_v2/public_site/assets/site-social-og.png)
 
 Bitcoin Live Signals ist ein langfristiges Entwicklungsprojekt für nachvollziehbare
 Bitcoin-Signale, Marktkontext und simulierte Strategieauswertung. Die Plattform
 trennt Spot-, Futures- und Hedge-Simulationen und macht Signale, blockierte
 Einstiege, TP-/SL-Strukturen, Positionen und Ergebnisse sichtbar.
+
+*(Hinweis zur Namenshistorie: Der interne Entwicklungs-Codename und lokale Ordnername lautet `SmartSignalHub`; die einheitliche öffentliche Marke ist **Bitcoin Live Signals**.)*
 
 **Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://sandro-abashishvili.de/Bitcoin-Live-Signals/)
 
