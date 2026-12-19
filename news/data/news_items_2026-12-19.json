@@ -1,6 +1,6 @@
 {
   "day_iso": "2026-12-19",
-  "generated_at_utc": "2026-12-19 05:05:14 UTC",
+  "generated_at_utc": "2026-12-19 11:05:14 UTC",
   "source_names": [
     "NewsBTC",
     "NIST",
@@ -19,7 +19,7 @@
     48
   ],
   "collection_diagnostics": {
-    "collected_at": "2026-12-19T05:05:03.963367+00:00",
+    "collected_at": "2026-12-19T11:05:05.421363+00:00",
     "window_hours": 48,
     "feeds": [
       {
@@ -27,11 +27,11 @@
         "url": "https://www.newsbtc.com/feed/",
         "status": "ok",
         "entries": 10,
-        "within_24h": 4,
-        "within_window": 9,
-        "eligible": 9,
+        "within_24h": 3,
+        "within_window": 7,
+        "eligible": 7,
         "rejected": {
-          "older_than_window": 1
+          "older_than_window": 3
         }
       },
       {
@@ -52,11 +52,11 @@
         "url": "https://cryptonews.com/feed/",
         "status": "ok",
         "entries": 20,
-        "within_24h": 4,
+        "within_24h": 3,
         "within_window": 8,
-        "eligible": 4,
+        "eligible": 5,
         "rejected": {
-          "topic_author_or_category": 4,
+          "topic_author_or_category": 3,
           "older_than_window": 12
         }
       },
@@ -102,7 +102,7 @@
         "url": "https://www.ecb.europa.eu/rss/press.html",
         "status": "ok",
         "entries": 15,
-        "within_24h": 2,
+        "within_24h": 1,
         "within_window": 4,
         "eligible": 0,
         "rejected": {
@@ -224,26 +224,39 @@
       }
     ],
     "eligible_by_source": {
-      "NewsBTC": 9,
+      "Cryptonews": 5,
+      "NewsBTC": 7,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 4,
       "Bitcoin Optech": 1
     },
     "unique_by_source": {
-      "NewsBTC": 9,
+      "Cryptonews": 5,
+      "NewsBTC": 7,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 4,
       "Bitcoin Optech": 1
     },
     "selected_by_source": {
-      "NewsBTC": 6,
+      "Cryptonews": 5,
+      "NewsBTC": 5,
       "U.S. Bureau of Economic Analysis": 1,
-      "Cryptonews": 4,
       "Bitcoin Optech": 1
     }
   },
   "count": 12,
   "items": [
+    {
+      "title": "Tether stops USDT issuance on Tezos and Kava, with redemptions open until December 2027",
+      "link": "https://cryptonews.com/news/tether-usdt-tezos-kava-discontinued/",
+      "summary": "Tether's data shows about 27.3 million USD₮ in circulation on Tezos. Holders on both chains can redeem until December 18, 2027 or swap to another chain.",
+      "source": "Cryptonews",
+      "date": "2026-12-19",
+      "date_human": "Dec 19, 2026",
+      "pub_ts": 1797667947,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_261caed65b5f.webp",
+      "image_local": "../assets/news/2026-12-19/ai_261caed65b5f.webp"
+    },
     {
       "title": "World Liberty's $36,523 Fee Deal Won't End Justin Sun's WLFI Fight",
       "link": "https://www.newsbtc.com/altcoin-news/world-liberty-justin-sun-wlfi-lawsuit/",
@@ -271,19 +284,6 @@
       "image_local": "../assets/news/2026-12-19/ai_0041b60e8b87.webp"
     },
     {
-      "title": "Kraken parent Payward plans $1 billion private-company token sales in January",
-      "link": "https://cryptonews.com/news/kraken-payward-xpo-private-markets/",
-      "summary": "xPO tokens track shares in private companies held in a Bermuda vehicle, carry no voting rights and cannot be sold in the US, EU or UK.",
-      "source": "Cryptonews",
-      "date": "2026-12-18",
-      "date_human": "Dec 18, 2026",
-      "pub_ts": 1797590639,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-19/ai_699f3f2965ef.webp",
-      "image_local": "../assets/news/2026-12-19/ai_699f3f2965ef.webp"
-    },
-    {
       "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
       "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
       "summary": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026.",
@@ -295,6 +295,19 @@
       "license_url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/licenses/bitcoin-optech-MIT.txt",
       "image": "../assets/news/2026-12-19/ai_65ceda520d4a.webp",
       "image_local": "../assets/news/2026-12-19/ai_65ceda520d4a.webp"
+    },
+    {
+      "title": "EU cuts off Kyrgyzstan's crypto sector and bans KuCoin in 22nd Russia sanctions package",
+      "link": "https://cryptonews.com/news/eu-bans-kyrgyzstan-crypto-22nd-russia-sanctions/",
+      "summary": "EU firms may not deal with any crypto provider in Kyrgyzstan from January 7, 2027. KuCoin and 18 other platforms have been under a transaction ban since December 18.",
+      "source": "Cryptonews",
+      "date": "2026-12-19",
+      "date_human": "Dec 19, 2026",
+      "pub_ts": 1797667931,
+      "image_candidates": [],
+      "license_url": null,
+      "image": "../assets/news/2026-12-19/ai_88fe6002bda2.webp",
+      "image_local": "../assets/news/2026-12-19/ai_88fe6002bda2.webp"
     },
     {
       "title": "Citi's $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
@@ -310,17 +323,17 @@
       "image_local": "../assets/news/2026-12-19/ai_d503408132fe.webp"
     },
     {
-      "title": "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
-      "link": "https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/",
-      "summary": "DOJ charged Block over Cash App's anti-money laundering failures. Block pays about $764 million in new money after a $200 million credit for 2025 settlements.",
+      "title": "Kraken parent Payward plans $1 billion private-company token sales in January",
+      "link": "https://cryptonews.com/news/kraken-payward-xpo-private-markets/",
+      "summary": "xPO tokens track shares in private companies held in a Bermuda vehicle, carry no voting rights and cannot be sold in the US, EU or UK.",
       "source": "Cryptonews",
       "date": "2026-12-18",
       "date_human": "Dec 18, 2026",
-      "pub_ts": 1797590625,
+      "pub_ts": 1797590639,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-19/ai_cc078233c880.webp",
-      "image_local": "../assets/news/2026-12-19/ai_cc078233c880.webp"
+      "image": "../assets/news/2026-12-19/ai_699f3f2965ef.webp",
+      "image_local": "../assets/news/2026-12-19/ai_699f3f2965ef.webp"
     },
     {
       "title": "Forward Industries' Solana Treasury Loses $518 Million in Just 72 Days",
@@ -336,17 +349,17 @@
       "image_local": "../assets/news/2026-12-19/ai_ba05d73fff62.webp"
     },
     {
-      "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
-      "link": "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/",
-      "summary": "Coinbase launched 57 stock and ETF perps on its US derivatives exchange on December 15 and seven USDC-settled stock perps outside the US a day later.",
+      "title": "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
+      "link": "https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/",
+      "summary": "DOJ charged Block over Cash App's anti-money laundering failures. Block pays about $764 million in new money after a $200 million credit for 2025 settlements.",
       "source": "Cryptonews",
-      "date": "2026-12-17",
-      "date_human": "Dec 17, 2026",
-      "pub_ts": 1797523675,
+      "date": "2026-12-18",
+      "date_human": "Dec 18, 2026",
+      "pub_ts": 1797590625,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-19/ai_86fd64a88f46.webp",
-      "image_local": "../assets/news/2026-12-19/ai_86fd64a88f46.webp"
+      "image": "../assets/news/2026-12-19/ai_cc078233c880.webp",
+      "image_local": "../assets/news/2026-12-19/ai_cc078233c880.webp"
     },
     {
       "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
@@ -362,19 +375,6 @@
       "image_local": "../assets/news/2026-12-19/ai_554d494dc853.webp"
     },
     {
-      "title": "Senators press OCC's Gould on World Liberty bank charter after USD1 depeg",
-      "link": "https://cryptonews.com/news/senators-press-occ-world-liberty-financial-bank-charter/",
-      "summary": "Gould said USD1 always had the reserves to redeem at $1, as House Democrats asked the OCC to hold final approval until it reviews the November 28 crash.",
-      "source": "Cryptonews",
-      "date": "2026-12-17",
-      "date_human": "Dec 17, 2026",
-      "pub_ts": 1797494881,
-      "image_candidates": [],
-      "license_url": null,
-      "image": "../assets/news/2026-12-19/ai_6680d2caffe4.webp",
-      "image_local": "../assets/news/2026-12-19/ai_6680d2caffe4.webp"
-    },
-    {
       "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
       "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
       "summary": "Binance says 80% of its first planned quantum security upgrades are complete. The exchange has set a January 31 target and plans to move eligible cold wallets to fresh addresses by March.",
@@ -388,17 +388,17 @@
       "image_local": "../assets/news/2026-12-19/ai_4e06c49bf92b.webp"
     },
     {
-      "title": "Ethereum Beats Solana and Base in S&P's Risk Test, Scoring 12 Out of 12",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
-      "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base.",
-      "source": "NewsBTC",
+      "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
+      "link": "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/",
+      "summary": "Coinbase launched 57 stock and ETF perps on its US derivatives exchange on December 15 and seven USDC-settled stock perps outside the US a day later.",
+      "source": "Cryptonews",
       "date": "2026-12-17",
       "date_human": "Dec 17, 2026",
-      "pub_ts": 1797516276,
+      "pub_ts": 1797523675,
       "image_candidates": [],
       "license_url": null,
-      "image": "../assets/news/2026-12-19/ai_f27b743e0220.webp",
-      "image_local": "../assets/news/2026-12-19/ai_f27b743e0220.webp"
+      "image": "../assets/news/2026-12-19/ai_86fd64a88f46.webp",
+      "image_local": "../assets/news/2026-12-19/ai_86fd64a88f46.webp"
     }
   ]
 }
