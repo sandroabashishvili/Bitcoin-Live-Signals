@@ -21,6 +21,9 @@ jobs:
           cache: "pip"
           cache-dependency-path: platform_v2/requirements.txt
 
+      - name: Install system build libraries for Pillow
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libjpeg-dev zlib1g-dev
+
       - name: Install Python dependencies (pure-Python + test stack)
         run: |
           python -m pip install --upgrade pip
