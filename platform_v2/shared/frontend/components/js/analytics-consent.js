@@ -17,7 +17,7 @@
     style.textContent = `
       .analytics-consent-banner{position:fixed;right:18px;bottom:18px;z-index:9999;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;width:min(760px,calc(100% - 36px));padding:20px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:#0b1723;color:#f4f8fb;box-shadow:0 22px 60px rgba(0,0,0,.4);font-family:inherit}
       .analytics-consent-copy p{margin:6px 0 0;color:#c8d4df;line-height:1.55}.analytics-consent-copy a{color:#7ce6c4}.analytics-consent-actions{display:flex;align-items:center;gap:10px}
-      .analytics-consent-button{min-height:42px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:0 16px;background:transparent;color:#f4f8fb;cursor:pointer;font:inherit}.analytics-consent-accept{border-color:#7ce6c4;background:#7ce6c4;color:#081711}
+      .analytics-consent-button{min-height:42px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:0 16px;background:transparent;color:#f4f8fb;cursor:pointer;font:inherit}.analytics-consent-button:hover,.analytics-consent-button:focus-visible{border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.1)}.analytics-consent-accept{border-color:rgba(255,255,255,.28);background:transparent;color:#f4f8fb}
       .analytics-settings-button{border:0;padding:0;background:transparent;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
       @media(max-width:720px){.analytics-consent-banner{grid-template-columns:1fr}.analytics-consent-actions{flex-wrap:wrap}.analytics-consent-button{flex:1 1 150px}}@media print{.analytics-consent-banner{display:none!important}}
     `;
