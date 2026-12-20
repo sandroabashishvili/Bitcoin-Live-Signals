@@ -21,8 +21,13 @@ jobs:
           cache: "pip"
           cache-dependency-path: platform_v2/requirements.txt
 
-      - name: Install system build libraries for Pillow
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libjpeg-dev zlib1g-dev
+      - name: Install system build and media libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libjpeg-dev zlib1g-dev imagemagick fonts-dejavu-core
+          for policy in /etc/ImageMagick-*/policy.xml; do
+            [ -f "$policy" ] && sudo sed -i 's/rights="none" pattern="@\*"/rights="read|write" pattern="@*"/g' "$policy"
+          done
 
       - name: Install Python dependencies (pure-Python + test stack)
         run: |
