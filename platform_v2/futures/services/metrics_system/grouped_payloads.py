@@ -113,7 +113,7 @@ def build_portfolio_capital_snapshot_items(metrics: dict[str, Any]) -> list[dict
         metric_currency_item("Fees Paid", metrics.get("fees_paid"), kind="sl"),
         metric_currency_item("Total Net PnL", metrics.get("total_net_pnl"), kind="pnl"),
         metric_percent_item("Net Return %", net_return_pct, kind="pnl"),
-        metric_percent_item("Annualized Return", metrics.get("annualized_return"), kind="pnl"),
+        metric_percent_item("Annualized Return (extrapolated, sim.)", metrics.get("annualized_return"), kind="pnl"),
         metric_currency_item("Peak Capital", metrics.get("peak_capital"), kind="pnl"),
         metric_currency_item("Lowest Capital", metrics.get("lowest_capital"), kind="sl"),
     ]
@@ -152,7 +152,7 @@ def build_overview_portfolio_snapshot_items(metrics: dict[str, Any]) -> list[dic
             metrics.get("equity"),
             kind=metric_kind_from_baseline(metrics.get("equity"), metrics.get("starting_capital")),
         ),
-        metric_percent_item("Annualized Return", metrics.get("annualized_return"), kind="pnl"),
+        metric_percent_item("Annualized Return (extrapolated, sim.)", metrics.get("annualized_return"), kind="pnl"),
         metric_percent_item("Net Return %", net_return_pct, kind="pnl"),
         metric_text_item("Open Positions", metrics.get("open_positions", "—")),
         metric_currency_item("Total Net PnL", metrics.get("total_net_pnl"), kind="pnl"),

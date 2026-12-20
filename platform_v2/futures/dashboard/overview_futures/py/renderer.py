@@ -262,7 +262,7 @@ class OverviewFuturesPageRenderer:
 
     def _render_hero(self, *, profile: dict[str, Any]) -> str:
         return render_futures_runtime_hero(
-            title="Bitcoin Futures Long Short Signals And Execution",
+            title="Bitcoin Futures Long/Short Signals & Execution",
             href="../overview_futures/index.html",
             intro="",
             subline=None,
