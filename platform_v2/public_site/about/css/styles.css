@@ -3,7 +3,23 @@
 .about-shell {
   display: grid;
   gap: 20px;
-  padding: 28px 0 44px;
+  padding: 6px 0 44px;
+}
+
+.about-banner {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #050a10;
+}
+
+.about-banner img {
+  display: block;
+  width: 100%;
+  height: clamp(120px, 18vw, 210px);
+  object-fit: cover;
+  object-position: center;
 }
 
 .about-hero,
@@ -134,20 +150,21 @@
   height: 38px;
   padding: 0 14px;
   border-radius: 8px;
-  border: 1px solid var(--line);
-  background: rgba(7, 17, 28, 0.72);
-  color: var(--text);
+  border: 1px solid rgba(125, 211, 252, 0.34);
+  background: rgba(125, 211, 252, 0.08);
+  color: var(--blue);
   font-size: 13.5px;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
-  transition: border-color 0.16s ease, background 0.16s ease;
+  transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
 }
 
 .about-btn:hover,
 .about-btn:focus-visible {
-  border-color: rgba(237, 245, 255, 0.45);
-  background: rgba(15, 31, 50, 0.95);
+  border-color: rgba(125, 211, 252, 0.65);
+  background: rgba(125, 211, 252, 0.16);
+  color: var(--text);
 }
 
 /* Serious, calm Risk Disclosure box */
