@@ -81,6 +81,8 @@ def render_site_navigation(*, active_page: str, base_prefix: str = "..") -> str:
         if active_page == "news"
         else "Resources"
         if active_page == "resources"
+        else "About"
+        if active_page == "about"
         else "Home"
     )
     strategy_links = (
@@ -99,10 +101,12 @@ def render_site_navigation(*, active_page: str, base_prefix: str = "..") -> str:
     home_class = ' class="active"' if active_global == "Home" else ""
     news_class = ' class="active"' if active_global == "News" else ""
     resources_class = ' class="active"' if active_global == "Resources" else ""
+    about_class = ' class="active"' if active_global == "About" else ""
     strategies_class = " active" if strategies_active else ""
     home_href = html.escape(_join_href(public_root), quote=True)
     news_href = html.escape(_join_href(public_root, "news"), quote=True)
     resources_href = html.escape(_join_href(public_root, "resources"), quote=True)
+    about_href = html.escape(_join_href(public_root, "about"), quote=True)
     global_links_html = (
         f'<a{home_class} href="{home_href}">Home</a>'
         f'<details class="global-nav-menu{strategies_class}">'
@@ -111,6 +115,7 @@ def render_site_navigation(*, active_page: str, base_prefix: str = "..") -> str:
         "</details>"
         f'<a{news_class} href="{news_href}">News</a>'
         f'<a{resources_class} href="{resources_href}">Resources</a>'
+        f'<a{about_class} href="{about_href}">About</a>'
     )
     global_navigation_html = f"""
       <div class="global-nav-shell">

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About the Project | Bitcoin Live Signals</title>
+    <meta name="description" content="How Bitcoin Live Signals works: 15-minute Binance market analysis, Long and Short signal plans, instant Telegram alerts, ongoing live simulation, and important risk disclosures." />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://sandro-abashishvili.de/Bitcoin-Live-Signals/about/" />
+    <meta name="theme-color" content="#07111c" />
+    <meta property="og:site_name" content="Bitcoin Live Signals" />
+    <meta property="og:title" content="About the Project | Bitcoin Live Signals" />
+    <meta property="og:description" content="How Bitcoin Live Signals works: 15-minute Binance market analysis, Long and Short plans, instant Telegram alerts, and transparent live simulation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sandro-abashishvili.de/Bitcoin-Live-Signals/about/" />
+    <meta property="og:image" content="https://sandro-abashishvili.de/Bitcoin-Live-Signals/assets/site-social-og.png" />
+    <meta property="og:image:secure_url" content="https://sandro-abashishvili.de/Bitcoin-Live-Signals/assets/site-social-og.png" />
+    <meta property="og:image:alt" content="Bitcoin Live Signals social preview" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About the Project | Bitcoin Live Signals" />
+    <meta name="twitter:description" content="How Bitcoin Live Signals works: 15-minute Binance market analysis, Long and Short plans, instant Telegram alerts, and transparent live simulation." />
+    <meta name="twitter:image" content="https://sandro-abashishvili.de/Bitcoin-Live-Signals/assets/site-social-og.png" />
+    <meta name="twitter:image:alt" content="Bitcoin Live Signals social preview" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/about/#webpage",
+        "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/about/",
+        "name": "About the Project | Bitcoin Live Signals",
+        "description": "How Bitcoin Live Signals works: 15-minute Binance market analysis, Long and Short signal plans, instant Telegram alerts, ongoing live simulation, and important risk disclosures.",
+        "isPartOf": {
+          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#website"
+        }
+      }
+    </script>
+    <link rel="icon" type="image/png" href="../assets/site-favicon.png" />
+    <link rel="icon" type="image/x-icon" href="../assets/site-favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <script src="/Bitcoin-Live-Signals/shared/components/js/analytics-consent.js" defer data-measurement-id="G-BMKYWEPNHB"></script>
+    <link rel="stylesheet" href="../../shared/frontend/components/css/navigation.css?v=20261125-1" />
+    <link rel="stylesheet" href="../home/css/styles.css?v=20261125-1" />
+    <link rel="stylesheet" href="./css/styles.css?v=20261223-2" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="global-nav-shell">
+        <nav class="global-nav" aria-label="Primary navigation">
+          <a class="global-brand" href="../">Bitcoin Live Signals</a>
+          <div class="global-nav-links"><a href="../">Home</a><details class="global-nav-menu"><summary aria-haspopup="true" aria-expanded="false">Strategies</summary><div class="global-nav-menu-panel"><a class="global-nav-menu-link" href="../../spot/dashboard/overview_spot/">Spot</a><a class="global-nav-menu-link" href="../../futures/dashboard/overview_futures/">Futures</a><a class="global-nav-menu-link" href="../../futures_hedge/dashboard/overview_hedge/">Hedge</a></div></details><a href="../news/">News</a><a href="../resources/">Resources</a><a class="active" href="./">About</a></div>
+        </nav>
+      </div>
+      <script>
+        (() => {
+          const menus = document.querySelectorAll(".global-nav-menu");
+          const isHoverDesktop = () =>
+            window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
+            window.matchMedia("(min-width: 761px)").matches;
+          const closeAll = (exceptMenu = null) => {
+            menus.forEach((otherMenu) => {
+              if (otherMenu === exceptMenu) return;
+              otherMenu.open = false;
+              otherMenu.querySelector("summary")?.setAttribute("aria-expanded", "false");
+            });
+          };
+          menus.forEach((menu) => {
+            const summary = menu.querySelector("summary");
+            if (!summary) return;
+            let closeTimer = 0;
+            const setOpen = (open) => {
+              menu.open = open;
+              summary.setAttribute("aria-expanded", open ? "true" : "false");
+            };
+            const openMenu = () => {
+              window.clearTimeout(closeTimer);
+              setOpen(true);
+            };
+            const closeMenu = () => {
+              window.clearTimeout(closeTimer);
+              closeTimer = window.setTimeout(() => {
+                setOpen(false);
+              }, 180);
+            };
+            summary.addEventListener("click", (event) => {
+              event.preventDefault();
+              if (isHoverDesktop()) {
+                openMenu();
+                return;
+              }
+              const shouldOpen = !menu.open;
+              closeAll(menu);
+              setOpen(shouldOpen);
+            });
+            menu.addEventListener("mouseenter", () => {
+              if (isHoverDesktop()) openMenu();
+            });
+            menu.addEventListener("mouseleave", () => {
+              if (isHoverDesktop()) closeMenu();
+            });
+            menu.addEventListener("focusout", () => {
+              window.setTimeout(() => {
+                if (!menu.contains(document.activeElement)) setOpen(false);
+              }, 0);
+            });
+          });
+          document.addEventListener("click", (event) => {
+            menus.forEach((menu) => {
+              if (menu.contains(event.target)) return;
+              menu.open = false;
+              menu.querySelector("summary")?.setAttribute("aria-expanded", "false");
+            });
+          });
+          document.addEventListener("keydown", (event) => {
+            if (event.key !== "Escape") return;
+            closeAll();
+          });
+        })();
+      </script>
+
+      <div class="about-shell">
+        <section class="about-hero" aria-label="Project overview">
+          <p class="about-kicker">Project Overview</p>
+          <h1>What is Bitcoin Live Signals?</h1>
+          <p class="about-hero-sub">
+            Bitcoin Live Signals is an open, rule-based Bitcoin market analysis and paper-trading project. Every 15 minutes, it evaluates live Bitcoin market conditions and publishes structured <strong>Long</strong> and <strong>Short</strong> trade plans — complete with Entry, Stop-Loss, and Take-Profit levels — alongside transparent simulated results.
+          </p>
+        </section>
+
+        <section class="about-panel" aria-labelledby="how-it-works-heading">
+          <p class="about-kicker">How It Works</p>
+          <h2 id="how-it-works-heading">From live Binance candles to a structured signal plan</h2>
+          <p class="about-text">
+            Instead of guesswork or hype, the system follows the same repeatable steps every 15 minutes across Spot, Futures (Long &amp; Short), and Hedge views:
+          </p>
+          <div class="about-flow" role="list">
+            <article class="about-flow-step" role="listitem">
+              <span class="about-flow-num">01</span>
+              <h3>Binance Market Data</h3>
+              <p>Live Bitcoin candles and order-book data are fetched directly from Binance (Spot and Futures) every 15 minutes.</p>
+            </article>
+            <article class="about-flow-step" role="listitem">
+              <span class="about-flow-num">02</span>
+              <h3>MTF &amp; Indicators</h3>
+              <p>Multi-timeframe (MTF) analysis combines EMA (50/200), VWAP, MACD, ATR, order-book balance, and additional confirmation filters.</p>
+            </article>
+            <article class="about-flow-step" role="listitem">
+              <span class="about-flow-num">03</span>
+              <h3>Long &amp; Short Plans</h3>
+              <p>When conditions align, the system builds a concrete Long or Short plan with defined Entry, Stop-Loss, and Take-Profit zones — or stays flat when the market is unclear.</p>
+            </article>
+            <article class="about-flow-step" role="listitem">
+              <span class="about-flow-num">04</span>
+              <h3>Telegram, Web &amp; Recaps</h3>
+              <p>Signals go immediately to Telegram and update the web dashboards, alongside curated crypto headlines and daily short video briefings.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="about-two-col">
+          <article class="about-panel" aria-labelledby="telegram-heading">
+            <p class="about-kicker">Timing &amp; Alerts</p>
+            <h2 id="telegram-heading">Why Telegram is faster than the website</h2>
+            <p class="about-text">
+              The signal engine runs on a <strong>15-minute cycle</strong>. Because the public website is hosted as a static site on GitHub Pages, each web update takes a short build-and-publish delay before new numbers appear in your browser.
+            </p>
+            <p class="about-text">
+              If you want to see new Spot or Futures updates as soon as a 15-minute cycle finishes, the <strong>Telegram bot</strong> is the fastest way to follow along.
+            </p>
+            <div class="about-actions">
+              <a class="about-btn about-btn--primary" href="https://t.me/bitcoin_live_signals_bot" target="_blank" rel="noopener noreferrer">Open Telegram Bot ↗</a>
+            </div>
+          </article>
+
+          <article class="about-panel" aria-labelledby="testing-heading">
+            <p class="about-kicker">Live Paper Trading</p>
+            <h2 id="testing-heading">Continuous testing &amp; transparent history</h2>
+            <p class="about-text">
+              This project is under continuous live testing. Since <strong>October 2026</strong>, every Spot and Futures signal has been tracked in a live paper-trading ledger — wins, losses, drawdowns, and flat periods alike.
+            </p>
+            <p class="about-text">
+              Nothing is cherry-picked or edited after the fact. You can inspect the current multi-month simulated track record directly on the live dashboards at any time.
+            </p>
+            <div class="about-actions">
+              <a class="about-btn" href="../../futures/dashboard/trade_outcomes_futures/">Futures Results</a>
+              <a class="about-btn" href="../../spot/dashboard/trade_outcomes/">Spot Results</a>
+            </div>
+          </article>
+        </section>
+
+        <section class="about-panel" aria-labelledby="roadmap-heading">
+          <p class="about-kicker">What's Next</p>
+          <h2 id="roadmap-heading">Planned features &amp; future direction</h2>
+          <ul class="about-list">
+            <li><strong>Multi-asset coverage:</strong> Expanding beyond Bitcoin to additional crypto pairs and selected non-crypto markets.</li>
+            <li><strong>TradingView integration:</strong> Bringing multi-timeframe signal levels and Entry / TP / SL zones directly onto TradingView charts.</li>
+            <li><strong>Exchange integration:</strong> Exploring optional exchange connectivity once live simulation testing and risk controls mature.</li>
+            <li><strong>Daily news &amp; short video recaps:</strong> Continuing curated <a href="../news/">market news</a> and concise daily video summaries covering key crypto developments.</li>
+          </ul>
+        </section>
+
+        <section class="about-panel about-risk" aria-labelledby="risk-heading">
+          <p class="about-kicker">Important Risk Disclosure</p>
+          <h2 id="risk-heading">Read this before using any signal</h2>
+          <p class="about-text">
+            Trading Bitcoin — especially with leverage on Futures (both Long and Short positions) — carries a <strong>very high risk of rapid financial loss</strong>. Please understand the limits of this project clearly:
+          </p>
+          <div class="about-risk-grid">
+            <div class="about-risk-item">
+              <h3>Paper-trading simulation only</h3>
+              <p>All positions, balances, and PnL figures shown on this site are simulated. No real-money exchange execution or fund management takes place.</p>
+            </div>
+            <div class="about-risk-item">
+              <h3>No guarantee of profitability</h3>
+              <p>Strategy profitability is not proven or promised. Past or simulated results do not guarantee future performance, and losing streaks can occur at any time.</p>
+            </div>
+            <div class="about-risk-item">
+              <h3>Simulation differs from live markets</h3>
+              <p>Real trading involves slippage, liquidity gaps, exchange fees, funding rates, and execution delays that cannot be fully replicated in a simulation.</p>
+            </div>
+            <div class="about-risk-item">
+              <h3>Educational use — not financial advice</h3>
+              <p>Nothing on this website or in the Telegram bot is financial, investment, or trading advice. You are solely responsible for your own trading decisions and risk management.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="site-footer" aria-label="Site footer">
+        <div class="site-footer-inner">
+          <div class="footer-socials">
+            <a class="social-facebook" href="https://www.facebook.com/BitcoinLiveSignalsOfficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+            <a class="social-linkedin" href="https://www.linkedin.com/in/sandro-abashishvili/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            <a class="social-x" href="https://x.com/BTC_LiveSignals" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+            <a class="social-github" href="https://github.com/sandroabashishvili" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+            <a class="social-portfolio" href="https://sandro-abashishvili.de/" target="_blank" rel="noopener noreferrer" aria-label="Portfolio">Portfolio</a>
+            <a class="social-telegram" href="https://t.me/bitcoin_live_signals_bot" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram</a>
+            <a class="social-youtube" href="https://www.youtube.com/@BitcoinLiveSignalsOfficial" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
+          </div>
+          <p class="footer-copy">© 2026 Bitcoin Live Signals • Educational use only. Not financial advice.</p>
+          <nav class="footer-legal" aria-label="Legal links">
+            <a href="../legal/impressum.html">Impressum</a>
+            <a href="../legal/datenschutz.html">Datenschutz</a>
+          </nav>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
