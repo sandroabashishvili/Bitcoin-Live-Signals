@@ -19,10 +19,11 @@ position management, analytics, daily crypto news and static publishing can be
 combined into an explainable system.
 
 The public site contains separate Spot, Futures and Hedge areas together with
-daily Bitcoin & crypto news, resources and legal information. The public
-repository (`sandroabashishvili/Bitcoin-Live-Signals`) contains application
-source on `main` and the generated presentation layer on `gh-pages`. The source
-includes Python services, data pipelines, diagnostics and research tools.
+daily Bitcoin & crypto news, resources, an About page explaining the workflow
+and risk boundaries, and legal information. The public repository
+(`sandroabashishvili/Bitcoin-Live-Signals`) contains application source on
+`main` and the generated presentation layer on `gh-pages`. The source includes
+Python services, data pipelines, diagnostics and research tools.
 
 ## 3. The core distinction
 
@@ -109,9 +110,11 @@ The public interface can show:
 - orderflow, equity and PnL charts;
 - daily crypto news and research context.
 
-The site is statically published on GitHub Pages. “Public” does not by itself
-mean that Mr.B has a direct live data connection. For the newest visible state,
-users should check the dashboard and its timestamps.
+The site is statically published on GitHub Pages four times per day (at 06:19,
+12:19, 18:19 and 23:19 CET), while the engine evaluates the market every 15
+minutes and sends alerts directly to the Telegram bot. “Public” does not by
+itself mean that Mr.B has a direct live data connection. For the newest visible
+state, users should check the Telegram bot or the dashboard timestamps.
 
 ## 8. Safety and limitations
 
@@ -149,6 +152,8 @@ Safe wording:
 
 - Dashboard:
   <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
+- About & Risk Disclosure:
+  <https://sandro-abashishvili.de/Bitcoin-Live-Signals/about/>
 - GitHub:
   <https://github.com/sandroabashishvili/Bitcoin-Live-Signals>
 - YouTube:
@@ -162,7 +167,7 @@ Safe wording:
 - Portfolio:
   <https://sandro-abashishvili.de/>
 - LinkedIn:
-  <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
+  <https://www.linkedin.com/in/sandro-abashishvili/>
 
 Product documentation reviewed and updated to the unified **Bitcoin Live Signals**
-brand: **15 December 2026**.
+brand: **24 December 2026**.

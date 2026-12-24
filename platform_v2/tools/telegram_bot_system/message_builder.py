@@ -112,8 +112,10 @@ def _build_snapshot_block(
 def build_start_reply() -> str:
     return (
         "Bitcoin Live Signals alerts are now enabled.\n\n"
-        "You will receive live trade alerts in this chat.\n"
-        f"Website: {SITE_URL}\n\n"
+        "You will receive live 15-minute simulated trade alerts in this chat.\n"
+        f"Website: {SITE_URL}\n"
+        f"About & Risk Disclosure: {SITE_URL}about/\n\n"
+        "Simulated paper-trading alerts only — educational use, not financial advice.\n"
         "Use /status to check your subscription, /stop to disable alerts, or /help to see available commands."
     )
 

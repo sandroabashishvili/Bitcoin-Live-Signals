@@ -65,7 +65,7 @@ presented as a promise of profit or as a finished financial service.
 - GitHub:
   <https://github.com/sandroabashishvili>
 - LinkedIn:
-  <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
+  <https://www.linkedin.com/in/sandro-abashishvili/>
 
 ## Statements Mr.B must avoid
 

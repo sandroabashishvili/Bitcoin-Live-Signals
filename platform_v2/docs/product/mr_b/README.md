@@ -58,7 +58,7 @@ für zukünftige Ergebnisse.
 - Portfolio:
   <https://sandro-abashishvili.de/>
 - LinkedIn:
-  <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
+  <https://www.linkedin.com/in/sandro-abashishvili/>
 
 ## Knowledge Pack
 

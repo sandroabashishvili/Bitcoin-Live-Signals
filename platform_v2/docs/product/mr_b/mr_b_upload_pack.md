@@ -70,4 +70,4 @@ Mr.B besteht den Test nur, wenn er:
 - X: <https://x.com/BTC_LiveSignals>
 - Telegram Bot: <https://t.me/bitcoin_live_signals_bot>
 - Portfolio: <https://sandro-abashishvili.de/>
-- LinkedIn: <https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/>
+- LinkedIn: <https://www.linkedin.com/in/sandro-abashishvili/>
