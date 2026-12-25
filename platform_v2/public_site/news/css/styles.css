@@ -403,21 +403,21 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: color-mix(in oklab, var(--amber) 92%, white 8%);
+  color: #9bc8f5;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
   padding: 5px 10px;
-  border: 1px solid color-mix(in oklab, var(--amber) 34%, transparent);
+  border: 1px solid rgba(131, 191, 255, 0.28);
   border-radius: 8px;
-  background: color-mix(in oklab, var(--amber) 8%, transparent);
+  background: rgba(131, 191, 255, 0.06);
   transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 .news-read-more:hover,
 .news-read-more:focus-visible {
-  background: color-mix(in oklab, var(--amber) 18%, transparent);
-  border-color: color-mix(in oklab, var(--amber) 72%, transparent);
-  color: #fff3d6;
+  background: rgba(131, 191, 255, 0.16);
+  border-color: rgba(131, 191, 255, 0.6);
+  color: #e4f1ff;
 }
 @media (prefers-reduced-motion: reduce) {
   .news-card-illustration-link svg, .news-card-media img, .news-card-title a,
@@ -448,31 +448,32 @@
   min-height: 76px;
 }
 .news-support-panel .archive-day-card span {
-  color: color-mix(in oklab, var(--amber) 88%, white 12%);
-  font-weight: 700;
+  color: #7fb3e8;
+  font-weight: 600;
   font-size: 11px;
   letter-spacing: 0.06em;
 }
 .news-support-panel .archive-day-card:hover {
   background: #142231;
-  border-color: color-mix(in oklab, var(--amber) 55%, transparent);
+  border-color: rgba(131, 191, 255, 0.48);
 }
-.news-support-panel a:focus-visible { outline: 2px solid #f5c96b; outline-offset: 3px; }
+.news-support-panel a:focus-visible { outline: 2px solid #83bfff; outline-offset: 3px; }
 .news-support-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .news-archive-link {
-  color: color-mix(in oklab, var(--amber) 92%, white 8%);
+  color: #9bc8f5;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
   padding: 7px 12px;
-  border: 1px solid color-mix(in oklab, var(--amber) 42%, transparent);
+  border: 1px solid rgba(131, 191, 255, 0.32);
   border-radius: 8px;
-  background: color-mix(in oklab, var(--amber) 8%, transparent);
-  transition: background-color 160ms ease, border-color 160ms ease;
+  background: rgba(131, 191, 255, 0.06);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 .news-archive-link:hover {
-  background: color-mix(in oklab, var(--amber) 18%, transparent);
-  border-color: color-mix(in oklab, var(--amber) 75%, transparent);
+  background: rgba(131, 191, 255, 0.16);
+  border-color: rgba(131, 191, 255, 0.6);
+  color: #e4f1ff;
 }
 @media (max-width: 640px) {
   .content-grid > .news-support-panel { padding: 16px; }
