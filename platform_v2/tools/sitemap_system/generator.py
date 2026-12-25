@@ -8,6 +8,7 @@ import re
 
 DEFAULT_BASE_URL = "https://livetradingsignals.de"
 _DAILY_NEWS_ARCHIVE_RE = re.compile(r"^news/archive/\d{4}-\d{2}-\d{2}\.html$")
+_GOOGLE_VERIFICATION_RE = re.compile(r"^google[0-9a-f]+\.html$")
 
 _EXCLUDED_PATHS = {
     "404.html",
@@ -77,7 +78,7 @@ def _collect_urls(*, html_root: Path, base_url: str) -> list[tuple[str, str]]:
             continue
         if rel_path.startswith("assets/"):
             continue
-        if _DAILY_NEWS_ARCHIVE_RE.match(rel_path):
+        if _DAILY_NEWS_ARCHIVE_RE.match(rel_path) or _GOOGLE_VERIFICATION_RE.match(rel_path):
             continue
         entries.append((_html_path_to_url(rel_path=rel_path, base_url=base_url), _file_lastmod(html_path)))
     return entries
