@@ -53,11 +53,11 @@ class SpotLongComponentScoreService:
         higher_matches = context.mtf_signals.get("4h") == direction_text
         score = 0.0
         if primary_matches:
-            score += 2.0
+            score += 1.5
         if fast_matches:
-            score += 1.0
+            score += 0.5
         if higher_matches:
-            score += 1.0
+            score += 2.0
         return min(score, 4.0)
 
     @staticmethod
