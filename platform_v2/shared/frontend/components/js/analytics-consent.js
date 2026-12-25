@@ -2,7 +2,7 @@
   "use strict";
 
   const loader = document.currentScript;
-  const measurementId = loader?.dataset.measurementId || "G-BMKYWEPNHB";
+  const measurementId = loader?.dataset.measurementId || "G-0BN552258F";
   const consentKey = "sandroAnalyticsConsentV1";
   const productionHosts = new Set(["livetradingsignals.de", "www.livetradingsignals.de", "sandro-abashishvili.de"]);
   document.documentElement.dataset.analyticsConsentMode = "basic";

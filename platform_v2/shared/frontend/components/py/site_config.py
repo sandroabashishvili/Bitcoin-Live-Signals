@@ -1,3 +1,3 @@
 """Public-site configuration shared by generators and release validation."""
 
-GA_MEASUREMENT_ID = "G-BMKYWEPNHB"
+GA_MEASUREMENT_ID = "G-0BN552258F"
