@@ -6,7 +6,7 @@ Updated: 2026-09-25. Operational, publishing, research and assistant tools.
 - `runtime_database_system`: SQLite status, compatibility parity, deliberate imports/exports.
 - Backup: external workspace tool `~/workspace_tools/backup/run.sh`.
 - `diagnostics`, `analytics_system`: code/runtime/frontend checks and analytical reports.
-- Publishing: external `~/workspace_tools/site_publish/run.sh`; project-owned `sitemap_system` and `news_generation_system` supply site assets.
+- Deployment: external `~/workspace_tools/server_ops/deploy_server.sh` (Hetzner VPS `sandro-hub`, Caddy HTTPS); project-owned `sitemap_system` and `news_generation_system` supply site assets.
 - `research`: immutable-input experiments and replay; not automatically deployed strategy.
 - `telegram_bot_system`: inbound commands and notifications.
 - Internal assistant: external `~/workspace_tools/ai_assistant/run.sh`; project integration is documented in `../docs/system/ai_assistant.md`.

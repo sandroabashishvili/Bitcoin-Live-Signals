@@ -278,21 +278,20 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory "$HOME/SmartSignalHub"
 Open `/platform_v2/public_site/`, `/platform_v2/spot/dashboard/` or
 `/platform_v2/futures/dashboard/` on that local server.
 
-Source is on `main`; generated public pages are on `gh-pages`, staged in the
-ignored `publish/Bitcoin-Live-Signals` checkout. Runtime DBs, credentials, logs and
-backups do not belong on GitHub. Source synchronization and website publishing
-are separate operations.
+Source code is on `main` (GitHub). Production runtime, dashboards, and news run
+24/7 directly on the Hetzner VPS (`sandro-hub`, Caddy HTTPS) at
+`https://livetradingsignals.de/`. Runtime DBs, credentials, logs and backups do
+not belong on GitHub.
 
-Configured host schedules (Europe/Berlin): code upload daily 06:00; public website
-publication 06:19, 12:19, 18:19, 23:19. Fifteen-minute publication is deferred.
-Code synchronization skips remote changes/conflicts and continues other projects;
-it never automatically pulls or overwrites remote work.
+Configured schedules:
+- Local PC: `github-sync.timer` daily 20:30 Europe/Berlin (`Persistent=true`);
+  `evening-gpu-sync.timer` daily 19:15 (`Persistent=true`, GPU illustrations + DB backup to Google Drive).
+- Server (`sandro-hub`): `smartsignalhub-runtime.service` 24/7; `smartsignalhub-news.timer` 06:10 & 16:10 UTC.
 
 ```bash
-~/workspace_tools/github_sync/run.sh
-~/workspace_tools/site_publish/run.sh --dry-run
-# Explicit publication of reviewed generated pages:
-~/workspace_tools/site_publish/run.sh
+~/workspace_tools/github_sync/run.sh --apply
+# Deploy reviewed local code changes to sandro-hub:
+~/workspace_tools/server_ops/deploy_server.sh
 ```
 
 See [publishing details](../product/seo_and_publishing.md). These workspace tools

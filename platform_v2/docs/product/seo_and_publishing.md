@@ -4,13 +4,13 @@ Updated: 2026-10-08 (local implementation and publication-checkout review).
 
 Public base: https://livetradingsignals.de/
 Repository: https://github.com/sandroabashishvili/Bitcoin-Live-Signals
-Local publication checkout: `/home/sandro/SmartSignalHub/publish/Bitcoin-Live-Signals`.
+Production server: Hetzner Cloud VPS (`sandro-hub`, Caddy HTTPS + `systemd --user`).
 
-The public remote's default branch `main` contains application source, tests and documentation. `gh-pages` contains generated static publication output. The local source checkout and nested publication checkout share the remote but use different branches. Runtime/database backups remain separate. See [source repository](../operations/source_repository.md).
+The public remote's default branch `main` contains application source, tests and documentation. Production dashboards and news are generated directly on `sandro-hub` 24/7 and served by Caddy HTTPS under `https://livetradingsignals.de/`. Runtime/database backups remain separate. See [source repository](../operations/source_repository.md).
 
-## Build and publish
+## Build and deploy
 
-`python3 -m platform_v2.tools.sitemap_system` rebuilds the local source sitemap using the custom domain. `~/workspace_tools/site_publish/run.sh --dry-run` previews publication. The command without `--dry-run` can update the publication checkout, commit and push; it is a publishing action.
+`python3 -m platform_v2.tools.sitemap_system` rebuilds the sitemap using `https://livetradingsignals.de`. Reviewed local code changes are deployed to `sandro-hub` via `~/workspace_tools/server_ops/deploy_server.sh` (which syncs code without touching live SQLite databases).
 
 The publisher updates origin/gh-pages, syncs public_site to root, Spot/Futures/Hedge dashboards to their respective `*/dashboard/` paths, and shared/frontend to shared/. It rewrites local links, cleans compatibility directories and builds the final sitemap before commit/push. Default sync is incremental, without general `--delete`, but generated news has a separate targeted deletion step described below.
 

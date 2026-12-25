@@ -46,17 +46,16 @@ explicit launch can fetch market data and create runtime state:
 python3 -m platform_v2.tools.runtime_start_system
 ```
 
-## Optional public website publication
+## Production deployment (Hetzner VPS)
+
+Production runs 24/7 on `sandro-hub` (Caddy HTTPS at `https://livetradingsignals.de/`).
+Deploy reviewed local source changes via:
 
 ```bash
-mkdir -p publish
-git clone --branch gh-pages https://github.com/sandroabashishvili/Bitcoin-Live-Signals.git publish/Bitcoin-Live-Signals
-~/workspace_tools/site_publish/run.sh --dry-run
+~/workspace_tools/server_ops/deploy_server.sh
 ```
 
-Review the output and generate the required dashboards/news first. Source clones
-intentionally omit generated current data. Follow the normal publication runbook;
-never upload the source repository or `.env` as GitHub Pages content.
+Never upload `.env` or overwrite live SQLite databases during code deployment.
 
 ## Source changes
 
