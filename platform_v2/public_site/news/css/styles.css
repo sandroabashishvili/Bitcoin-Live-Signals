@@ -369,9 +369,7 @@
   .news-editorial { aspect-ratio: 16 / 9; }
   .news-editorial-caption { font-size: 9px; }
 }
-@media (max-width: 640px) {
-  .footer-socials { display: flex; flex-wrap: wrap; justify-content: center; white-space: normal; padding-inline: 14px; gap: 8px 12px; }
-}
+/* Footer mobile rules are unified in shared/frontend/components/css/navigation.css */
 
 /* Shared interaction and text rhythm for current and archived cards. */
 .news-card-illustration-link { display: block; text-decoration: none; overflow: hidden; }
@@ -439,6 +437,7 @@
 .news-support-panel h2 { margin: 0; font-size: 20px; line-height: 1.3; }
 .news-support-panel .panel-intro { margin: 0; max-width: none; white-space: normal; line-height: 1.5; }
 .news-support-panel .archive-day-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.calendar-panel .archive-day-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .news-support-panel .archive-day-card {
   padding: 14px 16px;
   border: 1px solid #ffffff16;
@@ -476,8 +475,21 @@
   color: #e4f1ff;
 }
 @media (max-width: 640px) {
-  .content-grid > .news-support-panel { padding: 16px; }
-  .news-support-panel .archive-day-grid { grid-template-columns: 1fr; }
+  .content-grid > .news-support-panel { padding: 14px; }
+  .news-support-panel .archive-day-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .news-support-panel .archive-day-card {
+    padding: 11px 12px;
+    min-height: 64px;
+  }
+  .news-support-panel .archive-day-card strong {
+    font-size: 14px;
+  }
+  .news-support-panel .archive-day-card span {
+    font-size: 10px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .news-support-panel .archive-day-card { transition: none; transform: none; }

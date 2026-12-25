@@ -330,22 +330,16 @@
   }
 
   .footer-socials {
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 6px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-
-  .footer-socials::-webkit-scrollbar {
-    display: none;
+    gap: 6px 8px;
+    padding: 0 6px;
+    overflow: visible;
   }
 
   .footer-socials a {
     flex: 0 0 auto;
-    font-size: 14px;
+    font-size: 11.5px;
   }
 
   .metric-card,

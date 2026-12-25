@@ -111,6 +111,7 @@ class NewsIndexBuilder:
             <a class="archive-day-card" href="https://www.bls.gov/schedule/" target="_blank" rel="noopener"><strong>Inflation &amp; employment</strong><span>BLS release calendar ↗</span></a>
             <a class="archive-day-card" href="https://www.bea.gov/news/schedule" target="_blank" rel="noopener"><strong>GDP &amp; personal income</strong><span>BEA release calendar ↗</span></a>
             <a class="archive-day-card" href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener"><strong>Federal Reserve meetings</strong><span>FOMC calendar ↗</span></a>
+            <a class="archive-day-card" href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener"><strong>European Central Bank</strong><span>ECB policy calendar ↗</span></a>
           </div>
         </article>
         {archive_panel}

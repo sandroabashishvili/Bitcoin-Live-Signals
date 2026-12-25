@@ -4,7 +4,7 @@
 
 .page-chrome .hero,
 .page-chrome .subnav {
-  width: min(calc(var(--layout-width) - 36px), calc(100vw - 32px));
+  width: min(var(--layout-width), calc(100vw - 32px));
   margin-left: auto;
   margin-right: auto;
   background: transparent;
@@ -23,7 +23,7 @@
 }
 
 .global-nav {
-  width: min(calc(var(--layout-width) - 36px), calc(100vw - 32px));
+  width: min(var(--layout-width), calc(100vw - 32px));
   margin: 0 auto;
   padding: 16px 0 14px;
   display: flex;
@@ -253,7 +253,7 @@
   gap: 6px;
   flex-wrap: wrap;
   width: auto;
-  max-width: min(calc(var(--layout-width) - 36px), calc(100vw - 32px));
+  max-width: min(var(--layout-width), calc(100vw - 32px));
   margin-left: 0;
   margin-right: auto;
   background: rgba(255, 255, 255, 0.03);
@@ -304,28 +304,25 @@
   .global-nav {
     width: 100%;
     box-sizing: border-box;
-    padding: 12px 16px;
+    padding: 10px 14px 11px;
     align-items: flex-start;
-    gap: 10px;
+    gap: 8px;
   }
 
   .global-brand {
     width: 100%;
+    font-size: 17px;
   }
 
   .global-nav-links {
     width: 100%;
     justify-content: flex-start;
-    gap: 10px 16px;
-  }
-
-  .global-brand {
-    font-size: 18px;
+    gap: 6px 12px;
   }
 
   .global-nav-links a,
   .global-nav-menu summary {
-    font-size: 16px;
+    font-size: clamp(13px, 3.6vw, 15px);
   }
 
   .global-nav-menu-panel {
@@ -387,4 +384,40 @@
 .subnav-link:hover::after,
 .subnav-link.active::after {
   display: none;
+}
+
+/* Unified mobile footer across all pages */
+@media (max-width: 640px) {
+  .site-footer .footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 8px;
+    padding: 0 6px;
+    overflow: visible;
+    white-space: normal;
+  }
+
+  .site-footer .footer-socials a {
+    flex: 0 0 auto;
+    font-size: 11.5px;
+  }
+
+  .site-footer .footer-copy {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .site-footer .footer-copy-sep {
+    display: none;
+  }
+
+  .site-footer .footer-copy-brand,
+  .site-footer .footer-copy-note {
+    display: block;
+  }
+
+  .site-footer .footer-legal a {
+    font-size: 12px;
+  }
 }
