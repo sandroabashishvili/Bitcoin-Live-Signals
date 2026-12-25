@@ -1,6 +1,6 @@
 # Backup and Reset Semantics
 
-Updated: 2026-10-20. Everyday backup commands, destinations and current startup
+Updated: 2026-12-25. Everyday backup commands, destinations and current startup
 are maintained in the [operating guide](runbook.md). Implementation belongs to
 `~/workspace_tools/backup`; there is no project-local backup launcher.
 
@@ -8,7 +8,15 @@ are maintained in the [operating guide](runbook.md). Implementation belongs to
 
 Use the tool's SQLite backup API snapshots, not a raw copy of a changing database
 file. The three databases are individually consistent snapshots, not necessarily
-one shared instant. Preserve verification manifests and inspect errors, missing
+one shared instant. Since December 2026, `workspace_tools/backup` operates in
+ZIP-only streaming mode: it builds a verified ZIP archive, copies and SHA-256
+verifies it to external storage (`D:` and Google Drive for cloud profiles), writes
+`latest_manifest.json` under `~/backups/<profile>/`, and removes the temporary
+staging folder and local ZIP (`0 GB` retained on `C:`). Optional flags include
+`--skip-db` (code-only `nodb_` archives with independent rotation) and
+`--with-flash` (opt-in `F:` flash drive copy). `platform_v2/tools/runtime_start_system/monitor.py`
+reads `~/backups/smartsignalhub/latest_manifest.json` and verifies all three SQLite
+databases are listed. Preserve verification manifests and inspect errors, missing
 external targets and restore evidence. Manifest age alone does not verify restore.
 GitHub source history does not contain runtime databases or private configuration.
 Full backup includes sensitive recovery state and is not a whole-disk image.

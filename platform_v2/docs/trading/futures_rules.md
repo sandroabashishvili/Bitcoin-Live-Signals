@@ -1,6 +1,6 @@
 # Futures Rules
 
-Updated: 2026-10-15. Scoring version: `futures-short-zone-required-long-profit-lock-1m-v5`.
+Updated: 2026-12-25. Scoring version: `futures-short-zone-required-long-profit-lock-1m-v5`.
 
 Futures independently evaluates Binance Futures BTCUSDT context. Defaults: simulation, isolated x5, 100 USDT margin (500 USDT notional), 3,000 USDT starting balance. Current runtime confirms simulation; this document does not authorize live trading.
 
@@ -22,7 +22,7 @@ position rules. Historical rows remain unchanged; earlier replay and gate metric
 inherit the documented stale-input limitation. Deployment and acceptance evidence:
 `/home/sandro/runtime_archives/trading_epoch_2026-10-18_v1/retired_metadata/research_snapshots_2026-10-18/futures_orderflow_fix_20261015/`.
 
-Both LONG and SHORT use an 8.5 action threshold. LONG wins a qualifying tie; SHORT must exceed LONG. The six weighted components are MTF 1.0, REGIME 0.8, TREND 1.3, MOMENTUM 1.0, ORDERBOOK 0.9 and STRUCTURE 0.9. No individual Gate, including the primary 15m MTF flag, is a mandatory signal veto. Scoring lives in `services/signal/`; operational settings live in `config/settings.py`.
+Both LONG and SHORT use an 8.5 action threshold. LONG wins a qualifying tie; SHORT must exceed LONG. The six weighted components are MTF 1.0, REGIME 0.8, TREND 1.3, MOMENTUM 1.0, ORDERBOOK 0.9 and STRUCTURE 0.9. Since 2026-12-25, `direction_mtf_score` weights higher timeframe alignment first (`4h = 2.0`, `15m = 1.5`, `5m = 0.5`; max `4.0`, gate `>= 2.5`) so `5m + 15m` alone (`2.0`) cannot pass the MTF gate when `4h` disagrees. No individual Gate, including the primary 15m MTF flag, is a mandatory signal veto. Scoring lives in `services/signal/`; operational settings live in `config/settings.py`.
 
 Signals and execution permissions are separate. NO_SIGNAL selected score can display zero while both directional scores are nonzero; direction scores carry the comparison. A scored SHORT with DENIED permission is not an opened position.
 

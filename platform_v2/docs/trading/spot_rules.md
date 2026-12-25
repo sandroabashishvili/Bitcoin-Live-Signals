@@ -1,6 +1,6 @@
 # Spot Rules
 
-Updated: 2026-10-14. Active scoring version: `spot-independent-direction-quality-v5`.
+Updated: 2026-12-25. Active scoring version: `spot-independent-direction-quality-v5`.
 
 Spot is a BUY-only simulation with its own Binance Spot candles, indicators, orderbook, signal history, permissions and positions. It does not wait for Futures signals or open events. Its scoring foundation was copied from Futures and is owned locally; later Futures edits do not automatically alter Spot.
 
@@ -26,7 +26,7 @@ not changed by this data-source repair.
 | ORDERBOOK | 0.9 |
 | STRUCTURE | 0.9 |
 
-The weighted sum is rounded to two decimals in a fixed arithmetic order. Gate pass flags describe components; none is a mandatory final veto. REGIME and the primary MTF flag are not compulsory. Capital, location, quote and other execution checks remain separate.
+The weighted sum is rounded to two decimals in a fixed arithmetic order. Gate pass flags describe components; none is a mandatory final veto. REGIME and the primary MTF flag are not compulsory. Since 2026-12-25, `direction_mtf_score` weights higher timeframe alignment first (`4h = 2.0`, `15m = 1.5`, `5m = 0.5`; max `4.0`, gate `>= 2.5`) so `5m + 15m` alone (`2.0`) cannot pass the MTF gate when `4h` disagrees. Capital, location, quote and other execution checks remain separate.
 
 Spot owns copied scoring parameters in `config/long_strategy_settings.py`, operational defaults in `config/settings.py`, component logic in `services/signal/long_component_score_service.py`, structure logic in `long_structure_score_service.py`, and history-based timing in `entry_quality_service.py`.
 

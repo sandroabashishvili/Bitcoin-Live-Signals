@@ -1,6 +1,6 @@
 # Frontend Pages
 
-Status: `active baseline - source reviewed 2026-10-08; local Hedge refactor below`
+Status: `active baseline - updated 2026-12-25`
 
 Created: `2026-05-19`
 
@@ -12,6 +12,7 @@ Purpose: Current frontend page map and page responsibilities.
 
 ```text
 platform_v2/public_site/index.html
+platform_v2/public_site/about/
 platform_v2/public_site/news/
 platform_v2/public_site/resources/
 platform_v2/public_site/assets/
@@ -64,9 +65,9 @@ Strategy Edge: signal/theoretical activity and strategy-level gate effectiveness
 
 Orderbook: orderflow/orderbook context.
 
-Futures Hedge: independent Hedge account overview with Capital Snapshot, LONG/SHORT basket detail, Decision & Source, and copied-entry table.
+Futures Hedge: independent stateful Hedge account overview with 18-card Capital Snapshot (Total Equity, Profit Vault, Working Equity, LONG/SHORT Realized), LONG/SHORT basket detail, Reset History (paginated & expandable), and Hedge Entries (paginated & expandable) with explanation_system tooltips.
 
-News/Resources/Home: public/static product and content pages. Home also exposes
+About/News/Resources/Home: public/static product and content pages (including `/about/` project overview, roadmap, and risk disclosure). Home also exposes
 the Telegram bot and Mr.B AI representative as optional product-assistance
 entry points.
 

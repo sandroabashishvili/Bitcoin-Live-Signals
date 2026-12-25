@@ -20,8 +20,14 @@ and topic documents. Dated reports describe historical checkpoints, not current 
 - **Health monitor backup check:** `platform_v2/tools/runtime_start_system/monitor.py` now
   recognizes the ZIP-only `~/backups/smartsignalhub/latest_manifest.json` when all 3
   runtime SQLite databases are listed in that verified backup manifest.
-- **Trading strategy:** Unchanged since October 18, 2026 (`spot`, `futures`, `hedge`
-  continue accumulating live paper-trading evidence).
+- **Hedge strategy upgrade (`futures_hedge`):** Added 30-position cap (`MAX_TOTAL_OPEN_POSITIONS = 30`),
+  `Profit Vault` (`3,000 USDT` working capital cap; post-reset profits locked permanently in `vault_usdt`),
+  incremental `runtime_state` (`hedge / hedge_engine`), updated Telegram bot summaries to use `Total Equity` + `Vault`,
+  and refreshed `overview_hedge` with 18-card Capital Snapshot, `LONG/SHORT Realized`, paginated/expandable
+  `Reset History` & `Hedge Entries`, and `explanation_system` tooltips.
+- **MTF timeframe weighting (`spot` & `futures`):** Updated `direction_mtf_score` to `4h = 2.0`,
+  `15m = 1.5`, `5m = 0.5` (gate `>= 2.5`) so `5m + 15m` alone (`2.0`) cannot pass the MTF gate when `4h` disagrees.
+- **Public About page:** Added `/about/` to `public_site` and shared navigation across all Spot/Futures/Hedge pages.
 
 ## 2026-10-20: normal project runs directly, without deployment snapshots
 

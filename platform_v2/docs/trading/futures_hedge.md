@@ -1,6 +1,6 @@
 # Futures Hedge
 
-Status: `active paper replay; reviewed 2026-09-12`
+Status: `active stateful Hedge subsystem; updated 2026-12-25`
 Created: `2026-06-08`
 Author: Codex
 Purpose: Define the Futures Hedge/accumulation strategy as the third SmartSignalHub trading system.
@@ -70,16 +70,20 @@ So Futures Hedge behaves like an independent trader that receives entry permissi
 ```text
 Starting capital: 3000 USDT
 Position trigger source: actual Futures OPENED events
-Position size: Hedge-owned setting
+Position size: Hedge-owned setting (100 USDT margin, x5 isolated, 500 USDT notional)
 Leverage: Hedge-owned setting
 Margin: Hedge-owned calculation
-Fees: Hedge-owned fee model
+Fees: Hedge-owned fee model (0.05% entry / 0.05% exit)
 LONG basket: all copied LONG entries
 SHORT basket: all copied SHORT entries
 TP: ignored by Hedge
 SL: ignored by Hedge
 Futures force close: ignored by Hedge
-Hedge close: basket-level reset only when the next Hedge entry cannot be opened
+Max open positions: 30 total open entries (triggers basket reset before entry #31)
+Profit Vault: post-reset cash above 3000 USDT is locked permanently in vault_usdt
+Hedge close: basket-level reset at 30 open positions or when working capital cannot open the next entry
+Persistence: stateful incremental runtime_state (hedge / hedge_engine) + SQLite hedge families
+Dashboard: 18-card Capital Snapshot (Total Equity, Profit Vault, Working Equity, LONG/SHORT Realized), Reset History (paginated & expandable), and Hedge Entries (paginated & expandable) with explanation_system tooltips
 ```
 
 Hedge keeps two virtual positions:
