@@ -14,7 +14,14 @@ def covers(path):
         if 'databases' in data:
             return bool(data.get('completed_ms')) and {row['database'] for row in data['databases'] if row.get('restore_verified')} >= names and all((path.parent/name).is_file() for name in names)
         required = {'platform_v2/runtime/database/'+name for name in names}
-        return required <= {row['path'] for row in data.get('files', [])} and all((path.parent/name).is_file() for name in required)
+        listed = {row['path'] for row in data.get('files', [])}
+        if not (required <= listed):
+            return False
+        # ZIP-only backup writes latest_manifest.json directly under backup_root
+        # after verifying the archive on external storage (no unpacked staging copy on C:).
+        if path.name == 'latest_manifest.json':
+            return True
+        return all((path.parent/name).is_file() for name in required)
     except (OSError, ValueError, KeyError, TypeError):
         return False
 
@@ -23,6 +30,9 @@ def main():
     root = Path(__file__).resolve().parents[3]
     backup_root = Path('/home/sandro/backups/smartsignalhub')
     candidates = [p for p in backup_root.glob('*/manifest.json') if covers(p)]
+    latest_manifest = backup_root / 'latest_manifest.json'
+    if latest_manifest.is_file() and covers(latest_manifest):
+        candidates.append(latest_manifest)
     # A missing manifest is reported honestly; never depend on retired archives.
     fallback = backup_root/'manifest.json'
     backup = max(candidates, key=lambda p:p.stat().st_mtime) if candidates else fallback

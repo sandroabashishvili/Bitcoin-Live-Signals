@@ -1,8 +1,27 @@
 # Operating Guide and Current Status
 
-Updated: 2026-10-20. This is the single maintained entry point for current status,
+Updated: 2026-12-25. This is the single maintained entry point for current status,
 everyday commands and next work. Technical specifications remain in their module
 and topic documents. Dated reports describe historical checkpoints, not current deployment.
+
+## 2026-12-25: Daily 24h raw evidence retention & ZIP-only backup sync
+
+- **Raw evidence retention (`prune.py`):** A 2-month audit showed `smartsignalhub_trading.sqlite3`
+  reached 23.94 GiB (with 99.5% from unpruned `research_blobs` and `research_input_revisions`,
+  while all Spot/Futures/Hedge trading history in `runtime_rows` is ~80 MiB).
+  `platform_v2.shared.backend.research_evidence.prune` now retains the latest **24 hours**
+  of raw `market_acquisition_events`, `research_input_revisions`, and their referenced
+  `research_blobs`, writes a compact daily summary JSON to
+  `platform_v2/runtime/research_health/daily_summaries/YYYY-MM-DD.json`, and leaves
+  `runtime_*`, `decision_observations`, `cycle_attempt_events`, `cycle_gap_events`,
+  `research_runs`, and `execution_cycle_receipts` untouched (restoring append-only triggers).
+  Scheduled automatically once per UTC day by `runtime_start_system` at a fixed quiet
+  window (`00:06–00:09 UTC`, right after the `00:00` cycle completes).
+- **Health monitor backup check:** `platform_v2/tools/runtime_start_system/monitor.py` now
+  recognizes the ZIP-only `~/backups/smartsignalhub/latest_manifest.json` when all 3
+  runtime SQLite databases are listed in that verified backup manifest.
+- **Trading strategy:** Unchanged since October 18, 2026 (`spot`, `futures`, `hedge`
+  continue accumulating live paper-trading evidence).
 
 ## 2026-10-20: normal project runs directly, without deployment snapshots
 

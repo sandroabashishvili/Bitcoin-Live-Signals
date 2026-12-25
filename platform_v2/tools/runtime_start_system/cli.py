@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
 import fcntl
 import os
 from pathlib import Path
@@ -53,6 +54,34 @@ def _telegram_target() -> tuple[str, list[str]]:
     )
 
 
+def _prune_command() -> list[str]:
+    return [
+        sys.executable,
+        "-m",
+        "platform_v2.shared.backend.research_evidence.prune",
+        "--keep-hours",
+        "24",
+        "--vacuum-if-over-mb",
+        "2048",
+    ]
+
+
+def _should_run_daily_prune(
+    now_utc: datetime,
+    summary_dir: Path,
+    last_attempt_date: str | None,
+) -> bool:
+    """Run once per UTC day at a fixed quiet window (00:06–00:09 UTC, after the 00:00 cycle)."""
+    if now_utc.hour != 0 or not (6 <= now_utc.minute <= 9):
+        return False
+    today = now_utc.strftime("%Y-%m-%d")
+    if last_attempt_date == today:
+        return False
+    if (summary_dir / f"{today}.json").is_file():
+        return False
+    return True
+
+
 def _terminate_children(children: dict[str, subprocess.Popen[bytes]]) -> None:
     for process in children.values():
         if process.poll() is None:
@@ -97,10 +126,16 @@ def main() -> int:
         print_process_start(name=name, command=command)
         children[name] = subprocess.Popen(command)
 
+    summary_dir = Path(__file__).resolve().parents[2] / "runtime/research_health/daily_summaries"
+    prune_proc: subprocess.Popen[bytes] | None = None
+    last_prune_attempt_date: str | None = None
+
     try:
         while True:
             if stop_requested:
                 print_process_shutdown("stop requested")
+                if prune_proc is not None and prune_proc.poll() is None:
+                    prune_proc.terminate()
                 _terminate_children(children)
                 return 0
 
@@ -108,10 +143,29 @@ def main() -> int:
                 return_code = process.poll()
                 if return_code is not None:
                     print_process_stop(name=name, return_code=return_code)
+                    if prune_proc is not None and prune_proc.poll() is None:
+                        prune_proc.terminate()
                     _terminate_children(children)
                     return return_code
+
+            if prune_proc is not None:
+                rc = prune_proc.poll()
+                if rc is not None:
+                    if rc != 0:
+                        print(f"[evidence-prune] exited with code {rc}", file=sys.stderr, flush=True)
+                    prune_proc = None
+            else:
+                now_utc = datetime.now(timezone.utc)
+                if _should_run_daily_prune(now_utc, summary_dir, last_prune_attempt_date):
+                    last_prune_attempt_date = now_utc.strftime("%Y-%m-%d")
+                    cmd = _prune_command()
+                    print_process_start(name="evidence_prune", command=cmd)
+                    prune_proc = subprocess.Popen(cmd)
+
             time.sleep(0.5)
     except KeyboardInterrupt:
         print_process_shutdown("keyboard interrupt")
+        if prune_proc is not None and prune_proc.poll() is None:
+            prune_proc.terminate()
         _terminate_children(children)
         return 0
