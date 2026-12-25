@@ -49,7 +49,7 @@ code {
 }
 
 .hero.hero-content > div {
-  min-height: 118px;
+  min-height: 0;
   padding-left: 0;
   padding-right: 0;
 }
@@ -73,9 +73,9 @@ code {
 .hero-copy {
   min-width: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(340px, 390px);
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
-  gap: 28px;
+  gap: 14px;
   position: relative;
   padding-right: 0;
 }
@@ -123,12 +123,12 @@ code {
 
 .hero-runtime {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   justify-content: stretch;
   align-items: stretch;
-  gap: 6px;
-  width: min(390px, 100%);
-  justify-self: end;
+  gap: 10px;
+  width: 100%;
+  justify-self: stretch;
   min-width: 0;
   padding: 0;
   border: 0;
@@ -140,44 +140,44 @@ code {
 .hero-runtime-meta {
   display: contents;
   color: color-mix(in oklab, var(--text) 72%, var(--muted));
-  font-size: 16px;
-  line-height: 1.28;
+  font-size: 14px;
+  line-height: 1.25;
 }
 
 .hero-runtime-meta-item {
   display: grid;
   align-items: start;
-  justify-content: flex-end;
-  gap: 2px;
+  justify-content: start;
+  gap: 3px;
   min-height: 44px;
-  padding: 7px 10px;
-  border: 0;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 10px;
-  background: rgba(255,255,255,0.025);
+  background: rgba(255, 255, 255, 0.025);
   white-space: normal;
-  text-align: right;
+  text-align: left;
 }
 
 .hero-runtime-meta-label {
-  color: color-mix(in oklab, var(--text) 58%, var(--muted));
+  color: color-mix(in oklab, var(--text) 56%, var(--muted));
   text-transform: uppercase;
-  letter-spacing: 0.055em;
-  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  font-size: 10px;
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1.1;
 }
 
 .hero-runtime-meta-value {
   color: var(--text);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 1.15;
 }
 
 h1 {
   margin: 0;
-  font-size: clamp(30px, 3.6vw, 38px);
-  line-height: 1.04;
+  font-size: clamp(24px, 2.3vw, 30px);
+  line-height: 1.15;
   font-weight: 800;
 }
 
@@ -214,17 +214,18 @@ h1 {
 }
 
 .hero-kicker {
-  display: grid;
-  gap: 3px;
-  align-content: start;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
 }
 
 .hero-subline {
   margin: 0;
   max-width: none;
   color: var(--muted);
-  font-size: 14px;
-  line-height: 1.22;
+  font-size: 13px;
+  line-height: 1.3;
 }
 
 .hero-note-row {
@@ -233,7 +234,7 @@ h1 {
   justify-content: space-between;
   gap: 12px;
   margin-top: 0;
-  margin-bottom: 8px;
+  margin-bottom: 0;
 }
 
 .hero-content-compact .hero-note-row {

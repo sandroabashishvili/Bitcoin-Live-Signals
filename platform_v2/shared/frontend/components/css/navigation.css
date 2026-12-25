@@ -176,7 +176,7 @@
 
 .page-chrome .hero {
   margin-bottom: 0;
-  padding: 68px 0 0;
+  padding: 64px 0 0;
 }
 
 .subnav-shell {
@@ -187,16 +187,16 @@
   margin-left: 0;
   margin-right: 0;
   background: var(--bg);
-  border-bottom: 1px solid rgba(173, 214, 255, 0.12);
-  margin-top: 34px;
-  margin-bottom: 18px;
-  min-height: 58px;
+  border-bottom: 1px solid rgba(173, 214, 255, 0.14);
+  margin-top: 16px;
+  margin-bottom: 16px;
+  min-height: 46px;
   display: flex;
   align-items: flex-start;
   flex-direction: column;
-  padding-top: 6px;
-  padding-bottom: 8px;
-  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.16);
+  padding-top: 4px;
+  padding-bottom: 6px;
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.14);
 }
 
 .subnav-toggle {
