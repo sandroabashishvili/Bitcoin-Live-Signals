@@ -75,7 +75,7 @@ class NewsIndexBuilder:
         generated_at = html.escape(generated_at or datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M:%S UTC"))
         archive_days = self._list_archive_days(daily_archive_path.parent)
         preview_cards = "\n".join(self._render_preview_card(item) for item in items) or self._render_empty_state()
-        archive_links = "\n".join(self._render_archive_day_link(day) for day in archive_days[:8])
+        archive_links = "\n".join(self._render_archive_day_link(day) for day in archive_days[:6])
         latest_sources = len({item.source.strip() for item in items if item.source.strip()})
         description = (
             "Crypto and financial-market news covering exchanges, blockchain, funds, regulation and monetary policy, with dated headlines and original source links."
@@ -197,6 +197,16 @@ class NewsIndexBuilder:
           </div>
         </article>"""
 
+    @staticmethod
+    def _short_excerpt(summary: str, title: str, max_chars: int = 155) -> str:
+        text = " ".join((summary or "").split()).strip()
+        if not text or text.casefold() == " ".join((title or "").split()).strip().casefold():
+            return ""
+        if len(text) <= max_chars:
+            return text
+        cut = text[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:-")
+        return f"{cut}…"
+
     def _render_preview_card(self, item: NewsItem) -> str:
         image_html = render_card_media(
             title=item.title,
@@ -205,6 +215,8 @@ class NewsIndexBuilder:
             image_path=item.image_local,
             asset_prefix="../",
         )
+        excerpt = self._short_excerpt(item.summary, item.title)
+        excerpt_html = f'\n    <p class="news-card-summary">{html.escape(excerpt)}</p>' if excerpt else ""
         return f"""
 <article class="news-card news-card-compact">
   {image_html}
@@ -212,8 +224,11 @@ class NewsIndexBuilder:
     <p class="news-card-meta">{html.escape(item.date_human)} · {html.escape(item.source)}</p>
     <h3 class="news-card-title">
       <a href="{html.escape(item.link, quote=True)}" target="_blank" rel="noopener">{html.escape(item.title)}</a>
-    </h3>
-    {render_license(item.source, "./")}
+    </h3>{excerpt_html}
+    <div class="news-card-actions">
+      <a class="news-read-more" href="{html.escape(item.link, quote=True)}" target="_blank" rel="noopener">Read full article ↗</a>
+      {render_license(item.source, "./")}
+    </div>
   </div>
 </article>""".strip()
 
@@ -305,8 +320,8 @@ class NewsIndexBuilder:
         label = self._format_day(day_iso)
         return f"""
 <a class="archive-day-card" href="{base_prefix}/{day_iso}.html">
-  <span>Open Daily Archive</span>
   <strong>{label}</strong>
+  <span>Open Daily Archive →</span>
 </a>""".strip()
 
     def _format_day(self, day_iso: str) -> str:
