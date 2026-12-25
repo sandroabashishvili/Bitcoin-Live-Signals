@@ -56,15 +56,15 @@ class OrderbookPageRenderer:
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/orderbook/#webpage",
-        "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/orderbook/",
+        "@id": "https://livetradingsignals.de/spot/dashboard/orderbook/#webpage",
+        "url": "https://livetradingsignals.de/spot/dashboard/orderbook/",
         "name": "Bitcoin Orderflow And Trade Pressure | Bitcoin Live Signals",
         "description": "Bitcoin orderflow pressure, delta, imbalance, and recent buy-versus-sell flow snapshots for Bitcoin Live Signals.",
         "isPartOf": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         },
         "about": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         }
       }""",
 )}

@@ -63,7 +63,7 @@ Mr.B besteht den Test nur, wenn er:
 
 ## Öffentliche Links
 
-- Dashboard: <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
+- Dashboard: <https://livetradingsignals.de/>
 - GitHub: <https://github.com/sandroabashishvili/Bitcoin-Live-Signals>
 - YouTube: <https://www.youtube.com/@BitcoinLiveSignalsOfficial>
 - Facebook: <https://www.facebook.com/BitcoinLiveSignalsOfficial/>

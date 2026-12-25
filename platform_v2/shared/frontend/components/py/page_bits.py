@@ -9,7 +9,7 @@ from .runtime_clock import render_runtime_clock_strip
 from .site_config import GA_MEASUREMENT_ID
 from platform_v2.shared.backend.runtime_store.spot import load_latest_document
 
-_SITE_ROOT = "https://sandro-abashishvili.de/Bitcoin-Live-Signals"
+_SITE_ROOT = "https://livetradingsignals.de"
 _DEFAULT_SOCIAL_IMAGE = f"{_SITE_ROOT}/assets/site-social-og.png"
 _SOCIAL_IMAGE_WIDTH = "1200"
 _SOCIAL_IMAGE_HEIGHT = "630"

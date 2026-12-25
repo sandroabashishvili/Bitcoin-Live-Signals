@@ -53,7 +53,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--font_regular", default="/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
     parser.add_argument("--font_bold", default="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
     parser.add_argument("--accent", default="#ff9900")
-    parser.add_argument("--site-url", default="https://sandro-abashishvili.de/Bitcoin-Live-Signals/")
+    parser.add_argument("--site-url", default="https://livetradingsignals.de/")
     parser.add_argument("--handles", nargs="*", default=["@SAbashishvili"])
     parser.add_argument("--audio", default=None, help="Optional audio path. If omitted, default ambient track is used when present.")
     parser.add_argument("--audio-vol", type=float, default=0.15)

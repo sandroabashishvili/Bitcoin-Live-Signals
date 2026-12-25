@@ -340,7 +340,7 @@ def collect_top_news(target_count: int = 12, *, resolve_images: bool = False, en
                     stats["rejected"]["separate_rights"] += 1
                     logger.warning("Entry with separate rights notice skipped: %s", item.link)
                     continue
-                item = replace(item, summary=(item.summary[:600] if policy.allow_summary else ""), license_url=("https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/" + policy.license_path) if policy.license_path else None)
+                item = replace(item, summary=(item.summary[:600] if policy.allow_summary else ""), license_url=("https://livetradingsignals.de/news/" + policy.license_path) if policy.license_path else None)
             stats["eligible"] += 1
             candidates.append((item, entry))
 

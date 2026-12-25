@@ -132,14 +132,14 @@ def test_invalid_index_is_not_silently_ignored(tmp_path):
 def test_cli_new_domain_and_preview():
     args = build_arg_parser().parse_args(["--date", "2026-08-24", "--preview"])
     assert args.preview
-    assert args.site_url == "https://sandro-abashishvili.de/Bitcoin-Live-Signals/"
+    assert args.site_url == "https://livetradingsignals.de/"
     assert args.duration == 23 and args.max_items == 3
     assert args.story_overrides is None
 
 
 def config(width=1080, height=1920, reserve=180):
     return RenderConfig("August 24, 2026", width, height, 23, 30, "ultrafast", "", 2,
-                        None, 0.5, "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
+                        None, 0.5, "https://livetradingsignals.de/",
                         "#ff9900", 17, reserve, FONT, FONT.replace(".ttf", "-Bold.ttf"))
 
 

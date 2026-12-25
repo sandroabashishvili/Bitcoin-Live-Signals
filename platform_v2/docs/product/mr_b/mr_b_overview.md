@@ -151,9 +151,9 @@ Safe wording:
 ## 10. Canonical public references
 
 - Dashboard:
-  <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
+  <https://livetradingsignals.de/>
 - About & Risk Disclosure:
-  <https://sandro-abashishvili.de/Bitcoin-Live-Signals/about/>
+  <https://livetradingsignals.de/about/>
 - GitHub:
   <https://github.com/sandroabashishvili/Bitcoin-Live-Signals>
 - YouTube:

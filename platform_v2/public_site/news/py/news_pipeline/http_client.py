@@ -17,7 +17,7 @@ import urllib.request
 logger = logging.getLogger(__name__)
 
 DEFAULT_TIMEOUT_SECONDS = 12
-USER_AGENT = "SmartSignalHub/1.0 (+https://sandro-abashishvili.de/Bitcoin-Live-Signals/)"
+USER_AGENT = "SmartSignalHub/1.0 (+https://livetradingsignals.de/)"
 SSL_CONTEXT = ssl.create_default_context()
 
 

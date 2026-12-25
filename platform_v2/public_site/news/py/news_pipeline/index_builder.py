@@ -147,22 +147,22 @@ class NewsIndexBuilder:
         "@graph": [
           {{
             "@type": "Organization",
-            "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
+            "@id": "https://livetradingsignals.de/#organization",
             "name": "Bitcoin Live Signals",
-            "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
+            "url": "https://livetradingsignals.de/",
             "description": "Bitcoin market analysis, simulated spot and futures strategies, and curated financial news."
           }},
           {{
             "@type": "CollectionPage",
-            "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/#collectionpage",
-            "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/news/",
+            "@id": "https://livetradingsignals.de/news/#collectionpage",
+            "url": "https://livetradingsignals.de/news/",
             "name": "Bitcoin News And Market Context | Bitcoin Live Signals",
             "description": "{html.escape(description, quote=True)}",
             "isPartOf": {{
-              "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+              "@id": "https://livetradingsignals.de/#organization"
             }},
             "about": {{
-              "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+              "@id": "https://livetradingsignals.de/#organization"
             }}
           }}
         ]

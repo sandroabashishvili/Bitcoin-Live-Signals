@@ -58,15 +58,15 @@ class PortfolioPageRenderer:
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/portfolio/#webpage",
-        "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/portfolio/",
+        "@id": "https://livetradingsignals.de/spot/dashboard/portfolio/#webpage",
+        "url": "https://livetradingsignals.de/spot/dashboard/portfolio/",
         "name": "Bitcoin Portfolio And Positions | Bitcoin Live Signals",
         "description": "Live Bitcoin capital state, open positions, confirmed exits, and realized portfolio outcomes inside Bitcoin Live Signals.",
         "isPartOf": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         },
         "about": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         }
       }""",
 )}

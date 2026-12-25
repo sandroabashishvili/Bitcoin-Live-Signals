@@ -59,15 +59,15 @@ class StrategyEdgePageRenderer:
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/strategy_edge/#webpage",
-        "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/strategy_edge/",
+        "@id": "https://livetradingsignals.de/spot/dashboard/strategy_edge/#webpage",
+        "url": "https://livetradingsignals.de/spot/dashboard/strategy_edge/",
         "name": "Bitcoin Strategy Edge | Bitcoin Live Signals",
         "description": "Signal-side strategy evaluation for Bitcoin: theoretical TP/SL outcomes, signal quality, and gate effectiveness inside Bitcoin Live Signals.",
         "isPartOf": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         },
         "about": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         }
       }""",
 )}

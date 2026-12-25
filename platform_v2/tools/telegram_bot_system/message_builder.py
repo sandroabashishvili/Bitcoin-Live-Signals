@@ -4,7 +4,7 @@ from datetime import UTC, datetime
 from html import escape
 
 
-SITE_URL = "https://sandro-abashishvili.de/Bitcoin-Live-Signals/"
+SITE_URL = "https://livetradingsignals.de/"
 
 
 def _short_position_id(position_id: str | None) -> str:

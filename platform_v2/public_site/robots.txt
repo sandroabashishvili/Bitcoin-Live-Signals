@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sandro-abashishvili.de/Bitcoin-Live-Signals/sitemap.xml
+Sitemap: https://livetradingsignals.de/sitemap.xml

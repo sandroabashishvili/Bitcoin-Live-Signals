@@ -57,15 +57,15 @@ class TradeOutcomesPageRenderer:
     schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/trade_outcomes/#webpage",
-        "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/trade_outcomes/",
+        "@id": "https://livetradingsignals.de/spot/dashboard/trade_outcomes/#webpage",
+        "url": "https://livetradingsignals.de/spot/dashboard/trade_outcomes/",
         "name": "Bitcoin Trade Outcomes | Bitcoin Live Signals",
         "description": "Execution-side trade results for Bitcoin: denied BUY setups, closed-trade outcomes, and gate effectiveness inside Bitcoin Live Signals.",
         "isPartOf": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         },
         "about": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         }
       }""",
 )}

@@ -58,7 +58,7 @@ Intro heading/date are fully visible at frame zero (no black fade-in); the outro
 remains visible to the end. Social platforms still control their cover selection.
 No expensive generated footage/backgrounds. Outro keeps the QR, then SmartSignalHub
 above the full product address. Both QR and address use `--site-url`, default:
-https://sandro-abashishvili.de/Bitcoin-Live-Signals/
+https://livetradingsignals.de/
 Fonts/images are local. Existing background music is optional.
 
 ## Checks

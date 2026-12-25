@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 
-DEFAULT_BASE_URL = "https://sandro-abashishvili.de/Bitcoin-Live-Signals"
+DEFAULT_BASE_URL = "https://livetradingsignals.de"
 _DAILY_NEWS_ARCHIVE_RE = re.compile(r"^news/archive/\d{4}-\d{2}-\d{2}\.html$")
 
 _EXCLUDED_PATHS = {

@@ -154,15 +154,15 @@ class ResourcesPageBuilder:
             schema_json_ld="""      {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/resources/#webpage",
-        "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/resources/",
+        "@id": "https://livetradingsignals.de/resources/#webpage",
+        "url": "https://livetradingsignals.de/resources/",
         "name": "Best Crypto Tools And Resources | Bitcoin Live Signals",
         "description": "Curated crypto tools, market resources, charts, research links, and practical references for Bitcoin Live Signals.",
         "isPartOf": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         },
         "about": {
-          "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+          "@id": "https://livetradingsignals.de/#organization"
         }
       }""",
         )

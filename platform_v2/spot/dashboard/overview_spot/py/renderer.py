@@ -59,22 +59,22 @@ class OverviewPageRenderer:
         "@graph": [
           {
             "@type": "Organization",
-            "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
+            "@id": "https://livetradingsignals.de/#organization",
             "name": "Bitcoin Live Signals",
-            "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
+            "url": "https://livetradingsignals.de/",
             "description": "Bitcoin signal tracking system with live market context, simulated Spot, Futures and Hedge strategies, and transparent runtime tracking."
           },
           {
             "@type": "WebPage",
-            "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/overview_spot/#webpage",
-            "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/spot/dashboard/overview_spot/",
+            "@id": "https://livetradingsignals.de/spot/dashboard/overview_spot/#webpage",
+            "url": "https://livetradingsignals.de/spot/dashboard/overview_spot/",
             "name": "Bitcoin Spot Signals, Entry/TP/SL & Portfolio | Bitcoin Live Signals",
             "description": "Live Bitcoin Spot signals by Bitcoin Live Signals with multi-timeframe context, Entry/TP/SL plans, daily runtime summary, and simulated portfolio tracking.",
             "isPartOf": {
-              "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#website"
+              "@id": "https://livetradingsignals.de/#website"
             },
             "about": {
-              "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+              "@id": "https://livetradingsignals.de/#organization"
             }
           }
         ]

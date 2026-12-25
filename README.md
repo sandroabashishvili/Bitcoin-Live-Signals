@@ -11,7 +11,7 @@ Einstiege, TP-/SL-Strukturen, Positionen und Ergebnisse sichtbar.
 
 *(Hinweis zur Namenshistorie: Der interne Entwicklungs-Codename und lokale Ordnername lautet `SmartSignalHub`; die einheitliche öffentliche Marke ist **Bitcoin Live Signals**.)*
 
-**Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://sandro-abashishvili.de/Bitcoin-Live-Signals/)
+**Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://livetradingsignals.de/)
 
 ## Architektur
 

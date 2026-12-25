@@ -61,7 +61,7 @@ presented as a promise of profit or as a finished financial service.
 - Portfolio:
   <https://sandro-abashishvili.de/>
 - Bitcoin Live Signals:
-  <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
+  <https://livetradingsignals.de/>
 - GitHub:
   <https://github.com/sandroabashishvili>
 - LinkedIn:

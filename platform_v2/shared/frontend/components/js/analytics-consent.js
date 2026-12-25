@@ -4,9 +4,11 @@
   const loader = document.currentScript;
   const measurementId = loader?.dataset.measurementId || "G-BMKYWEPNHB";
   const consentKey = "sandroAnalyticsConsentV1";
-  const productionHost = "sandro-abashishvili.de";
+  const productionHosts = new Set(["livetradingsignals.de", "www.livetradingsignals.de", "sandro-abashishvili.de"]);
   document.documentElement.dataset.analyticsConsentMode = "basic";
-  const privacyUrl = "/Bitcoin-Live-Signals/legal/datenschutz.html";
+  const privacyUrl = location.hostname.includes("livetradingsignals.de")
+    ? "/legal/datenschutz.html"
+    : "/Bitcoin-Live-Signals/legal/datenschutz.html";
   let banner = null;
   let analyticsLoaded = false;
 
@@ -25,7 +27,7 @@
   }
 
   function loadAnalytics() {
-    if (analyticsLoaded || location.hostname !== productionHost) return;
+    if (analyticsLoaded || !productionHosts.has(location.hostname)) return;
     analyticsLoaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };

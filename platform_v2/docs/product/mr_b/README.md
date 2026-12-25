@@ -44,7 +44,7 @@ für zukünftige Ergebnisse.
 ## Verlässliche öffentliche Links
 
 - Live-Dashboard:
-  <https://sandro-abashishvili.de/Bitcoin-Live-Signals/>
+  <https://livetradingsignals.de/>
 - GitHub:
   <https://github.com/sandroabashishvili/Bitcoin-Live-Signals>
 - YouTube:

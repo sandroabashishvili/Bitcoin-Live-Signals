@@ -63,22 +63,22 @@ class FuturesHedgeOverviewRenderer:
         "@graph": [
           {
             "@type": "Organization",
-            "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization",
+            "@id": "https://livetradingsignals.de/#organization",
             "name": "Bitcoin Live Signals",
-            "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/",
+            "url": "https://livetradingsignals.de/",
             "description": "Bitcoin signal tracking system with live market context, simulated Spot, Futures and Hedge strategies, and transparent runtime tracking."
           },
           {
             "@type": "WebPage",
-            "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/futures_hedge/dashboard/overview_hedge/#webpage",
-            "url": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/futures_hedge/dashboard/overview_hedge/",
+            "@id": "https://livetradingsignals.de/futures_hedge/dashboard/overview_hedge/#webpage",
+            "url": "https://livetradingsignals.de/futures_hedge/dashboard/overview_hedge/",
             "name": "Bitcoin Futures Hedge Strategy & Basket PnL | Bitcoin Live Signals",
             "description": "Independent Bitcoin Futures Hedge simulation with LONG and SHORT basket accounting, drawdown risk metrics, and equity delta history.",
             "isPartOf": {
-              "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#website"
+              "@id": "https://livetradingsignals.de/#website"
             },
             "about": {
-              "@id": "https://sandro-abashishvili.de/Bitcoin-Live-Signals/#organization"
+              "@id": "https://livetradingsignals.de/#organization"
             }
           }
         ]

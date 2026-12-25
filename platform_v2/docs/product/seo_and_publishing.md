@@ -2,7 +2,7 @@
 
 Updated: 2026-10-08 (local implementation and publication-checkout review).
 
-Public base: https://sandro-abashishvili.de/Bitcoin-Live-Signals/
+Public base: https://livetradingsignals.de/
 Repository: https://github.com/sandroabashishvili/Bitcoin-Live-Signals
 Local publication checkout: `/home/sandro/SmartSignalHub/publish/Bitcoin-Live-Signals`.
 

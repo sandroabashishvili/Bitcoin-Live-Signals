@@ -279,4 +279,4 @@ original research activation epoch were preserved. See the
 
 ## Publication identity
 
-The public base is `https://sandro-abashishvili.de/Bitcoin-Live-Signals/`. Dashboard paths retain their subsystem prefix. Canonical, Open Graph URL and JSON-LD page identity must agree with this final path. Public root-level Spot dashboard aliases are retired. See [SEO/publishing](seo_and_publishing.md).
+The public base is `https://livetradingsignals.de/`. Dashboard paths retain their subsystem prefix. Canonical, Open Graph URL and JSON-LD page identity must agree with this final path. Public root-level Spot dashboard aliases are retired. See [SEO/publishing](seo_and_publishing.md).
