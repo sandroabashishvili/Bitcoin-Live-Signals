@@ -24,6 +24,9 @@ class ResourcesPageBuilder:
     _TARGET_DIR = Path(__file__).resolve().parents[1]
     _TARGET_PATH = _TARGET_DIR / "index.html"
     _RESOURCE_CARDS_HTML = """          <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/price-monitoring.webp" alt="Price monitoring light prism illustration" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Price Monitoring</h2>
             <p class="resource-desc">Always double-check prices across at least two sources. Use TradingView for charts; CMC and CoinGecko for aggregated market data.</p>
             <ul>
@@ -34,6 +37,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/news-analytics.webp" alt="Financial media architecture at twilight" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>News &amp; Analytics</h2>
             <p class="resource-desc">Stay ahead of catalysts and narratives. Read across multiple outlets to reduce bias and catch early signals.</p>
             <ul>
@@ -44,6 +50,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/macro-rates.webp" alt="Central bank neoclassical columns at dusk" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Macro &amp; Rates</h2>
             <p class="resource-desc">Bitcoin reacts to liquidity, rates, and major scheduled events. This category helps you catch that bigger backdrop.</p>
             <ul>
@@ -54,6 +63,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/market-mood.webp" alt="Ocean waves under twilight storm clouds" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Market Mood</h2>
             <p class="resource-desc">Use sentiment gauges as quick context, not as standalone trading signals. They help frame fear, heat, and crowd bias.</p>
             <ul>
@@ -64,6 +76,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/exchanges.webp" alt="Financial district skyline reflected on dark water" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Cryptocurrency Exchanges</h2>
             <p class="resource-desc">Centralized exchanges are the usual fiat on/off ramps. Compare fees, regulation, and on-ramp methods for your region.</p>
             <ul>
@@ -74,6 +89,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/etf-flows.webp" alt="Amber and cyan optical light streams" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>ETF Flows</h2>
             <p class="resource-desc">Spot Bitcoin ETF flows matter because they often shape short-term narrative strength and institutional participation.</p>
             <ul>
@@ -84,6 +102,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/education-research.webp" alt="Study desk with brass lamp and notebooks" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Education &amp; Research</h2>
             <p class="resource-desc">Build your fundamentals: protocols, security models, and risk. Learn the why before you chase the yield.</p>
             <ul>
@@ -94,6 +115,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/security-tools.webp" alt="Brushed titanium security vault dial" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Security Tools</h2>
             <p class="resource-desc">Treat security as a stack: hardware wallet, cautious approvals, and on-chain data to verify flows.</p>
             <ul>
@@ -104,6 +128,9 @@ class ResourcesPageBuilder:
           </article>
 
           <article class="resource-card">
+            <figure class="resource-card-media">
+              <img src="./assets/communities-forums.webp" alt="Illuminated modern glass atrium at night" loading="lazy" width="768" height="432" />
+            </figure>
             <h2>Communities &amp; Forums</h2>
             <p class="resource-desc">Curate your feeds. Follow credible developers and analysts and keep a separate low-noise research account.</p>
             <ul>

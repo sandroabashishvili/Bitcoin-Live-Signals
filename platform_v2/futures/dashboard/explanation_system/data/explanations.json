@@ -19,7 +19,7 @@
     "details": [
       "5m reacts first and shows short-term pressure.",
       "15m is the main decision timeframe behind the Primary Signal on this page.",
-      "4h shows the broader backdrop behind the short-term move.",
+      "4h shows the broader backdrop behind the short-term move and carries the highest weight in MTF alignment (4h = 2.0, 15m = 1.5, 5m = 0.5).",
       "When these timeframes point in the same direction, the signal has cleaner support.",
       "When they disagree, the market picture is mixed and the setup is usually less convincing."
     ],

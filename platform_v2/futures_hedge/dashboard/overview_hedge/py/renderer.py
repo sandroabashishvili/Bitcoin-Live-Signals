@@ -210,9 +210,9 @@ class FuturesHedgeOverviewRenderer:
             ("Peak Capital", report.get("peak_equity_usdt"), "USDT", ""),
             ("Max Drawdown from Peak", report.get("max_drawdown_pct"), "%", "hedge.capital.max_drawdown"),
             ("Max Loss from Start", report.get("max_loss_from_start_pct"), "%", "hedge.capital.max_loss_from_start"),
-            ("Entry Capacity", self._next_entry_capacity_label(decision), "", ""),
-            ("Net Exposure", self._net_exposure_label(decision), "", ""),
-            ("Liquidation Risk", decision.get("liquidation_risk"), "", ""),
+            ("Entry Capacity", self._next_entry_capacity_label(decision), "", "hedge.capital.entry_capacity"),
+            ("Net Exposure", self._net_exposure_label(decision), "", "hedge.capital.net_exposure"),
+            ("Liquidation Risk", decision.get("liquidation_risk"), "", "hedge.capital.liquidation_risk"),
             ("Reset Count", snapshot.get("reset_count"), "", ""),
         )
         baseline = self._as_float(snapshot.get("starting_capital_usdt"))
