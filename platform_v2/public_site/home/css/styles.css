@@ -45,12 +45,12 @@ a {
 }
 
 .hero {
-  min-height: calc(100vh - 132px);
+  min-height: min(620px, calc(100vh - 132px));
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(480px, 1.1fr);
   gap: 42px;
   align-items: center;
-  padding: 54px 0 44px;
+  padding: 40px 0 44px;
 }
 
 .hero-copy {
@@ -69,10 +69,10 @@ a {
 }
 
 h1 {
-  max-width: 680px;
+  max-width: 640px;
   margin: 0;
-  font-size: clamp(48px, 6vw, 80px);
-  line-height: 0.98;
+  font-size: clamp(40px, 4.8vw, 64px);
+  line-height: 1.04;
   letter-spacing: -0.025em;
 }
 
@@ -134,9 +134,15 @@ h1 {
 }
 
 .button.secondary {
-  border: 1px solid rgba(149, 174, 207, 0.24);
-  background: rgba(255, 255, 255, 0.07);
-  color: var(--text);
+  border: 1px solid rgba(127, 179, 232, 0.28);
+  background: rgba(127, 179, 232, 0.08);
+  color: #dbeafe;
+}
+
+.button.secondary:hover,
+.button.secondary:focus-visible {
+  border-color: rgba(155, 200, 245, 0.55);
+  color: #ffffff;
 }
 
 .product-board {
