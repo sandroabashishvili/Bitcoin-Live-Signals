@@ -6,7 +6,11 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from platform_v2.shared.backend.persistence import read_market_series_safely
+from platform_v2.shared.backend.persistence import (
+    read_market_series_safely,
+    read_runtime_state,
+    write_runtime_state,
+)
 from platform_v2.shared.backend.runtime_store.futures import load_family_rows_all as load_futures_family_rows_all
 from platform_v2.futures_hedge.config import FuturesHedgeProfile, default_profile
 from platform_v2.futures_hedge.config import settings
@@ -26,25 +30,76 @@ from platform_v2.futures_hedge.services.portfolio import HedgeAccount, build_ent
 
 
 class FuturesHedgeReplayService:
-    """Replay Hedge basket accounting from confirmed Futures OPENED events."""
+    """Stateful incremental Hedge accounting backed by runtime_state (with full bootstrap fallback)."""
+
+    _STATE_KEY = "hedge_engine"
+    _STATE_VERSION = 1
 
     def __init__(self, *, profile: FuturesHedgeProfile | None = None) -> None:
         self._profile = profile or default_profile()
 
-    def build_report(self) -> dict[str, Any]:
+    def build_report(self, *, force_full_replay: bool = False) -> dict[str, Any]:
         triggers = self._load_entry_triggers()
         latest_mark = self._latest_mark_price(triggers)
-        account = HedgeAccount(profile=self._profile)
-        accepted_entries: list[dict[str, Any]] = []
-        basket_snapshots: list[dict[str, Any]] = []
-        equity_points: list[dict[str, Any]] = []
+        saved_state = None if force_full_replay else read_runtime_state(system="hedge", state_key=self._STATE_KEY)
+        incremental = isinstance(saved_state, dict) and saved_state.get("version") == self._STATE_VERSION
 
-        for trigger in triggers:
+        if incremental:
+            account = HedgeAccount.from_state_dict(saved_state, profile=self._profile)
+            accepted_entries: list[dict[str, Any]] = list(load_hedge_family_rows_all(HEDGE_ENTRIES_FAMILY))
+            basket_snapshots: list[dict[str, Any]] = list(load_hedge_family_rows_all(HEDGE_BASKET_SNAPSHOTS_FAMILY))
+            account.reset_events = list(load_hedge_family_rows_all(HEDGE_RESET_EVENTS_FAMILY))
+            account.skipped_entries = list(saved_state.get("skipped_entries") or [])
+            processed_ids: set[str] = {
+                str(pid) for pid in (saved_state.get("processed_source_ids") or []) if pid
+            }
+            for row in accepted_entries:
+                pid = str(row.get("source_position_id") or "")
+                if pid:
+                    processed_ids.add(pid)
+            last_ts = int(saved_state.get("last_processed_timestamp_ms") or 0)
+            pending_triggers = [
+                t for t in triggers
+                if (
+                    str(t.get("position_id") or "") not in processed_ids
+                    and (self._timestamp_ms(t) > last_ts or str(t.get("position_id") or ""))
+                )
+            ]
+            # Keep only strictly unseen position IDs (or newer timestamps if position_id absent)
+            pending_triggers = [
+                t for t in pending_triggers
+                if (str(t.get("position_id") or "") and str(t.get("position_id") or "") not in processed_ids)
+                or (not str(t.get("position_id") or "") and self._timestamp_ms(t) > last_ts)
+            ]
+        else:
+            account = HedgeAccount(profile=self._profile)
+            accepted_entries = []
+            basket_snapshots = []
+            processed_ids = set()
+            last_ts = 0
+            pending_triggers = triggers
+
+        equity_points: list[dict[str, Any]] = []
+        new_events_processed = 0
+
+        for trigger in pending_triggers:
             entry = build_entry_from_trigger(trigger=trigger, profile=self._profile)
             if entry is None:
                 continue
+            new_events_processed += 1
+            if entry.source_position_id:
+                processed_ids.add(entry.source_position_id)
+            if entry.timestamp_ms > last_ts:
+                last_ts = entry.timestamp_ms
             mark_price = entry.entry_price
-            if not account.can_open(entry=entry, mark_price=mark_price):
+            if account.at_position_cap() and account.used_margin_usdt > 0:
+                account.reset(
+                    mark_price=mark_price,
+                    timestamp_ms=entry.timestamp_ms,
+                    time_readable=entry.time_readable,
+                    reason="max_positions_cap",
+                )
+            elif not account.can_open(entry=entry, mark_price=mark_price):
                 if account.used_margin_usdt > 0:
                     account.reset(
                         mark_price=mark_price,
@@ -93,8 +148,10 @@ class FuturesHedgeReplayService:
                     "time_readable": entry.time_readable,
                     "mark_price": round(mark_price, 2),
                     "cash_usdt": snapshot["cash_usdt"],
-                    "equity_usdt": snapshot["equity_usdt"],
-                    "estimated_close_equity_usdt": snapshot["estimated_close_equity_usdt"],
+                    "vault_usdt": snapshot["vault_usdt"],
+                    "equity_usdt": snapshot["total_equity_usdt"],
+                    "working_equity_usdt": snapshot["equity_usdt"],
+                    "estimated_close_equity_usdt": snapshot["total_close_equity_usdt"],
                     "available_capital_usdt": snapshot["available_capital_usdt"],
                     "used_margin_usdt": snapshot["used_margin_usdt"],
                     "unrealized_pnl_usdt": snapshot["unrealized_pnl_usdt"],
@@ -108,11 +165,21 @@ class FuturesHedgeReplayService:
                     "timestamp_ms": entry.timestamp_ms,
                     "time_readable": entry.time_readable,
                     "mark_price": round(mark_price, 2),
-                    "equity_usdt": snapshot["equity_usdt"],
+                    "equity_usdt": snapshot["total_equity_usdt"],
+                    "working_equity_usdt": snapshot["equity_usdt"],
+                    "vault_usdt": snapshot["vault_usdt"],
                     "available_capital_usdt": snapshot["available_capital_usdt"],
                     "used_margin_usdt": snapshot["used_margin_usdt"],
                 }
             )
+
+        engine_state = {
+            "version": self._STATE_VERSION,
+            **account.to_state_dict(),
+            "last_processed_timestamp_ms": last_ts,
+            "processed_source_ids": sorted(processed_ids),
+            "skipped_entries": account.skipped_entries,
+        }
 
         final_snapshot = account.snapshot(mark_price=latest_mark)
         decision_summary = self._build_decision_summary(
@@ -167,6 +234,9 @@ class FuturesHedgeReplayService:
             "skipped_entries": account.skipped_entries,
             "equity_points": performance_points,
             "current_equity_point": current_equity_point,
+            "_engine_state": engine_state,
+            "_incremental_mode": incremental,
+            "_new_events_processed": new_events_processed,
             "limitations": [
                 "Liquidation Risk is a first-pass ROE-based visibility label, not an exchange liquidation model.",
                 "No funding fees yet.",
@@ -200,10 +270,15 @@ class FuturesHedgeReplayService:
             "reset_count": final_snapshot.get("reset_count", 0),
             "starting_capital_usdt": final_snapshot.get("starting_capital_usdt"),
             "cash_usdt": final_snapshot.get("cash_usdt"),
+            "vault_usdt": final_snapshot.get("vault_usdt", 0.0),
             "equity_usdt": final_snapshot.get("equity_usdt"),
+            "total_equity_usdt": final_snapshot.get("total_equity_usdt"),
             "estimated_close_equity_usdt": final_snapshot.get("estimated_close_equity_usdt"),
+            "total_close_equity_usdt": final_snapshot.get("total_close_equity_usdt"),
             "available_capital_usdt": final_snapshot.get("available_capital_usdt"),
             "used_margin_usdt": final_snapshot.get("used_margin_usdt"),
+            "open_positions_count": final_snapshot.get("open_positions_count"),
+            "max_total_positions": final_snapshot.get("max_total_positions"),
             "unrealized_pnl_usdt": final_snapshot.get("unrealized_pnl_usdt"),
             "realized_pnl_usdt": final_snapshot.get("realized_pnl_usdt"),
             "total_fees_usdt": final_snapshot.get("total_fees_usdt"),
@@ -230,14 +305,19 @@ class FuturesHedgeReplayService:
             "long_basket": final_snapshot.get("long_basket"),
             "short_basket": final_snapshot.get("short_basket"),
         }
-        replace_family_rows(HEDGE_ENTRIES_FAMILY, list(report.get("accepted_entries") or []))
-        replace_family_rows(HEDGE_BASKET_SNAPSHOTS_FAMILY, list(report.get("basket_snapshots") or []))
+        incremental_no_new = bool(report.get("_incremental_mode")) and int(report.get("_new_events_processed") or 0) == 0
+        if not incremental_no_new:
+            replace_family_rows(HEDGE_ENTRIES_FAMILY, list(report.get("accepted_entries") or []))
+            replace_family_rows(HEDGE_BASKET_SNAPSHOTS_FAMILY, list(report.get("basket_snapshots") or []))
+            reset_events = list(report.get("reset_events") or [])
+            reset_paths = replace_family_rows(HEDGE_RESET_EVENTS_FAMILY, reset_events)
+            if not reset_paths:
+                write_json(daily_json_path(HEDGE_RESET_EVENTS_FAMILY, generated_date), [])
         replace_family_rows(HEDGE_EQUITY_TIMELINE_FAMILY, list(report.get("equity_points") or []))
-        reset_events = list(report.get("reset_events") or [])
-        reset_paths = replace_family_rows(HEDGE_RESET_EVENTS_FAMILY, reset_events)
-        if not reset_paths:
-            write_json(daily_json_path(HEDGE_RESET_EVENTS_FAMILY, generated_date), [])
         replace_family_rows(HEDGE_DAILY_SUMMARIES_FAMILY, [daily_summary])
+        engine_state = report.get("_engine_state")
+        if isinstance(engine_state, dict):
+            write_runtime_state(system="hedge", state_key=self._STATE_KEY, payload=engine_state)
 
     def _load_entry_triggers(self) -> list[dict[str, Any]]:
         rows = [
@@ -306,9 +386,12 @@ class FuturesHedgeReplayService:
                 long_roe_pct=self._as_float(long_basket.get("roe_pct")),
                 short_roe_pct=self._as_float(short_basket.get("roe_pct")),
             ),
-            "if_closed_now_equity_usdt": final_snapshot.get("estimated_close_equity_usdt"),
+            "if_closed_now_equity_usdt": final_snapshot.get("total_close_equity_usdt"),
             "if_closed_now_return_pct": final_snapshot.get("estimated_close_return_pct"),
-            "reset_rule": "Reset only when the next Hedge entry cannot be opened from Hedge capital.",
+            "reset_rule": (
+                "Reset at 30 open positions or when Hedge capital cannot open the next entry; "
+                "post-reset profit above 3,000 USDT is locked in Profit Vault."
+            ),
             "mark_price": round(float(latest_mark or 0.0), 2),
         }
 
@@ -327,8 +410,10 @@ class FuturesHedgeReplayService:
             "timestamp_ms": timestamp_ms,
             "time_readable": time_readable,
             "mark_price": round(latest_mark, 2),
-            "equity_usdt": final_snapshot.get("equity_usdt"),
-            "estimated_close_equity_usdt": final_snapshot.get("estimated_close_equity_usdt"),
+            "equity_usdt": final_snapshot.get("total_equity_usdt"),
+            "working_equity_usdt": final_snapshot.get("equity_usdt"),
+            "vault_usdt": final_snapshot.get("vault_usdt", 0.0),
+            "estimated_close_equity_usdt": final_snapshot.get("total_close_equity_usdt"),
             "available_capital_usdt": final_snapshot.get("available_capital_usdt"),
             "used_margin_usdt": final_snapshot.get("used_margin_usdt"),
             "unrealized_pnl_usdt": final_snapshot.get("unrealized_pnl_usdt"),

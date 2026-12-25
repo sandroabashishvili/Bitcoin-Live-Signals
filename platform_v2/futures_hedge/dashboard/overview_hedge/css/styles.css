@@ -34,6 +34,58 @@
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
+.hedge-reset-detail-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.hedge-entry-row {
+  cursor: pointer;
+  transition: background-color 140ms ease;
+}
+
+.hedge-entry-row:hover,
+.hedge-entry-row:focus-visible {
+  background: color-mix(in oklab, var(--panel-2, #162231) 70%, transparent);
+  outline: none;
+}
+
+.hedge-entry-row[aria-expanded="true"] {
+  background: color-mix(in oklab, var(--panel-2, #162231) 90%, transparent);
+}
+
+.hedge-detail-row td {
+  padding: 12px 14px;
+  background: color-mix(in oklab, var(--bg, #0b121c) 65%, var(--panel, #111a26));
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 90%, transparent);
+}
+
+.hedge-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 16px;
+}
+
+.hedge-detail-item span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.hedge-detail-item strong {
+  font-size: 13px;
+  color: var(--text);
+}
+
+@media (max-width: 900px) {
+  .hedge-capital-grid,
+  .hedge-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .hedge-page .metric-card {
   min-height: 70px;
   padding: 10px 12px;

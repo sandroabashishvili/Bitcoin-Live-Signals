@@ -173,12 +173,52 @@
     ],
     "severity": "neutral"
   },
+  "hedge.capital.total_equity": {
+    "title": "Total Equity",
+    "summary": "Combined Hedge account value: Working Equity plus locked Profit Vault.",
+    "details": [
+      "Formula: Working Equity (active trading balance + unrealized PnL) plus Profit Vault.",
+      "Green means combined equity is above starting capital; red means below starting capital."
+    ],
+    "severity": "neutral"
+  },
+  "hedge.capital.profit_vault": {
+    "title": "Profit Vault",
+    "summary": "Realized post-reset profits above the 3,000 USDT working capital cap, locked permanently outside active margin.",
+    "details": [
+      "After each basket reset, any cash above 3,000 USDT is skimmed into Profit Vault.",
+      "Locked vault profits are never reused for new margin and cannot be lost in subsequent reset cycles.",
+      "If a reset finishes below 3,000 USDT, funds are not withdrawn back out of Profit Vault."
+    ],
+    "severity": "neutral"
+  },
+  "hedge.capital.working_equity": {
+    "title": "Working Equity",
+    "summary": "Active trading account equity currently at work in open Hedge baskets, excluding locked Profit Vault.",
+    "details": [
+      "Formula: working cash plus unrealized LONG and SHORT basket PnL.",
+      "Working cash is capped at 3,000 USDT after profitable resets; losses reduce working cash without touching Profit Vault."
+    ],
+    "severity": "neutral"
+  },
+  "hedge.resets.panel": {
+    "title": "Reset History",
+    "summary": "Completed Hedge basket resets where both LONG and SHORT baskets closed together at the current mark price.",
+    "details": [
+      "30-Pos Cap: triggered automatically when total open positions reach 30 before opening the next Hedge entry.",
+      "Margin Limit: triggered when available working capital cannot cover the margin and entry fee of the next entry.",
+      "Net PnL is gross basket PnL minus estimated exit fees; any post-reset cash above 3,000 USDT is locked into Profit Vault.",
+      "Click any reset row to inspect Gross PnL, Exit Fees, Equity Before Reset, and final LONG/SHORT basket metrics."
+    ],
+    "severity": "neutral"
+  },
   "hedge.entries.panel": {
     "title": "Hedge Entries",
     "summary": "Accepted Hedge entries copied from confirmed Futures OPENED events into the independent Hedge account.",
     "details": [
       "Each row has its own Hedge ID and source Futures position ID.",
       "These entries ignore the original Futures TP/SL lifecycle after being copied.",
+      "Click any entry row to inspect its Margin, Notional, Leverage, and exact Account/Basket state at entry time.",
       "The table defaults to the latest five entries and can show more rows from the selector."
     ],
     "severity": "neutral"

@@ -19,6 +19,8 @@ class FuturesHedgeProfile:
     leverage: int = settings.DEFAULT_LEVERAGE
     entry_fee_pct: float = settings.ENTRY_FEE_PCT
     exit_fee_pct: float = settings.EXIT_FEE_PCT
+    max_total_positions: int | None = settings.MAX_TOTAL_OPEN_POSITIONS
+    profit_vault_cap_usdt: float | None = settings.PROFIT_VAULT_WORKING_CAPITAL_USDT
 
     @property
     def position_notional_usdt(self) -> float:

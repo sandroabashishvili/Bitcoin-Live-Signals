@@ -17,6 +17,7 @@ from platform_v2.shared.backend.runtime_store.hedge import (
     HEDGE_DAILY_SUMMARIES_FAMILY,
     HEDGE_ENTRIES_FAMILY,
     HEDGE_EQUITY_TIMELINE_FAMILY,
+    HEDGE_RESET_EVENTS_FAMILY,
 )
 
 
@@ -41,6 +42,7 @@ class HedgeOverviewContentTests(unittest.TestCase):
             ],
             HEDGE_EQUITY_TIMELINE_FAMILY: [],
             HEDGE_DAILY_SUMMARIES_FAMILY: [self.summary],
+            HEDGE_RESET_EVENTS_FAMILY: [],
         }
         self.profile_patch = patch.object(content, "default_profile", return_value=self.profile)
         self.loader_patch = patch.object(

@@ -14,6 +14,7 @@ from .basket import HedgeBasket, HedgeEntry
 class HedgeAccount:
     profile: FuturesHedgeProfile
     cash_usdt: float = field(init=False)
+    vault_usdt: float = 0.0
     realized_pnl_usdt: float = 0.0
     total_entry_fees_usdt: float = 0.0
     total_exit_fees_usdt: float = 0.0
@@ -25,6 +26,14 @@ class HedgeAccount:
 
     def __post_init__(self) -> None:
         self.cash_usdt = self.profile.starting_capital_usdt
+
+    @property
+    def total_open_positions(self) -> int:
+        return self.long_basket.count + self.short_basket.count
+
+    def at_position_cap(self) -> bool:
+        cap = self.profile.max_total_positions
+        return cap is not None and self.total_open_positions >= cap
 
     @property
     def used_margin_usdt(self) -> float:
@@ -39,6 +48,9 @@ class HedgeAccount:
 
     def equity_usdt(self, mark_price: float) -> float:
         return self.cash_usdt + self.unrealized_pnl(mark_price)
+
+    def total_equity_usdt(self, mark_price: float) -> float:
+        return self.equity_usdt(mark_price) + self.vault_usdt
 
     def available_capital_usdt(self, mark_price: float) -> float:
         return self.equity_usdt(mark_price) - self.used_margin_usdt
@@ -64,6 +76,12 @@ class HedgeAccount:
         net_pnl = gross_pnl - exit_fees
         before_equity = self.equity_usdt(mark_price)
         self.cash_usdt += gross_pnl - exit_fees
+        vault_skimmed = 0.0
+        cap = self.profile.profit_vault_cap_usdt
+        if cap is not None and self.cash_usdt > cap:
+            vault_skimmed = self.cash_usdt - cap
+            self.vault_usdt += vault_skimmed
+            self.cash_usdt = cap
         self.realized_pnl_usdt += net_pnl
         self.total_exit_fees_usdt += exit_fees
         self.reset_count += 1
@@ -79,6 +97,8 @@ class HedgeAccount:
                 "net_pnl": round(net_pnl, 2),
                 "equity_before_reset": round(before_equity, 2),
                 "cash_after_reset": round(self.cash_usdt, 2),
+                "vault_skimmed_usdt": round(vault_skimmed, 2),
+                "vault_after_reset_usdt": round(self.vault_usdt, 2),
                 "long_basket": self.long_basket.snapshot(mark_price=mark_price, profile=self.profile),
                 "short_basket": self.short_basket.snapshot(mark_price=mark_price, profile=self.profile),
             }
@@ -88,26 +108,31 @@ class HedgeAccount:
 
     def snapshot(self, *, mark_price: float) -> dict[str, Any]:
         equity = self.equity_usdt(mark_price)
+        total_equity = equity + self.vault_usdt
         available = self.available_capital_usdt(mark_price)
         estimated_exit_fees = self.long_basket.exit_fee_usdt(self.profile) + self.short_basket.exit_fee_usdt(
             self.profile
         )
         estimated_close_equity = equity - estimated_exit_fees
+        total_close_equity = estimated_close_equity + self.vault_usdt
         return {
             "cash_usdt": round(self.cash_usdt, 2),
+            "vault_usdt": round(self.vault_usdt, 2),
             "equity_usdt": round(equity, 2),
+            "total_equity_usdt": round(total_equity, 2),
             "estimated_exit_fees_usdt": round(estimated_exit_fees, 4),
             "estimated_close_equity_usdt": round(estimated_close_equity, 2),
+            "total_close_equity_usdt": round(total_close_equity, 2),
             "starting_capital_usdt": round(self.profile.starting_capital_usdt, 2),
             "net_return_pct": round(
-                ((equity - self.profile.starting_capital_usdt) / self.profile.starting_capital_usdt * 100.0)
+                ((total_equity - self.profile.starting_capital_usdt) / self.profile.starting_capital_usdt * 100.0)
                 if self.profile.starting_capital_usdt > 0
                 else 0.0,
                 4,
             ),
             "estimated_close_return_pct": round(
                 (
-                    (estimated_close_equity - self.profile.starting_capital_usdt)
+                    (total_close_equity - self.profile.starting_capital_usdt)
                     / self.profile.starting_capital_usdt
                     * 100.0
                 )
@@ -117,6 +142,8 @@ class HedgeAccount:
             ),
             "available_capital_usdt": round(available, 2),
             "used_margin_usdt": round(self.used_margin_usdt, 2),
+            "open_positions_count": self.total_open_positions,
+            "max_total_positions": self.profile.max_total_positions,
             "unrealized_pnl_usdt": round(self.unrealized_pnl(mark_price), 2),
             "realized_pnl_usdt": round(self.realized_pnl_usdt, 2),
             "total_fees_usdt": round(self.total_fees_usdt, 4),
@@ -126,3 +153,32 @@ class HedgeAccount:
             "long_basket": self.long_basket.snapshot(mark_price=mark_price, profile=self.profile),
             "short_basket": self.short_basket.snapshot(mark_price=mark_price, profile=self.profile),
         }
+
+    def to_state_dict(self) -> dict[str, Any]:
+        return {
+            "cash_usdt": self.cash_usdt,
+            "vault_usdt": self.vault_usdt,
+            "realized_pnl_usdt": self.realized_pnl_usdt,
+            "total_entry_fees_usdt": self.total_entry_fees_usdt,
+            "total_exit_fees_usdt": self.total_exit_fees_usdt,
+            "reset_count": self.reset_count,
+            "long_entries": [entry.to_state_dict() for entry in self.long_basket.entries],
+            "short_entries": [entry.to_state_dict() for entry in self.short_basket.entries],
+        }
+
+    @classmethod
+    def from_state_dict(cls, state: dict[str, Any], *, profile: FuturesHedgeProfile) -> HedgeAccount:
+        account = cls(profile=profile)
+        account.cash_usdt = float(state.get("cash_usdt", profile.starting_capital_usdt))
+        account.vault_usdt = float(state.get("vault_usdt", 0.0))
+        account.realized_pnl_usdt = float(state.get("realized_pnl_usdt", 0.0))
+        account.total_entry_fees_usdt = float(state.get("total_entry_fees_usdt", 0.0))
+        account.total_exit_fees_usdt = float(state.get("total_exit_fees_usdt", 0.0))
+        account.reset_count = int(state.get("reset_count", 0))
+        for raw in state.get("long_entries") or []:
+            if isinstance(raw, dict):
+                account.long_basket.add_entry(HedgeEntry.from_state_dict(raw))
+        for raw in state.get("short_entries") or []:
+            if isinstance(raw, dict):
+                account.short_basket.add_entry(HedgeEntry.from_state_dict(raw))
+        return account

@@ -143,6 +143,17 @@ def _latest_spot_mark(symbol: str, timeframe: str = "15m") -> float | None:
     return _as_float(rows[-1].get("close"))
 
 
+def _hedge_total_equity(hedge: dict[str, Any]) -> float | None:
+    total = _as_float(hedge.get("total_equity_usdt"))
+    if total is not None:
+        return total
+    working = _as_float(hedge.get("equity_usdt"))
+    if working is None:
+        return None
+    vault = _as_float(hedge.get("vault_usdt")) or 0.0
+    return working + vault
+
+
 def build_capital_snapshot_reply() -> str:
     spot_payload = load_latest_spot_document(SPOT_METRICS_FAMILY)
     futures_payload = load_latest_futures_document(FUTURES_METRICS_FAMILY)
@@ -150,7 +161,8 @@ def build_capital_snapshot_reply() -> str:
     futures = futures_payload if isinstance(futures_payload, dict) else {}
     hedge = _load_latest_hedge_summary()
 
-    hedge_equity = _as_float(hedge.get("equity_usdt"))
+    hedge_equity = _hedge_total_equity(hedge)
+    hedge_vault = _as_float(hedge.get("vault_usdt")) or 0.0
     hedge_starting_capital = _as_float(hedge.get("starting_capital_usdt"))
     hedge_net_pnl = None
     hedge_return_pct = None
@@ -161,7 +173,7 @@ def build_capital_snapshot_reply() -> str:
         "<b>Bitcoin Live Signals · Capital</b>\n\n"
         f"Spot: Equity {_money(_as_float(spot.get('equity')))} | Available {_money(_as_float(spot.get('available_balance')))} | PnL {_signed_money(_as_float(spot.get('total_net_pnl')))}\n"
         f"Futures: Equity {_money(_as_float(futures.get('equity')))} | Available {_money(_as_float(futures.get('available_balance')))} | PnL {_signed_money(_as_float(futures.get('total_net_pnl')))}\n"
-        f"Hedge: Equity {_money(hedge_equity)} | Available {_money(_as_float(hedge.get('available_capital_usdt')))} | Margin {_money(_as_float(hedge.get('used_margin_usdt')))} | PnL {_signed_money(hedge_net_pnl)}"
+        f"Hedge: Equity {_money(hedge_equity)} | Vault {_money(hedge_vault)} | Available {_money(_as_float(hedge.get('available_capital_usdt')))} | PnL {_signed_money(hedge_net_pnl)}"
     )
 
 
@@ -195,14 +207,18 @@ def build_futures_reply() -> str:
 
 def build_hedge_reply() -> str:
     hedge = _load_latest_hedge_summary()
-    equity = _as_float(hedge.get("equity_usdt"))
+    total_equity = _hedge_total_equity(hedge)
+    working_equity = _as_float(hedge.get("equity_usdt"))
+    vault = _as_float(hedge.get("vault_usdt")) or 0.0
     starting = _as_float(hedge.get("starting_capital_usdt"))
-    pnl = equity - starting if equity is not None and starting is not None else None
+    pnl = total_equity - starting if total_equity is not None and starting is not None else None
     return (
         "<b>Bitcoin Live Signals · Hedge</b>\n"
         f"Date: <b>{_h(hedge.get('date') or hedge.get('as_of_date') or '—')}</b>\n\n"
         f"{_line_money('Starting Capital', starting)}\n"
-        f"{_line_money('Open Equity', equity)}\n"
+        f"{_line_money('Total Equity', total_equity)}\n"
+        f"{_line_money('Profit Vault', vault)}\n"
+        f"{_line_money('Working Equity', working_equity)}\n"
         f"{_line_money('Available Capital', _as_float(hedge.get('available_capital_usdt')))}\n"
         f"{_line_money('Used Margin', _as_float(hedge.get('used_margin_usdt')))}\n"
         f"{_line_money('Total Net PnL', pnl, signed=True)}\n"
@@ -238,7 +254,8 @@ def build_summary_reply() -> str:
     futures = futures_payload if isinstance(futures_payload, dict) else {}
     hedge = _load_latest_hedge_summary()
 
-    hedge_equity = _as_float(hedge.get("equity_usdt"))
+    hedge_equity = _hedge_total_equity(hedge)
+    hedge_vault = _as_float(hedge.get("vault_usdt")) or 0.0
     hedge_starting_capital = _as_float(hedge.get("starting_capital_usdt"))
     hedge_net_pnl = None
     hedge_return_pct = None
@@ -253,6 +270,7 @@ def build_summary_reply() -> str:
     if known_pnls:
         total_pnl = sum(known_pnls)
 
+    vault_suffix = f" (Vault {_money(hedge_vault)})" if hedge_vault > 0 else ""
     return (
         "<b>Bitcoin Live Signals Summary</b>\n"
         f"Total: <b>{_pnl_icon(total_pnl)} {_signed_money(total_pnl)}</b>\n\n"
@@ -261,7 +279,7 @@ def build_summary_reply() -> str:
         f"Futures: <b>{_pnl_icon(futures_pnl)} {_signed_money(futures_pnl)}</b> | "
         f"Equity {_money(_as_float(futures.get('equity')))} | Open {_h(_as_int(futures.get('open_positions')) or 0)}\n"
         f"Hedge: <b>{_pnl_icon(hedge_net_pnl)} {_signed_money(hedge_net_pnl)}</b> | "
-        f"Equity {_money(hedge_equity)} | Return {_signed_pct(hedge_return_pct)}\n\n"
+        f"Equity {_money(hedge_equity)}{vault_suffix} | Return {_signed_pct(hedge_return_pct)}\n\n"
         f"Risk: <b>{_h(hedge.get('liquidation_risk') or '—')}</b> | "
         f"Exposure: <b>{_h(_hedge_exposure_label(hedge))}</b>"
     )

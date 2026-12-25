@@ -33,6 +33,33 @@ class HedgeEntry:
             "entry_fee_usdt": round(self.entry_fee_usdt, 4),
         }
 
+    def to_state_dict(self) -> dict[str, Any]:
+        return {
+            "source_position_id": self.source_position_id,
+            "side": self.side,
+            "timestamp_ms": self.timestamp_ms,
+            "time_readable": self.time_readable,
+            "entry_price": self.entry_price,
+            "margin_usdt": self.margin_usdt,
+            "notional_usdt": self.notional_usdt,
+            "quantity": self.quantity,
+            "entry_fee_usdt": self.entry_fee_usdt,
+        }
+
+    @classmethod
+    def from_state_dict(cls, data: dict[str, Any]) -> HedgeEntry:
+        return cls(
+            source_position_id=str(data.get("source_position_id") or ""),
+            side=str(data.get("side") or "").upper(),
+            timestamp_ms=_as_int(data.get("timestamp_ms")),
+            time_readable=str(data.get("time_readable") or ""),
+            entry_price=_as_float(data.get("entry_price")),
+            margin_usdt=_as_float(data.get("margin_usdt")),
+            notional_usdt=_as_float(data.get("notional_usdt")),
+            quantity=_as_float(data.get("quantity")),
+            entry_fee_usdt=_as_float(data.get("entry_fee_usdt")),
+        )
+
 
 @dataclass
 class HedgeBasket:

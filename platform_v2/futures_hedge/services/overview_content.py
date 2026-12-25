@@ -16,6 +16,7 @@ from platform_v2.shared.backend.runtime_store.hedge import (
     HEDGE_DAILY_SUMMARIES_FAMILY,
     HEDGE_ENTRIES_FAMILY,
     HEDGE_EQUITY_TIMELINE_FAMILY,
+    HEDGE_RESET_EVENTS_FAMILY,
     load_family_rows_all,
 )
 from platform_v2.futures_hedge.services.replay import FuturesHedgeReplayService
@@ -29,6 +30,7 @@ class FuturesHedgeOverviewContentService:
         basket_snapshots = load_family_rows_all(HEDGE_BASKET_SNAPSHOTS_FAMILY)
         equity_timeline = load_family_rows_all(HEDGE_EQUITY_TIMELINE_FAMILY)
         daily_summaries = load_family_rows_all(HEDGE_DAILY_SUMMARIES_FAMILY)
+        reset_events = load_family_rows_all(HEDGE_RESET_EVENTS_FAMILY)
         if not daily_summaries:
             return FuturesHedgeReplayService().build_report()
 
@@ -38,6 +40,7 @@ class FuturesHedgeOverviewContentService:
         ):
             return FuturesHedgeReplayService().build_report()
         entries.sort(key=self._timestamp_ms, reverse=True)
+        reset_events.sort(key=self._timestamp_ms, reverse=True)
         equity_history = basket_snapshots or equity_timeline
         equity_stats = self._equity_timeline_stats(equity_history)
         if latest_summary.get("drawdown_definition") == DEFINITION:
@@ -56,11 +59,18 @@ class FuturesHedgeOverviewContentService:
 
         final_snapshot = {
             "cash_usdt": latest_summary.get("cash_usdt"),
+            "vault_usdt": latest_summary.get("vault_usdt", 0.0),
             "equity_usdt": latest_summary.get("equity_usdt"),
+            "total_equity_usdt": latest_summary.get("total_equity_usdt", latest_summary.get("equity_usdt")),
             "estimated_close_equity_usdt": latest_summary.get("estimated_close_equity_usdt"),
+            "total_close_equity_usdt": latest_summary.get(
+                "total_close_equity_usdt", latest_summary.get("estimated_close_equity_usdt")
+            ),
             "starting_capital_usdt": latest_summary.get("starting_capital_usdt"),
             "available_capital_usdt": latest_summary.get("available_capital_usdt"),
             "used_margin_usdt": latest_summary.get("used_margin_usdt"),
+            "open_positions_count": latest_summary.get("open_positions_count"),
+            "max_total_positions": latest_summary.get("max_total_positions", settings.MAX_TOTAL_OPEN_POSITIONS),
             "unrealized_pnl_usdt": latest_summary.get("unrealized_pnl_usdt"),
             "realized_pnl_usdt": latest_summary.get("realized_pnl_usdt"),
             "total_fees_usdt": latest_summary.get("total_fees_usdt"),
@@ -102,12 +112,18 @@ class FuturesHedgeOverviewContentService:
                 "side_imbalance_side": latest_summary.get("side_imbalance_side"),
                 "side_imbalance_ratio": latest_summary.get("side_imbalance_ratio"),
                 "liquidation_risk": latest_summary.get("liquidation_risk"),
-                "if_closed_now_equity_usdt": latest_summary.get("estimated_close_equity_usdt"),
-                "reset_rule": "Reset only when the next Hedge entry cannot be opened from Hedge capital.",
+                "if_closed_now_equity_usdt": latest_summary.get(
+                    "total_close_equity_usdt", latest_summary.get("estimated_close_equity_usdt")
+                ),
+                "reset_rule": (
+                    "Reset at 30 open positions or when Hedge capital cannot open the next entry; "
+                    "post-reset profit above 3,000 USDT is locked in Profit Vault."
+                ),
                 "mark_price": latest_summary.get("final_mark_price"),
             },
             "final_snapshot": final_snapshot,
             "entries": entries,
+            "reset_events": reset_events,
             "equity_chart_rows": self._equity_chart_rows(equity_history),
             "basket_chart_rows": basket_snapshots,
             **risk,
