@@ -11,7 +11,7 @@ Einstiege, TP-/SL-Strukturen, Positionen und Ergebnisse sichtbar.
 
 *(Hinweis zur Namenshistorie: Der interne Entwicklungs-Codename und lokale Ordnername lautet `SmartSignalHub`; die einheitliche öffentliche Marke ist **Bitcoin Live Signals**.)*
 
-**Live:** [sandro-abashishvili.de/Bitcoin-Live-Signals](https://livetradingsignals.de/)
+**Live:** [livetradingsignals.de](https://livetradingsignals.de/)
 
 ## Architektur
 
@@ -22,16 +22,16 @@ flowchart LR
     B --> D["News & Telegram Layer<br/>Curated Crypto News · Bot Alerts"]
     C --> E["Static Dashboard Publisher<br/>HTML · ECharts · Sitemap & SEO"]
     D --> E
-    E --> F["GitHub Pages (gh-pages)<br/>sandro-abashishvili.de/Bitcoin-Live-Signals"]
+    E --> F["Hetzner VPS (Caddy HTTPS)<br/>livetradingsignals.de"]
 ```
 
 ## Projekt und Veröffentlichung
 
-Der Entwicklungsordner enthält den öffentlichen Quellcode von `Bitcoin-Live-Signals` auf `main`.
-Es enthält Python-Code, Generatoren, Tests, Dokumentation und statische Ressourcen.
-`publish/Bitcoin-Live-Signals` bleibt ein separates öffentliches Git-Repository
-für die erzeugte Website auf `gh-pages`. Änderungen am Quellcode veröffentlichen
-nicht automatisch die Website.
+Der Entwicklungsordner enthält den öffentlichen Quellcode von `Bitcoin-Live-Signals` auf `main`
+(Python-Code, Generatoren, Tests, Dokumentation und statische Ressourcen).
+Die Produktiv-Plattform läuft 24/7 auf einem eigenen Linux-VPS (Hetzner Cloud, `systemd` + Caddy HTTPS)
+unter [livetradingsignals.de](https://livetradingsignals.de/). Änderungen am lokalen Quellcode
+veröffentlichen nicht automatisch die Produktiv-Website.
 
 `.env`, Zugangsdaten, virtuelle Umgebungen, SQLite-Datenbanken, Logs, Caches
 und erzeugte Laufzeitdateien werden nicht versioniert. Git ersetzt keine
