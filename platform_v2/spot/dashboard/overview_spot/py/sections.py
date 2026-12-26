@@ -68,13 +68,15 @@ def render_timeframe_cards(renderer: Any, payload: dict[str, Any]) -> str:
             continue
         timeframe_label = str(card.get("label") or "—")
         tf_signal = str(card.get("signal") or "NO_SIGNAL")
+        tf_display = tf_signal.replace("_", " ")
+        pill_cls = "tf-pill-buy" if tf_signal in {"BUY", "LONG"} else "tf-pill-sell" if tf_signal in {"SELL", "SHORT"} else "tf-pill-neutral"
         stats_html = render_timeframe_stats(renderer, card=card)
         cards.append(
             f"""
                 <article class="timeframe-card">
                   <div class="timeframe-card-head">
                     <span>{renderer.escape(timeframe_label)}</span>
-                    <h3 class="{renderer.value_class(tf_signal)}">{renderer.escape(tf_signal)}</h3>
+                    <span class="tf-signal-pill {pill_cls}">{renderer.escape(tf_display)}</span>
                   </div>
                   <p class="timeframe-role">{renderer.escape(card.get('role') or 'Market context for this timeframe.')}</p>
                   <div class="timeframe-stats">{stats_html}</div>
@@ -82,6 +84,24 @@ def render_timeframe_cards(renderer: Any, payload: dict[str, Any]) -> str:
                 """
         )
     return "".join(cards)
+
+
+def _render_equity_summary_chips(payload: dict[str, Any]) -> str:
+    from platform_v2.shared.backend.chart_payloads import build_equity_chart_payload
+    chart = build_equity_chart_payload(payload.get("equity_chart_rows") or [])
+    rows = chart.get("rows") or []
+    if not rows:
+        return ""
+    current_pct = float(rows[-1]["delta_pct"])
+    peak_pct = float(chart["max_point"][1]) if chart.get("max_point") else current_pct
+    low_pct = float(chart["min_point"][1]) if chart.get("min_point") else current_pct
+    cur_cls = "value-green" if current_pct > 0 else "value-red" if current_pct < 0 else "value-muted"
+    return f"""
+          <div class="chart-stat-chips" aria-label="Equity summary">
+            <span class="chart-stat-chip"><span>Current</span><strong class="{cur_cls}">{current_pct:+.2f}%</strong></span>
+            <span class="chart-stat-chip"><span>Peak</span><strong class="value-green">{peak_pct:+.2f}%</strong></span>
+            <span class="chart-stat-chip"><span>Low</span><strong class="value-red">{low_pct:+.2f}%</strong></span>
+          </div>"""
 
 
 def render_main_grid(
@@ -92,15 +112,11 @@ def render_main_grid(
 ) -> str:
     return f"""
       <section class="grid">
-        <article class="panel overview-primary-panel overview-panel-with-note">
+        <article class="panel overview-primary-panel">
           <div class="panel-head">
             {render_panel_heading("Primary Signal", explanation_key="overview.primary_signal.panel")}
           </div>
-          {render_panel_intro("Current Bitcoin signal, price, and trade readiness.")}
-          <div id="primary-signal-grid" class="metric-grid overview-metric-grid">
-            {renderer.render_primary_signal(payload)}
-          </div>
-          {render_panel_note('See <a class="panel-note-link" href="../portfolio/">Portfolio</a> for open positions, closed trades, and portfolio outcomes.')}
+          {renderer.render_primary_signal(payload)}
         </article>
 
         <article class="panel overview-context-panel">
@@ -113,40 +129,10 @@ def render_main_grid(
           </div>
         </article>
 
-        <article class="panel overview-snapshot-panel">
-          <div class="panel-head">
-            {render_panel_heading("Portfolio Snapshot", explanation_key="overview.portfolio_snapshot.panel")}
-          </div>
-          {render_panel_intro("Equity, return pace, net return, and open exposure.")}
-          <div class="metric-grid overview-metric-grid">
-            {renderer.render_portfolio_snapshot(payload)}
-          </div>
-        </article>
-
-        <article class="panel overview-snapshot-panel">
-          <div class="panel-head">
-            {render_panel_heading("Trade Outcomes Snapshot", explanation_key="overview.trade_outcomes_snapshot.panel")}
-          </div>
-          {render_panel_intro("Closed-trade totals, hit distribution, and force-close activity.")}
-          <div class="metric-grid overview-metric-grid">
-            {renderer.render_trade_outcomes_snapshot(payload)}
-          </div>
-        </article>
-
-        <article class="panel overview-strategy-panel overview-panel-with-note">
-          <div class="panel-head">
-            {render_panel_heading("Strategy Snapshot", explanation_key="overview.strategy_snapshot.panel")}
-          </div>
-          {render_panel_intro("Full-history signal mix and conversion, aligned with Strategy Edge.")}
-          <div class="metric-grid overview-metric-grid">
-            {renderer.render_strategy_snapshot(payload)}
-          </div>
-          {render_panel_note('See <a class="panel-note-link" href="../strategy_edge/">Strategy Edge</a> for full signal-side diagnostics.')}
-        </article>
-
         <article class="panel overview-compact-chart-panel chart-panel">
-          <div class="panel-head">
+          <div class="panel-head chart-head-with-stats">
             {render_panel_heading("Equity Δ% from Start", explanation_key="overview.equity_chart.panel")}
+            {_render_equity_summary_chips(payload)}
           </div>
           {render_panel_intro("Equity drift from starting capital across recorded daily metric snapshots.")}
           <div class="chart-shell">

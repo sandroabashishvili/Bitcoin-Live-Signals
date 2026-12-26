@@ -4,13 +4,14 @@
 def render_runtime_clock_strip() -> str:
     return """
           <div class="runtime-clock-strip" aria-label="Runtime clock">
-            <span class="runtime-clock-item">
-              <span class="runtime-clock-label">System Clock</span>
+            <span class="runtime-clock-item runtime-clock-item-live">
+              <span class="runtime-clock-label"><span class="live-dot" aria-hidden="true"></span>System Clock</span>
               <strong class="runtime-clock-value" data-system-time>--:--:--</strong>
             </span>
-            <span class="runtime-clock-item">
+            <span class="runtime-clock-item runtime-clock-item-countdown">
               <span class="runtime-clock-label">Next Signal Incoming</span>
               <strong class="runtime-clock-value" data-next-signal-countdown>--:--</strong>
+              <span class="countdown-track" aria-hidden="true"><span class="countdown-fill" data-next-signal-bar></span></span>
             </span>
           </div>
 """
@@ -22,6 +23,7 @@ def render_runtime_clock_script() -> str:
       (() => {
         const systemTimeNode = document.querySelector('[data-system-time]');
         const countdownNode = document.querySelector('[data-next-signal-countdown]');
+        const countdownBar = document.querySelector('[data-next-signal-bar]');
         if (!systemTimeNode || !countdownNode) {
           return;
         }
@@ -44,8 +46,15 @@ def render_runtime_clock_script() -> str:
           const minutes = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
           const seconds = String(totalSeconds % 60).padStart(2, '0');
           countdownNode.textContent = `${minutes}:${seconds}`;
-          countdownNode.classList.toggle('countdown-safe', totalSeconds > 300);
-          countdownNode.classList.toggle('countdown-urgent', totalSeconds <= 300);
+          const isSafe = totalSeconds > 300;
+          countdownNode.classList.toggle('countdown-safe', isSafe);
+          countdownNode.classList.toggle('countdown-urgent', !isSafe);
+          if (countdownBar) {
+            const pct = Math.min(100, Math.max(2, ((900 - totalSeconds) / 900) * 100));
+            countdownBar.style.width = `${pct.toFixed(1)}%`;
+            countdownBar.classList.toggle('countdown-safe', isSafe);
+            countdownBar.classList.toggle('countdown-urgent', !isSafe);
+          }
         };
 
         update();

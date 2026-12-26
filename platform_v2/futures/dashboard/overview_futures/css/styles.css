@@ -259,3 +259,313 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Modern human-first Primary Signal Hero, Timeframe Pills & Chart Summary */
+.signal-hero-card {
+  display: grid;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
+}
+
+.signal-hero-card.signal-state-buy {
+  border-color: rgba(105, 210, 143, 0.34);
+  background: linear-gradient(135deg, rgba(105, 210, 143, 0.09), rgba(255, 255, 255, 0.015) 60%);
+}
+
+.signal-hero-card.signal-state-short {
+  border-color: rgba(255, 123, 123, 0.34);
+  background: linear-gradient(135deg, rgba(255, 123, 123, 0.09), rgba(255, 255, 255, 0.015) 60%);
+}
+
+.signal-hero-card.signal-state-standby {
+  border-color: rgba(142, 168, 193, 0.22);
+  background: linear-gradient(135deg, rgba(142, 168, 193, 0.07), rgba(255, 255, 255, 0.015) 60%);
+}
+
+.signal-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.signal-hero-status {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.signal-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+.signal-pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--muted);
+}
+
+.signal-state-buy .signal-status-pill {
+  color: var(--green);
+  border-color: rgba(105, 210, 143, 0.42);
+  background: rgba(105, 210, 143, 0.12);
+}
+
+.signal-state-buy .signal-pill-dot {
+  background: var(--green);
+  box-shadow: 0 0 10px rgba(105, 210, 143, 0.7);
+}
+
+.signal-state-short .signal-status-pill {
+  color: var(--red);
+  border-color: rgba(255, 123, 123, 0.42);
+  background: rgba(255, 123, 123, 0.12);
+}
+
+.signal-state-short .signal-pill-dot {
+  background: var(--red);
+  box-shadow: 0 0 10px rgba(255, 123, 123, 0.7);
+}
+
+.signal-state-standby .signal-status-pill {
+  color: var(--amber);
+  border-color: rgba(255, 197, 100, 0.30);
+  background: rgba(255, 197, 100, 0.09);
+}
+
+.signal-state-standby .signal-pill-dot {
+  background: var(--amber);
+}
+
+.signal-hero-summary {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: color-mix(in oklab, var(--text) 88%, var(--muted));
+}
+
+.signal-hero-price {
+  display: grid;
+  justify-items: end;
+  gap: 3px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.signal-price-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.signal-price-value {
+  font-size: 28px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.signal-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.signal-plan-cell {
+  display: grid;
+  gap: 5px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.signal-plan-cell > span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.signal-plan-cell strong {
+  font-size: 17px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.signal-standby-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.signal-standby-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.signal-standby-item > span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.signal-standby-item strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.signal-meta-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.signal-meta-times {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.signal-meta-times strong {
+  color: color-mix(in oklab, var(--text) 85%, var(--muted));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.signal-meta-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.tf-signal-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.tf-pill-buy {
+  color: var(--green);
+  border-color: rgba(105, 210, 143, 0.36);
+  background: rgba(105, 210, 143, 0.12);
+}
+
+.tf-pill-sell {
+  color: var(--red);
+  border-color: rgba(255, 123, 123, 0.36);
+  background: rgba(255, 123, 123, 0.12);
+}
+
+.tf-pill-neutral {
+  color: var(--muted);
+  border-color: rgba(142, 168, 193, 0.24);
+  background: rgba(142, 168, 193, 0.08);
+}
+
+.chart-head-with-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.chart-stat-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chart-stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12px;
+}
+
+.chart-stat-chip > span {
+  color: var(--muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 10.5px;
+}
+
+.chart-stat-chip > strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+@media (max-width: 720px) {
+  .signal-hero-card {
+    padding: 14px;
+  }
+
+  .signal-hero-price {
+    width: 100%;
+    justify-items: start;
+  }
+
+  .signal-price-value {
+    font-size: 24px;
+  }
+
+  .signal-plan-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
