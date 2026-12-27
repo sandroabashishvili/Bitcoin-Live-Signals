@@ -10,22 +10,16 @@ from .subscribers import SUBSCRIBERS_PATH, list_subscribers
 
 
 BOT_COMMANDS: list[dict[str, str]] = [
-    {"command": "start", "description": "Enable Bitcoin Live Signals alerts"},
-    {"command": "status", "description": "Check whether alerts are active"},
-    {"command": "summary", "description": "Show short Spot/Futures/Hedge summary"},
-    {"command": "health", "description": "Check runtime and data health"},
-    {"command": "spot", "description": "Show Spot account snapshot"},
-    {"command": "futures", "description": "Show Futures account snapshot"},
-    {"command": "hedge", "description": "Show Hedge account snapshot"},
-    {"command": "capital", "description": "Show Spot/Futures/Hedge capital snapshot"},
-    {"command": "positions", "description": "Show Spot/Futures/Hedge positions"},
-    {"command": "stop", "description": "Disable Bitcoin Live Signals alerts"},
-    {"command": "help", "description": "Show available bot commands"},
+    {"command": "menu", "description": "Open main menu"},
+    {"command": "signal", "description": "Latest 15m Spot & Futures signal"},
+    {"command": "positions", "description": "Show open positions"},
+    {"command": "settings", "description": "Alert settings (Spot / Futures / Hedge)"},
+    {"command": "stop", "description": "Pause alerts"},
 ]
 
 
 def _build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Run or inspect the SmartSignalHub Telegram bot skeleton.")
+    parser = argparse.ArgumentParser(description="Run or inspect the SmartSignalHub Telegram bot.")
     parser.add_argument("--poll-once", action="store_true", help="Poll Telegram updates once and exit.")
     parser.add_argument("--run-forever", action="store_true", help="Continuously poll Telegram updates.")
     parser.add_argument("--status", action="store_true", help="Print local Telegram bot status and subscriber count.")
@@ -36,8 +30,10 @@ def _build_parser() -> argparse.ArgumentParser:
 def _print_status() -> None:
     subscribers = list_subscribers()
     active_count = sum(1 for row in subscribers if row.get("status") == "active")
+    admins = sorted(getattr(settings, "TELEGRAM_ADMIN_CHAT_IDS", frozenset()))
     print(f"Telegram enabled: {settings.TELEGRAM_BOT_ENABLED}")
     print(f"Bot token configured: {bool(settings.TELEGRAM_BOT_TOKEN.strip())}")
+    print(f"Admin chat IDs: {admins}")
     print(f"Subscribers file: {SUBSCRIBERS_PATH}")
     print(f"Subscribers total: {len(subscribers)}")
     print(f"Subscribers active: {active_count}")

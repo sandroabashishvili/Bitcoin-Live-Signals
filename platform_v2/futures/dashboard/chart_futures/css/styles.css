@@ -1,0 +1,13 @@
+@import url("../../../../shared/frontend/components/css/styles.css");
+
+.page.chart-page-shell {
+  max-width: 1480px;
+}
+
+.overview-live-chart-panel {
+  grid-column: 1 / -1;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}

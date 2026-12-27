@@ -18,6 +18,7 @@ from platform_v2.futures.services.simulation.models import FuturesCycleSummary
 from platform_v2.tools.telegram_bot_system.message_builder import (
     build_position_closed_message,
     build_signal_opened_message,
+    build_trade_alert_markup,
 )
 from platform_v2.tools.telegram_bot_system.notifier import broadcast_message
 
@@ -248,7 +249,11 @@ class FuturesTelegramNotificationService:
 
     @staticmethod
     def _broadcast(message: str) -> bool:
-        result = broadcast_message(message)
+        result = broadcast_message(
+            message,
+            channel="futures",
+            reply_markup=build_trade_alert_markup("Futures"),
+        )
         return int(result.get("sent", 0)) > 0
 
     @staticmethod

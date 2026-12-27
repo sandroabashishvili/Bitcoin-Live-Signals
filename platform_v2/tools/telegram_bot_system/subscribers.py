@@ -8,10 +8,24 @@ from typing import Any
 
 STATE_DIR = Path(__file__).resolve().parent / "state"
 SUBSCRIBERS_PATH = STATE_DIR / "subscribers.json"
+ALERT_CHANNELS = ("spot", "futures", "hedge")
 
 
 def _utc_now_iso() -> str:
     return datetime.now(tz=timezone.utc).replace(microsecond=0).isoformat()
+
+
+def _default_alerts() -> dict[str, bool]:
+    return {channel: True for channel in ALERT_CHANNELS}
+
+
+def _normalize_alerts(raw: Any) -> dict[str, bool]:
+    prefs = _default_alerts()
+    if isinstance(raw, dict):
+        for channel in ALERT_CHANNELS:
+            if channel in raw:
+                prefs[channel] = bool(raw[channel])
+    return prefs
 
 
 def _load_payload(path: Path) -> list[dict[str, Any]]:
@@ -42,14 +56,38 @@ def list_subscribers(path: Path = SUBSCRIBERS_PATH) -> list[dict[str, Any]]:
     return _load_payload(path)
 
 
-def list_active_chat_ids(path: Path = SUBSCRIBERS_PATH) -> list[int]:
+def get_subscriber(chat_id: int, path: Path = SUBSCRIBERS_PATH) -> dict[str, Any] | None:
+    for row in _load_payload(path):
+        if row.get("chat_id") == chat_id:
+            return row
+    return None
+
+
+def get_alert_prefs(chat_id: int, path: Path = SUBSCRIBERS_PATH) -> dict[str, bool]:
+    row = get_subscriber(chat_id, path=path)
+    if not row:
+        return _default_alerts()
+    return _normalize_alerts(row.get("alerts"))
+
+
+def list_active_chat_ids(
+    path: Path = SUBSCRIBERS_PATH,
+    *,
+    channel: str | None = None,
+) -> list[int]:
     active_ids: list[int] = []
+    normalized_channel = channel.strip().lower() if isinstance(channel, str) and channel.strip() else None
     for row in _load_payload(path):
         if row.get("status") != "active":
             continue
         chat_id = row.get("chat_id")
-        if isinstance(chat_id, int):
-            active_ids.append(chat_id)
+        if not isinstance(chat_id, int):
+            continue
+        if normalized_channel in ALERT_CHANNELS:
+            prefs = _normalize_alerts(row.get("alerts"))
+            if not prefs.get(normalized_channel, True):
+                continue
+        active_ids.append(chat_id)
     return active_ids
 
 
@@ -71,6 +109,7 @@ def upsert_subscriber(
             row["username"] = username
         if first_name is not None:
             row["first_name"] = first_name
+        row["alerts"] = _normalize_alerts(row.get("alerts"))
         _store_payload(path, rows)
         return row
     row = {
@@ -78,12 +117,36 @@ def upsert_subscriber(
         "username": username,
         "first_name": first_name,
         "status": "active",
+        "alerts": _default_alerts(),
         "created_at": now_iso,
         "updated_at": now_iso,
     }
     rows.append(row)
     _store_payload(path, rows)
     return row
+
+
+def toggle_alert_pref(
+    chat_id: int,
+    channel: str,
+    *,
+    path: Path = SUBSCRIBERS_PATH,
+) -> dict[str, bool]:
+    normalized = channel.strip().lower()
+    if normalized not in ALERT_CHANNELS:
+        return get_alert_prefs(chat_id, path=path)
+    rows = _load_payload(path)
+    now_iso = _utc_now_iso()
+    for row in rows:
+        if row.get("chat_id") != chat_id:
+            continue
+        prefs = _normalize_alerts(row.get("alerts"))
+        prefs[normalized] = not prefs[normalized]
+        row["alerts"] = prefs
+        row["updated_at"] = now_iso
+        _store_payload(path, rows)
+        return prefs
+    return _default_alerts()
 
 
 def deactivate_subscriber(chat_id: int, path: Path = SUBSCRIBERS_PATH) -> bool:

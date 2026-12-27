@@ -16,24 +16,32 @@ from platform_v2.shared.backend.persistence import read_runtime_state, write_run
 from platform_v2.shared.runtime_warnings import warn_runtime_fallback
 
 from .handlers import (
+    handle_callback,
     handle_capital,
     handle_futures,
-    handle_help,
     handle_health,
     handle_hedge,
+    handle_help,
     handle_positions,
+    handle_recent,
+    handle_settings,
+    handle_signal,
+    handle_spot,
     handle_start,
     handle_status,
     handle_stop,
+    handle_subscribers,
     handle_summary,
-    handle_spot,
 )
+from .notifier import answer_callback_query
 
 _NEXT_FETCH_ALLOWED_AT = 0.0
 _CONSECUTIVE_FAILURES = 0
 _WARNING_THROTTLE_SECONDS = 300.0
 _LAST_WARNING_AT_BY_KEY: dict[str, float] = {}
 _NETWORK_BACKOFF_SECONDS = (2.0, 5.0, 10.0, 20.0, 30.0, 60.0)
+_USER_RATE_LIMIT_SECONDS = 1.5
+_LAST_USER_EVENT_AT: dict[int, float] = {}
 _LISTENER_LOCK_PATH = Path(__file__).resolve().parent / "state" / "listener.lock"
 _POLL_STATE_SYSTEM = "telegram"
 _POLL_STATE_KEY = "polling"
@@ -129,12 +137,27 @@ def _warn_fetch_fallback_once_per_window(
     )
 
 
+def _is_rate_limited(chat_id: int) -> bool:
+    admins = getattr(settings, "TELEGRAM_ADMIN_CHAT_IDS", frozenset())
+    if chat_id in admins:
+        return False
+    now = time.monotonic()
+    last = _LAST_USER_EVENT_AT.get(chat_id, 0.0)
+    if now - last < _USER_RATE_LIMIT_SECONDS:
+        return True
+    _LAST_USER_EVENT_AT[chat_id] = now
+    return False
+
+
 def fetch_updates(offset: int | None = None, *, timeout: int = 10) -> list[dict[str, Any]]:
     global _CONSECUTIVE_FAILURES, _NEXT_FETCH_ALLOWED_AT
     now = time.monotonic()
     if now < _NEXT_FETCH_ALLOWED_AT:
         time.sleep(_NEXT_FETCH_ALLOWED_AT - now)
-    payload: dict[str, Any] = {"timeout": str(timeout)}
+    payload: dict[str, Any] = {
+        "timeout": str(timeout),
+        "allowed_updates": json.dumps(["message", "callback_query"]),
+    }
     if offset is not None:
         payload["offset"] = str(offset)
     try:
@@ -170,6 +193,38 @@ def handle_update(update: dict[str, Any]) -> int | None:
     if not isinstance(update_id, int):
         return None
 
+    callback = update.get("callback_query")
+    if isinstance(callback, dict):
+        cb_id = callback.get("id")
+        cb_data = callback.get("data")
+        cb_msg = callback.get("message")
+        sender = callback.get("from")
+        if (
+            isinstance(cb_id, str)
+            and isinstance(cb_data, str)
+            and isinstance(cb_msg, dict)
+            and isinstance(cb_msg.get("chat"), dict)
+            and isinstance(cb_msg["chat"].get("id"), int)
+            and isinstance(cb_msg.get("message_id"), int)
+        ):
+            chat_id = cb_msg["chat"]["id"]
+            if _is_rate_limited(chat_id):
+                answer_callback_query(cb_id, "Please wait a moment")
+                return update_id
+            username = sender.get("username") if isinstance(sender, dict) else None
+            first_name = sender.get("first_name") if isinstance(sender, dict) else None
+            handled = handle_callback(
+                chat_id,
+                message_id=cb_msg["message_id"],
+                callback_query_id=cb_id,
+                data=cb_data,
+                username=username if isinstance(username, str) else None,
+                first_name=first_name if isinstance(first_name, str) else None,
+            )
+            if not handled:
+                return -1
+        return update_id
+
     message = update.get("message")
     if not isinstance(message, dict):
         return update_id
@@ -182,6 +237,9 @@ def handle_update(update: dict[str, Any]) -> int | None:
     text = message.get("text")
     if not isinstance(text, str):
         return update_id
+    if _is_rate_limited(chat_id):
+        return update_id
+
     sender = message.get("from")
     username = sender.get("username") if isinstance(sender, dict) else None
     first_name = sender.get("first_name") if isinstance(sender, dict) else None
@@ -189,11 +247,21 @@ def handle_update(update: dict[str, Any]) -> int | None:
     command = text.strip().split(maxsplit=1)[0].lower().split("@", 1)[0]
     handled = True
     if command == "/start":
-        handled = handle_start(chat_id, username=username if isinstance(username, str) else None, first_name=first_name if isinstance(first_name, str) else None)
+        handled = handle_start(
+            chat_id,
+            username=username if isinstance(username, str) else None,
+            first_name=first_name if isinstance(first_name, str) else None,
+        )
     elif command == "/stop":
         handled = handle_stop(chat_id)
-    elif command == "/status":
+    elif command in {"/status", "/menu"}:
         handled = handle_status(chat_id)
+    elif command == "/signal":
+        handled = handle_signal(chat_id)
+    elif command == "/recent":
+        handled = handle_recent(chat_id)
+    elif command == "/settings":
+        handled = handle_settings(chat_id)
     elif command == "/summary":
         handled = handle_summary(chat_id)
     elif command == "/capital":
@@ -202,6 +270,8 @@ def handle_update(update: dict[str, Any]) -> int | None:
         handled = handle_positions(chat_id)
     elif command == "/health":
         handled = handle_health(chat_id)
+    elif command == "/subscribers":
+        handled = handle_subscribers(chat_id)
     elif command == "/spot":
         handled = handle_spot(chat_id)
     elif command == "/futures":

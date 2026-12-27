@@ -104,6 +104,22 @@ def _render_equity_summary_chips(payload: dict[str, Any]) -> str:
           </div>"""
 
 
+def _render_timeframe_alignment_badge(payload: dict[str, Any]) -> str:
+    cards = payload.get("timeframe_context_cards") or []
+    bulls = sum(1 for c in cards if str(c.get("signal") or "").upper() in {"BUY", "LONG"})
+    bears = sum(1 for c in cards if str(c.get("signal") or "").upper() in {"SELL", "SHORT"})
+    total = len(cards) or 3
+    if bulls > bears and bulls >= 2:
+        cls, text = "tf-align-bull", f"{bulls}/{total} Bullish · Momentum building"
+    elif bulls == 1 and bears == 0:
+        cls, text = "tf-align-neutral", f"1/{total} Bullish · Waiting for confirmation"
+    elif bears > bulls:
+        cls, text = "tf-align-bear", f"{bears}/{total} Bearish · Caution on longs"
+    else:
+        cls, text = "tf-align-neutral", f"0/{total} Aligned · Market sideways"
+    return f'<span class="tf-alignment-badge {cls}">{text}</span>'
+
+
 def render_main_grid(
     renderer: Any,
     payload: dict[str, Any],
@@ -114,14 +130,15 @@ def render_main_grid(
       <section class="grid">
         <article class="panel overview-primary-panel">
           <div class="panel-head">
-            {render_panel_heading("Primary Signal", explanation_key="overview.primary_signal.panel")}
+            {render_panel_heading("Live Signal", explanation_key="overview.primary_signal.panel")}
           </div>
           {renderer.render_primary_signal(payload)}
         </article>
 
         <article class="panel overview-context-panel">
-          <div class="panel-head">
+          <div class="panel-head chart-head-with-stats">
             {render_panel_heading("Timeframe Context", explanation_key="overview.signal_context.panel")}
+            {_render_timeframe_alignment_badge(payload)}
           </div>
           {render_panel_intro("Fast, primary, and higher-timeframe context in one view.")}
           <div class="timeframe-grid overview-timeframe-grid">

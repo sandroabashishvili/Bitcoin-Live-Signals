@@ -1,6 +1,6 @@
 # Frontend Pages
 
-Status: `active baseline - updated 2026-12-25`
+Status: `active baseline - updated 2026-12-27`
 
 Created: `2026-05-19`
 
@@ -23,7 +23,8 @@ platform_v2/public_site/robots.txt
 ## Spot Dashboard
 
 ```text
-platform_v2/spot/dashboard/overview_spot/
+platform_v2/spot/dashboard/overview_spot/     (tab: Signals)
+platform_v2/spot/dashboard/chart_spot/        (tab: Chart · live BTCUSDT candlesticks)
 platform_v2/spot/dashboard/portfolio/
 platform_v2/spot/dashboard/trade_outcomes/
 platform_v2/spot/dashboard/strategy_edge/
@@ -33,7 +34,8 @@ platform_v2/spot/dashboard/orderbook/
 ## Futures Dashboard
 
 ```text
-platform_v2/futures/dashboard/overview_futures/
+platform_v2/futures/dashboard/overview_futures/     (tab: Signals)
+platform_v2/futures/dashboard/chart_futures/        (tab: Chart · live BTCUSDT candlesticks)
 platform_v2/futures/dashboard/portfolio_futures/
 platform_v2/futures/dashboard/trade_outcomes_futures/
 platform_v2/futures/dashboard/strategy_edge_futures/
@@ -55,7 +57,9 @@ deployment boundary is recorded under **Hedge content ownership** below.
 
 ## Page Responsibilities
 
-Overview: compact current system state and snapshots from deeper pages.
+Signals (`overview_spot` / `overview_futures`): human-first Live Signal hero card (`ACTIVE`, `FILTERED`, `MONITORING`), Entry/TP/SL with `%` and visual Risk:Reward bar, `Open Live Chart →` CTA, `Timeframe Context` with alignment badge, and `Equity Δ% from Start`.
+
+Chart (`chart_spot` / `chart_futures`): interactive TradingView `Lightweight Charts` BTCUSDT candlestick chart (`5m/15m/1h/4h/1d`, `EMA 20/50/200`, `Vol`, Binance-style left drawing rail + Style Bar, Spotlight `Position Box` on click, collapsible 5-row paginated positions table, and silent 15m cycle-aligned `HEAD` auto-refresh preserving zoom and drawings). Shared widget lives in `platform_v2/shared/frontend/charts/live_candle_chart/`.
 
 Portfolio: open/closed positions, capital snapshot, expandable row details.
 
@@ -86,7 +90,7 @@ Shared helpers render:
 - page head/meta/OG tags
 - global navigation
 - dashboard subnavigation
-- runtime clock strip
+- runtime clock strip + 15m cycle-aligned `HEAD` auto-refresh (`runtime_clock.py`, skips Chart pages)
 - site footer
 - metric formatting
 
@@ -129,7 +133,8 @@ Resources
 Spot/Futures dashboard subnavigation:
 
 ```text
-Overview
+Signals
+Chart
 Portfolio
 Trade
 Strategy

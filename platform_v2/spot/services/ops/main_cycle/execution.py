@@ -3,6 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from platform_v2.spot.domain.models.position import PositionRecord
+from platform_v2.spot.dashboard.chart_spot import ChartSpotPageService
 from platform_v2.spot.dashboard.orderbook import OrderbookPageService
 from platform_v2.spot.dashboard.overview_spot import OverviewPageService
 from platform_v2.spot.dashboard.portfolio import PortfolioPageService
@@ -32,6 +33,7 @@ class MainCycleExecutionService:
         position_batch_update_service: PositionBatchUpdateService | None = None,
         metrics_summary_service: MetricsSummaryService | None = None,
         overview_page_service: OverviewPageService | None = None,
+        chart_page_service: ChartSpotPageService | None = None,
         portfolio_page_service: PortfolioPageService | None = None,
         trade_outcomes_page_service: TradeOutcomesPageService | None = None,
         strategy_edge_page_service: StrategyEdgePageService | None = None,
@@ -48,6 +50,7 @@ class MainCycleExecutionService:
         )
         self._metrics_summary_service = metrics_summary_service or MetricsSummaryService()
         self._overview_page_service = overview_page_service or OverviewPageService()
+        self._chart_page_service = chart_page_service or ChartSpotPageService()
         self._portfolio_page_service = portfolio_page_service or PortfolioPageService()
         self._trade_outcomes_page_service = trade_outcomes_page_service or TradeOutcomesPageService()
         self._strategy_edge_page_service = (
@@ -159,6 +162,7 @@ class MainCycleExecutionService:
 
     def _refresh_pages(self, *, symbol: str, timeframe: str) -> None:
         self._overview_page_service.build_and_store(symbol=symbol)
+        self._chart_page_service.build_and_store()
         self._portfolio_page_service.build_and_store()
         self._trade_outcomes_page_service.build_and_store()
         self._strategy_edge_page_service.build_and_store()

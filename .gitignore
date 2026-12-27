@@ -50,6 +50,8 @@ portfolio_projects/
 /platform_v2/spot/dashboard/*/index.html
 /platform_v2/futures/dashboard/*/index.html
 /platform_v2/futures_hedge/dashboard/*/index.html
+/platform_v2/spot/dashboard/chart_spot/data/
+/platform_v2/futures/dashboard/chart_futures/data/
 /platform_v2/public_site/assets/news/
 /platform_v2/public_site/news/archive/
 /platform_v2/public_site/news/data/

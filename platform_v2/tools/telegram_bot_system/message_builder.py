@@ -2,9 +2,15 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 from html import escape
+from typing import Any
 
 
 SITE_URL = "https://livetradingsignals.de/"
+SPOT_CHART_URL = f"{SITE_URL}spot/dashboard/chart_spot/"
+FUTURES_CHART_URL = f"{SITE_URL}futures/dashboard/chart_futures/"
+SPOT_SIGNALS_URL = f"{SITE_URL}spot/dashboard/overview_spot/"
+FUTURES_SIGNALS_URL = f"{SITE_URL}futures/dashboard/overview_futures/"
+HEDGE_URL = f"{SITE_URL}futures_hedge/dashboard/overview_hedge/"
 
 
 def _short_position_id(position_id: str | None) -> str:
@@ -36,14 +42,17 @@ def _pnl_icon(value: float | None) -> str:
 def _money(value: float | None) -> str:
     if value is None:
         return "—"
-    return f"${value:.2f}"
+    return f"${value:,.2f}"
 
 
 def _signed_money(value: float | None) -> str:
     if value is None:
         return "—"
-    sign = "+" if value > 0 else ""
-    return f"{sign}${value:.2f}"
+    if value > 0:
+        return f"+${value:,.2f}"
+    if value < 0:
+        return f"-${abs(value):,.2f}"
+    return "$0.00"
 
 
 def _signed_pct(value: float | None) -> str:
@@ -65,7 +74,7 @@ def _format_event_time_utc(event_time: str | None) -> str:
         return "—"
     if text.isdigit():
         try:
-            return datetime.fromtimestamp(int(text) / 1000, tz=UTC).strftime("%Y-%m-%d %H:%M:%S UTC")
+            return datetime.fromtimestamp(int(text) / 1000, tz=UTC).strftime("%Y-%m-%d %H:%M UTC")
         except (ValueError, OSError):
             return text
     normalized = text.replace(" ", "T")
@@ -75,7 +84,7 @@ def _format_event_time_utc(event_time: str | None) -> str:
             parsed = parsed.replace(tzinfo=UTC)
         else:
             parsed = parsed.astimezone(UTC)
-        return parsed.strftime("%Y-%m-%d %H:%M:%S UTC")
+        return parsed.strftime("%Y-%m-%d %H:%M UTC")
     except ValueError:
         return text
 
@@ -104,55 +113,76 @@ def _build_snapshot_block(
     unrealized_text = f"{_pnl_icon(unrealized_pnl)} {_signed_money(unrealized_pnl)}"
     return (
         "<b>Account</b>\n"
-        f"Equity {equity_text} | PnL {net_pnl_text} | Open {open_text}\n"
-        f"Available {available_text} | Unrealized {unrealized_text} | Exposure {exposure_text}"
+        f"Equity: <b>{equity_text}</b>\n"
+        f"Net PnL: <b>{net_pnl_text}</b>\n"
+        f"Available: <b>{available_text}</b>\n"
+        f"Unrealized: <b>{unrealized_text}</b>\n"
+        f"Exposure: <b>{exposure_text}</b>\n"
+        f"Open Positions: <b>{open_text}</b>"
     )
 
 
 def build_start_reply() -> str:
     return (
-        "Bitcoin Live Signals alerts are now enabled.\n\n"
-        "You will receive live 15-minute simulated trade alerts in this chat.\n"
-        f"Website: {SITE_URL}\n"
-        f"About & Risk Disclosure: {SITE_URL}about/\n\n"
-        "Simulated paper-trading alerts only — educational use, not financial advice.\n"
-        "Use /status to check your subscription, /stop to disable alerts, or /help to see available commands."
+        "<b>Bitcoin Live Signals</b> · Alerts Enabled\n\n"
+        "You will receive real-time 15-minute simulated BTC/USDT trade alerts here.\n"
+        "Use the buttons below to inspect live signals, open positions, or customize which alerts you receive.\n\n"
+        "<i>Simulated paper-trading alerts for educational purposes only. Not financial advice.</i>\n"
+        f'<a href="{SITE_URL}">Website</a> · '
+        f'<a href="{SITE_URL}about/">About &amp; Risk</a> · '
+        f'<a href="{SITE_URL}privacy/">Privacy</a>'
     )
 
 
 def build_stop_reply() -> str:
-    return "Bitcoin Live Signals alerts are now disabled. Use /start to enable them again."
-
-
-def build_status_reply(*, active: bool) -> str:
-    if active:
-        return (
-            "Your Bitcoin Live Signals Telegram alerts are active.\n"
-            f"Website: {SITE_URL}"
-        )
     return (
-        "Your Bitcoin Live Signals Telegram alerts are not active. Use /start to enable them.\n"
-        f"Website: {SITE_URL}"
+        "🔕 <b>Alerts Paused</b>\n\n"
+        "You will no longer receive trade alerts. Use /start or the button below to resume anytime."
     )
 
 
-def build_help_reply() -> str:
+def build_status_reply(*, active: bool, prefs: dict[str, bool] | None = None) -> str:
+    if not active:
+        return (
+            "🔕 <b>Bitcoin Live Signals · Paused</b>\n"
+            "Alerts are currently paused. Tap below to resume live 15m alerts.\n"
+            f'<a href="{SITE_URL}">livetradingsignals.de</a>'
+        )
+    prefs_line = ""
+    if prefs:
+        enabled = [name.capitalize() for name in ("spot", "futures", "hedge") if prefs.get(name, True)]
+        channels_text = ", ".join(enabled) if enabled else "None (all muted)"
+        prefs_line = f"\nChannels: <b>{_h(channels_text)}</b>"
     return (
-        "<b>Bitcoin Live Signals</b> · Command guide\n\n"
-        "<b>Overview</b>\n"
-        "/summary — short account overview\n"
-        "/health — runtime/data health\n\n"
-        "<b>Details</b>\n"
-        "/spot — Spot account snapshot\n"
-        "/futures — Futures account snapshot\n"
-        "/hedge — Hedge account snapshot\n"
-        "/capital — capital and PnL by system\n"
-        "/positions — currently open positions\n\n"
+        "🔔 <b>Bitcoin Live Signals · Active</b>"
+        f"{prefs_line}\n"
+        f'<a href="{SITE_URL}">livetradingsignals.de</a>'
+    )
+
+
+def build_help_reply(*, is_admin: bool = False) -> str:
+    admin_block = ""
+    if is_admin:
+        admin_block = (
+            "\n\n<b>Admin</b>\n"
+            "/health — runtime freshness &amp; listener status\n"
+            "/subscribers — subscriber list &amp; preferences"
+        )
+    return (
+        "<b>Bitcoin Live Signals</b> · Commands\n\n"
+        "<b>Live Market</b>\n"
+        "/signal — latest 15m Spot &amp; Futures signal + MTF\n"
+        "/positions — currently open positions\n"
+        "/recent — last 5 closed trades\n\n"
+        "<b>Accounts</b>\n"
+        "/summary — compact Spot/Futures/Hedge overview\n"
+        "/spot · /futures · /hedge — detailed account stats\n"
+        "/capital — capital comparison\n\n"
         "<b>Alerts</b>\n"
-        "/start — enable alerts\n"
-        "/stop — disable alerts\n"
-        "/status — check alert status\n\n"
-        f"Website: {SITE_URL}"
+        "/settings — choose Spot / Futures / Hedge alerts\n"
+        "/start · /stop · /status — manage subscription"
+        f"{admin_block}\n\n"
+        f'<a href="{SITE_URL}">livetradingsignals.de</a>'
     )
 
 
@@ -160,24 +190,130 @@ def build_access_denied_reply() -> str:
     return "⛔ Access is not enabled for this chat. Use /start first or contact the administrator."
 
 
-def build_onboarding_markup(*, active: bool) -> dict[str, object]:
-    if active:
-        keyboard = [
-            [{"text": "/status"}, {"text": "/help"}],
-            [{"text": "/summary"}, {"text": "/capital"}],
-            [{"text": "/health"}, {"text": "/positions"}],
-            [{"text": "/spot"}, {"text": "/futures"}, {"text": "/hedge"}],
-            [{"text": "/stop"}],
-        ]
-    else:
-        keyboard = [
-            [{"text": "/start"}, {"text": "/help"}],
-        ]
+def build_admin_only_reply() -> str:
+    return "🔒 This command is restricted to administrators."
+
+
+def build_remove_reply_keyboard() -> dict[str, Any]:
+    return {"remove_keyboard": True}
+
+
+def build_main_menu_markup(*, active: bool = True, is_admin: bool = False) -> dict[str, Any]:
+    if not active:
+        return {
+            "inline_keyboard": [
+                [{"text": "🔔 Resume Alerts", "callback_data": "toggle:active"}],
+                [{"text": "📈 Live Charts", "url": FUTURES_CHART_URL}],
+            ]
+        }
+    rows: list[list[dict[str, str]]] = [
+        [
+            {"text": "⚡ Live Signal", "callback_data": "menu:signal"},
+            {"text": "📌 Positions", "callback_data": "menu:positions"},
+        ],
+        [
+            {"text": "📊 Summary", "callback_data": "menu:summary"},
+            {"text": "🧾 Recent Trades", "callback_data": "menu:recent"},
+        ],
+        [
+            {"text": "⚙️ Alert Settings", "callback_data": "menu:settings"},
+            {"text": "📈 Live Chart", "url": FUTURES_CHART_URL},
+        ],
+    ]
+    if is_admin:
+        rows.append(
+            [
+                {"text": "🩺 Health", "callback_data": "menu:health"},
+                {"text": "👥 Subscribers", "callback_data": "menu:subscribers"},
+            ]
+        )
+    return {"inline_keyboard": rows}
+
+
+def build_view_markup(
+    *,
+    refresh_action: str,
+    chart_url: str | None = None,
+    is_admin: bool = False,
+) -> dict[str, Any]:
+    top_row: list[dict[str, str]] = [
+        {"text": "🔄 Refresh", "callback_data": refresh_action},
+        {"text": "🏠 Menu", "callback_data": "menu:home"},
+    ]
+    rows: list[list[dict[str, str]]] = [top_row]
+    if chart_url:
+        rows.append([{"text": "📈 Open Live Chart", "url": chart_url}])
+    if is_admin and refresh_action == "menu:health":
+        rows.append([{"text": "👥 Subscribers", "callback_data": "menu:subscribers"}])
+    return {"inline_keyboard": rows}
+
+
+def build_settings_markup(*, prefs: dict[str, bool], active: bool) -> dict[str, Any]:
+    def _btn(label: str, channel: str) -> dict[str, str]:
+        on = bool(prefs.get(channel, True))
+        icon = "🟢" if on else "⚪"
+        state = "ON" if on else "OFF"
+        return {"text": f"{icon} {label}: {state}", "callback_data": f"toggle:{channel}"}
+
+    pause_btn = (
+        {"text": "🔕 Pause All Alerts", "callback_data": "toggle:active"}
+        if active
+        else {"text": "🔔 Resume Alerts", "callback_data": "toggle:active"}
+    )
     return {
-        "keyboard": keyboard,
-        "resize_keyboard": True,
-        "is_persistent": True,
+        "inline_keyboard": [
+            [_btn("Spot", "spot"), _btn("Futures", "futures")],
+            [_btn("Hedge", "hedge")],
+            [pause_btn, {"text": "🏠 Menu", "callback_data": "menu:home"}],
+        ]
     }
+
+
+def build_trade_alert_markup(source_label: str) -> dict[str, Any]:
+    normalized = source_label.strip().lower()
+    if "spot" in normalized:
+        chart_url = SPOT_CHART_URL
+        signals_url = SPOT_SIGNALS_URL
+    elif "hedge" in normalized:
+        chart_url = FUTURES_CHART_URL
+        signals_url = HEDGE_URL
+    else:
+        chart_url = FUTURES_CHART_URL
+        signals_url = FUTURES_SIGNALS_URL
+    return {
+        "inline_keyboard": [
+            [
+                {"text": "📈 Open Live Chart", "url": chart_url},
+                {"text": "📊 Signals Page", "url": signals_url},
+            ]
+        ]
+    }
+
+
+def build_onboarding_markup(*, active: bool) -> dict[str, object]:
+    """Backward-compatible alias returning the modern inline main menu."""
+    return build_main_menu_markup(active=active, is_admin=False)
+
+
+def build_admin_subscriber_event(
+    *,
+    action: str,
+    chat_id: int,
+    username: str | None,
+    first_name: str | None,
+    active_count: int,
+    total_count: int,
+) -> str:
+    icon = "👤" if action == "started" else "🔕"
+    title = "New / Resumed Subscriber" if action == "started" else "Subscriber Paused Alerts"
+    name = (first_name or "Unknown").strip()
+    handle = f" (@{username})" if username else ""
+    return (
+        f"{icon} <b>{title}</b>\n"
+        f"User: <b>{_h(name)}</b>{_h(handle)}\n"
+        f"Chat ID: <code>{chat_id}</code>\n"
+        f"Active: <b>{active_count}</b> / Total: <b>{total_count}</b>"
+    )
 
 
 def build_signal_opened_message(
@@ -209,6 +345,20 @@ def build_signal_opened_message(
 ) -> str:
     score_text = "—" if score is None else f"{score:.2f}"
     hedge_block = f"\n\n{hedge_context}" if hedge_context else ""
+
+    tp_pct_str = ""
+    sl_pct_str = ""
+    rr_str = "—"
+    if entry > 0:
+        tp_pct = abs((take_profit - entry) / entry) * 100.0
+        sl_pct = abs((stop_loss - entry) / entry) * 100.0
+        tp_pct_str = f" (+{tp_pct:.2f}%)"
+        sl_pct_str = f" (-{sl_pct:.2f}%)"
+        risk = abs(entry - stop_loss)
+        reward = abs(take_profit - entry)
+        if risk > 0:
+            rr_str = f"1 : {reward / risk:.2f}"
+
     snapshot_text = _build_snapshot_block(
         open_positions=open_positions,
         active_exposure=active_exposure,
@@ -229,9 +379,12 @@ def build_signal_opened_message(
         f"{_side_icon(side)} <b>{_h(source_label)} {_h(side)} · OPENED</b>\n"
         f"{_h(symbol)} · {_h(timeframe)} · {_h(_short_position_id(position_id))}\n"
         f"{_format_event_time_utc(event_time)}\n\n"
-        "<b>Trade setup</b>\n"
-        f"Entry <b>{entry:.2f}</b> · TP <b>{take_profit:.2f}</b> · SL <b>{stop_loss:.2f}</b>\n"
-        f"Score <b>{score_text}</b>"
+        "<b>Trade Plan</b>\n"
+        f"Entry: <b>${entry:,.2f}</b>\n"
+        f"TP: <b>${take_profit:,.2f}</b>{tp_pct_str}\n"
+        f"SL: <b>${stop_loss:,.2f}</b>{sl_pct_str}\n"
+        f"R:R: <b>{rr_str}</b>\n"
+        f"Score: <b>{score_text}</b>"
         f"{hedge_block}\n\n"
         f"{snapshot_text}"
     )
@@ -263,7 +416,7 @@ def build_position_closed_message(
     force_close_events: int | None = None,
     source_label: str = "Spot",
 ) -> str:
-    exit_text = "—" if exit_price is None else f"{exit_price:.2f}"
+    exit_text = "—" if exit_price is None else f"${exit_price:,.2f}"
     snapshot_text = _build_snapshot_block(
         open_positions=open_positions,
         active_exposure=active_exposure,
@@ -280,18 +433,21 @@ def build_position_closed_message(
         force_close_events=force_close_events,
     )
 
+    normalized_outcome = outcome.strip().upper().replace(" ", "_")
     outcome_label = {
         "TP_HIT": "TAKE PROFIT HIT",
         "SL_HIT": "STOP LOSS HIT",
         "PROFIT_LOCK_HIT": "PROFIT LOCK HIT",
         "FORCE_CLOSE": "FORCE CLOSED",
-    }.get(outcome.upper(), outcome.replace("_", " ").upper())
+    }.get(normalized_outcome, outcome.replace("_", " ").upper())
     return (
         f"{_pnl_icon(net_pnl)} <b>{_h(source_label)} {_h(side)} · CLOSED</b>\n"
         f"{_h(symbol)} · {_h(timeframe)} · {_h(_short_position_id(position_id))}\n"
         f"{_format_event_time_utc(event_time)}\n\n"
-        f"<b>Result</b> · {_h(outcome_label)}\n"
-        f"Exit <b>{exit_text}</b> · Net PnL <b>{_pnl_icon(net_pnl)} {_signed_money(net_pnl)}</b>\n\n"
+        f"<b>Result</b>\n"
+        f"Outcome: <b>{_h(outcome_label)}</b>\n"
+        f"Exit: <b>{exit_text}</b>\n"
+        f"Net PnL: <b>{_pnl_icon(net_pnl)} {_signed_money(net_pnl)}</b>\n\n"
         f"{snapshot_text}"
     )
 
@@ -306,10 +462,10 @@ def build_hedge_reset_message(
     equity_before_reset: float | None,
     cash_after_reset: float | None,
 ) -> str:
-    mark_text = "—" if mark_price is None else f"{mark_price:.2f}"
+    mark_text = "—" if mark_price is None else f"${mark_price:,.2f}"
     return (
-        "♻️ <b>Hedge basket reset</b>\n"
-        f"Reset #{reset_id} | {_format_event_time_utc(event_time)}\n\n"
+        "♻️ <b>Hedge Basket Reset</b>\n"
+        f"Reset #{reset_id} · {_format_event_time_utc(event_time)}\n\n"
         f"Reason: {_h(reason.replace('_', ' '))}\n"
         f"Mark: {mark_text}\n"
         f"Net PnL: {_pnl_icon(net_pnl)} {_signed_money(net_pnl)}\n"
@@ -334,7 +490,7 @@ def build_hedge_risk_change_message(
         "HIGH": "🔴",
     }.get(current_risk.upper(), "⚪")
     return (
-        f"{risk_icon} <b>Hedge risk changed</b>\n"
+        f"{risk_icon} <b>Hedge Risk Changed</b>\n"
         f"{_h(previous_risk)} → <b>{_h(current_risk)}</b>\n\n"
         f"Worst basket ROE: {_signed_pct(worst_basket_roe_pct)}\n"
         f"Margin used: {_pct(margin_used_pct)}\n"

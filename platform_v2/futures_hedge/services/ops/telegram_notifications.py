@@ -14,6 +14,7 @@ from platform_v2.shared.backend.runtime_store.hedge import (
 from platform_v2.tools.telegram_bot_system.message_builder import (
     build_hedge_reset_message,
     build_hedge_risk_change_message,
+    build_trade_alert_markup,
 )
 from platform_v2.tools.telegram_bot_system.notifier import broadcast_message
 
@@ -114,7 +115,11 @@ class HedgeTelegramNotificationService:
 
     @staticmethod
     def _broadcast(message: str) -> bool:
-        result = broadcast_message(message)
+        result = broadcast_message(
+            message,
+            channel="hedge",
+            reply_markup=build_trade_alert_markup("Hedge"),
+        )
         return int(result.get("sent", 0)) > 0
 
     @staticmethod

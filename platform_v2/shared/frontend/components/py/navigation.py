@@ -6,7 +6,8 @@ import html
 
 
 _PRIMARY_NAV_ITEMS: tuple[tuple[str, str], ...] = (
-    ("overview_spot", "Overview"),
+    ("overview_spot", "Signals"),
+    ("chart_spot", "Chart"),
     ("portfolio", "Portfolio"),
     ("trade_outcomes", "Trade"),
     ("strategy_edge", "Strategy"),
@@ -14,16 +15,18 @@ _PRIMARY_NAV_ITEMS: tuple[tuple[str, str], ...] = (
 )
 
 _FUTURES_NAV_ITEMS: tuple[tuple[str, str], ...] = (
-    ("overview_futures", "Overview"),
+    ("overview_futures", "Signals"),
+    ("chart_futures", "Chart"),
     ("portfolio_futures", "Portfolio"),
     ("trade_outcomes_futures", "Trade"),
     ("strategy_edge_futures", "Strategy"),
     ("orderbook_futures", "Orderbook"),
 )
 
-_DASHBOARD_PAGES = {"overview_spot", "portfolio", "trade_outcomes", "strategy_edge", "orderbook"}
+_DASHBOARD_PAGES = {"overview_spot", "chart_spot", "portfolio", "trade_outcomes", "strategy_edge", "orderbook"}
 _FUTURES_DASHBOARD_PAGES = {
     "overview_futures",
+    "chart_futures",
     "portfolio_futures",
     "trade_outcomes_futures",
     "strategy_edge_futures",

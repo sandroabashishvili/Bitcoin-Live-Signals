@@ -37,6 +37,42 @@ def _fmt_usd(value: Any) -> str:
         return f"${formatted}"
 
 
+def _to_float(value: Any) -> float | None:
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _render_rr_bar(entry: float | None, tp: float | None, sl: float | None) -> tuple[str, str, str]:
+    if not entry or not tp or not sl or entry <= 0:
+        return "", "", ""
+    tp_pct = ((tp - entry) / entry) * 100.0
+    sl_pct = ((sl - entry) / entry) * 100.0
+    risk = abs(entry - sl)
+    reward = abs(tp - entry)
+    rr = reward / risk if risk > 0 else 0.0
+    total = risk + reward
+    risk_w = max(16.0, min(70.0, (risk / total) * 100.0)) if total > 0 else 33.0
+    reward_w = 100.0 - risk_w
+    tp_tag = f" ({tp_pct:+.2f}%)"
+    sl_tag = f" ({sl_pct:+.2f}%)"
+    bar_html = f"""
+          <div class="signal-rr-wrap" aria-label="Risk to reward plan">
+            <div class="signal-rr-labels">
+              <span class="value-red">Risk {sl_pct:+.2f}%</span>
+              <span class="signal-rr-chip">R:R <strong>1 : {rr:.2f}</strong></span>
+              <span class="value-green">Target {tp_pct:+.2f}%</span>
+            </div>
+            <div class="signal-rr-track">
+              <span class="signal-rr-risk" style="width:{risk_w:.1f}%"></span>
+              <span class="signal-rr-entry-pin" title="Entry"></span>
+              <span class="signal-rr-reward" style="width:{reward_w:.1f}%"></span>
+            </div>
+          </div>"""
+    return bar_html, tp_tag, sl_tag
+
+
 def render_primary_signal(payload: dict[str, Any]) -> str:
     signal = payload["latest_signal"] or {}
     order = payload["latest_order"] or {}
@@ -47,51 +83,71 @@ def render_primary_signal(payload: dict[str, Any]) -> str:
 
     execution = position.get("execution") or {}
     is_active = signal_side == "BUY"
-    entry_value = _fmt_usd(execution.get("entry_price") or setup.get("entry_price")) if is_active else "—"
-    take_profit_value = _fmt_usd(execution.get("take_profit") or setup.get("take_profit")) if is_active else "—"
-    stop_loss_value = _fmt_usd(execution.get("stop_loss") or setup.get("stop_loss")) if is_active else "—"
-    price_value = _fmt_usd(signal.get("snapshot_price"))
+    entry_raw = _to_float(execution.get("entry_price") or setup.get("entry_price")) if is_active else None
+    tp_raw = _to_float(execution.get("take_profit") or setup.get("take_profit")) if is_active else None
+    sl_raw = _to_float(execution.get("stop_loss") or setup.get("stop_loss")) if is_active else None
 
-    if order.get("status") == "FILLED":
+    entry_value = _fmt_usd(entry_raw) if is_active else "—"
+    take_profit_value = _fmt_usd(tp_raw) if is_active else "—"
+    stop_loss_value = _fmt_usd(sl_raw) if is_active else "—"
+    price_value = _fmt_usd(signal.get("snapshot_price"))
+    rr_bar_html, tp_pct_tag, sl_pct_tag = _render_rr_bar(entry_raw, tp_raw, sl_raw)
+
+    is_filled = order.get("status") == "FILLED" or bool(position)
+    summary_text = ""
+    if is_filled and is_active:
         entry_status = "Opened"
         status_class = "value-green"
-        summary_text = f"Simulated Spot BUY opened at {entry_value} with target {take_profit_value} and stop {stop_loss_value}."
-    elif denied_entry:
-        entry_status = "Denied"
+        state_cls = "signal-state-buy"
+        pill_label = "ACTIVE BUY SIGNAL"
+    elif denied_entry and is_active:
+        entry_status = "Skipped by Risk Filter"
         status_class = "value-amber"
-        summary_text = "BUY signal passed strategy logic, but execution risk rules skipped the entry."
+        state_cls = "signal-state-filtered"
+        pill_label = "FILTERED · BUY SKIPPED"
     elif signal_side == "NO_SIGNAL":
         entry_status = "Waiting (Logic Filter)"
         status_class = "value-muted"
-        summary_text = "No valid BUY setup on the latest 15m candle close — waiting for the next check."
+        state_cls = "signal-state-standby"
+        pill_label = "MONITORING · NO SIGNAL"
+        summary_text = "Scanning 15m candles automatically every 15 minutes."
     else:
         entry_status = "No Action"
         status_class = "value-muted"
-        summary_text = "Monitoring live Bitcoin candles every 15 minutes for a verified Spot setup."
-
-    if is_active:
-        state_cls = "signal-state-buy"
-        pill_label = "BUY SIGNAL"
-    else:
         state_cls = "signal-state-standby"
-        pill_label = "STANDBY · NO SIGNAL"
+        pill_label = "MONITORING · NO SIGNAL"
+        summary_text = "Scanning 15m candles automatically every 15 minutes."
 
-    candle_close = escape(position.get("signal_candle_close_time") or signal.get("candle_close_time") or "—")
-    decision_time = escape(position.get("decision_time") or signal.get("decision_time") or "—")
-    opened_at = position.get("opened_at")
+    def _clean_ts(val: Any) -> str:
+        s = str(val or "").strip()
+        if not s:
+            return "—"
+        s = s.replace("T", " ").rstrip("Z")
+        return f"{s[:16]} UTC" if len(s) >= 16 else s
+
+    updated_time = escape(
+        _clean_ts(
+            position.get("opened_at")
+            or position.get("decision_time")
+            or signal.get("decision_time")
+            or signal.get("candle_close_time")
+        )
+    )
+    summary_html = f'\n              <p class="signal-hero-summary">{escape(summary_text)}</p>' if summary_text else ""
     entry_expl = render_explanation_anchor(key="overview.primary_signal.entry_status", label_html="")
 
     if is_active:
         plan_html = f"""
           <div class="signal-plan-grid">
             <div class="signal-plan-cell"><span>Execution Entry</span><strong>{escape(entry_value)}</strong></div>
-            <div class="signal-plan-cell"><span>Take Profit</span><strong class="value-green">{escape(take_profit_value)}</strong></div>
-            <div class="signal-plan-cell"><span>Stop Loss</span><strong class="value-red">{escape(stop_loss_value)}</strong></div>
+            <div class="signal-plan-cell"><span>Take Profit</span><strong class="value-green">{escape(take_profit_value)}<small>{escape(tp_pct_tag)}</small></strong></div>
+            <div class="signal-plan-cell"><span>Stop Loss</span><strong class="value-red">{escape(stop_loss_value)}<small>{escape(sl_pct_tag)}</small></strong></div>
             <div class="signal-plan-cell">
               <span class="metric-label-with-action"><span>Entry Status</span>{entry_expl}</span>
               <strong class="{status_class}">{escape(entry_status)}</strong>
             </div>
-          </div>"""
+          </div>
+          {rr_bar_html}"""
     else:
         plan_html = f"""
           <div class="signal-standby-bar">
@@ -105,27 +161,24 @@ def render_primary_signal(payload: dict[str, Any]) -> str:
             </div>
           </div>"""
 
-    opened_meta = f'<span>Opened: <strong>{escape(opened_at)}</strong></span>' if opened_at else ""
     return f"""
         <div class="signal-hero-card {state_cls}">
           <div class="signal-hero-top">
             <div class="signal-hero-status">
-              <span class="signal-status-pill"><span class="signal-pill-dot" aria-hidden="true"></span>{escape(pill_label)}</span>
-              <p class="signal-hero-summary">{escape(summary_text)}</p>
+              <span class="signal-status-pill"><span class="signal-pill-dot" aria-hidden="true"></span>{escape(pill_label)}</span>{summary_html}
             </div>
             <div class="signal-hero-price">
-              <span class="signal-price-label">BTC / USDT</span>
+              <span class="signal-price-label">BTC / USDT · SPOT</span>
               <strong class="signal-price-value">{escape(price_value)}</strong>
             </div>
           </div>
           {plan_html}
           <div class="signal-meta-footer">
             <div class="signal-meta-times">
-              <span>15m Close: <strong>{candle_close}</strong></span>
-              <span>Decision: <strong>{decision_time}</strong></span>
-              {opened_meta}
+              <span>Updated: <strong>{updated_time}</strong></span>
             </div>
             <div class="signal-meta-links">
+              <a class="signal-cta-chart" href="../chart_spot/">Open Live Chart →</a>
               <a class="panel-note-link" href="../portfolio/">Portfolio →</a>
               <a class="panel-note-link" href="../strategy_edge/">Strategy Edge →</a>
             </div>

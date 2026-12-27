@@ -6,6 +6,9 @@ from platform_v2.futures.config import ExecutionProfile
 from platform_v2.futures.dashboard.overview_futures.py.page_builder import (
     OverviewFuturesPageBuilder,
 )
+from platform_v2.futures.dashboard.chart_futures.py.page_builder import (
+    ChartFuturesPageService,
+)
 from platform_v2.futures.dashboard.portfolio_futures.py.page_builder import (
     PortfolioFuturesPageService,
 )
@@ -43,6 +46,7 @@ class MainCycleExecutionService:
         orderflow_service: BinanceFuturesOrderflowService | None = None,
         simulation_service: DirectionalFuturesSimulationService | None = None,
         page_builder: OverviewFuturesPageBuilder | None = None,
+        chart_page_service: ChartFuturesPageService | None = None,
         portfolio_page_service: PortfolioFuturesPageService | None = None,
         trade_outcomes_page_service: TradeOutcomesFuturesPageService | None = None,
         strategy_edge_page_service: StrategyEdgeFuturesPageService | None = None,
@@ -60,6 +64,7 @@ class MainCycleExecutionService:
         self._orderflow_service = orderflow_service or BinanceFuturesOrderflowService()
         self._simulation_service = simulation_service or DirectionalFuturesSimulationService()
         self._page_builder = page_builder or OverviewFuturesPageBuilder()
+        self._chart_page_service = chart_page_service or ChartFuturesPageService()
         self._portfolio_page_service = portfolio_page_service or PortfolioFuturesPageService()
         self._trade_outcomes_page_service = (
             trade_outcomes_page_service or TradeOutcomesFuturesPageService()
@@ -124,6 +129,7 @@ class MainCycleExecutionService:
         page_path = self._page_builder.build_and_store(profile=profile, cycle_summary=summary)
         updated_page_paths = (
             page_path,
+            self._chart_page_service.build_and_store(),
             self._portfolio_page_service.build_and_store(),
             self._trade_outcomes_page_service.build_and_store(),
             self._strategy_edge_page_service.build_and_store(),

@@ -123,4 +123,75 @@ def render_runtime_clock_script() -> str:
         });
       })();
     </script>
+    <script>
+      (() => {
+        // Chart pages have their own in-place JS auto-refresh (preserves zoom/drawings).
+        if (document.getElementById("chart-container")) return;
+
+        let lastStamp = "";
+        let lastBucket = Math.floor((Date.now() - 90000) / 900000);
+        let checking = false;
+
+        const currentBucket = () => Math.floor((Date.now() - 90000) / 900000);
+
+        const msUntilNextWindow = () => {
+          const now = new Date();
+          const m = now.getUTCMinutes();
+          const s = now.getUTCSeconds();
+          const targets = [1, 16, 31, 46];
+          const nextMin = targets.find((t) => t > m || (t === m && s < 30));
+          const deltaMin = nextMin !== undefined ? nextMin - m : (60 - m) + 1;
+          return Math.max(10000, (deltaMin * 60 - s + 30) * 1000);
+        };
+
+        const fetchStamp = async () => {
+          try {
+            const url = new URL(window.location.href);
+            url.searchParams.set("_t", String(Date.now()));
+            const res = await fetch(url.toString(), { method: "HEAD", cache: "no-store" });
+            if (!res.ok) return "";
+            return `${res.headers.get("etag") || ""}|${res.headers.get("last-modified") || ""}|${res.headers.get("content-length") || ""}`;
+          } catch {
+            return "";
+          }
+        };
+
+        const checkAndReload = async (retriesLeft = 8) => {
+          if (checking) return;
+          if (document.visibilityState !== "visible") {
+            scheduleNext();
+            return;
+          }
+          checking = true;
+          try {
+            const stamp = await fetchStamp();
+            if (stamp && lastStamp && stamp !== lastStamp) {
+              window.location.reload();
+              return;
+            }
+            if (stamp && !lastStamp) lastStamp = stamp;
+          } finally {
+            checking = false;
+          }
+          if (retriesLeft <= 1) {
+            lastBucket = currentBucket();
+            scheduleNext();
+            return;
+          }
+          window.setTimeout(() => checkAndReload(retriesLeft - 1), 30000);
+        };
+
+        const scheduleNext = () => {
+          window.setTimeout(() => checkAndReload(8), msUntilNextWindow());
+        };
+
+        fetchStamp().then((s) => { if (s) lastStamp = s; });
+        scheduleNext();
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "visible" && currentBucket() > lastBucket) {
+            checkAndReload(4);
+          }
+        });
+      })();
+    </script>
 """

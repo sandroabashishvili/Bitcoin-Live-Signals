@@ -285,6 +285,11 @@
   background: linear-gradient(135deg, rgba(142, 168, 193, 0.07), rgba(255, 255, 255, 0.015) 60%);
 }
 
+.signal-hero-card.signal-state-filtered {
+  border-color: rgba(255, 197, 100, 0.36);
+  background: linear-gradient(135deg, rgba(255, 197, 100, 0.10), rgba(255, 255, 255, 0.015) 60%);
+}
+
 .signal-hero-top {
   display: flex;
   align-items: center;
@@ -355,6 +360,17 @@
   background: var(--amber);
 }
 
+.signal-state-filtered .signal-status-pill {
+  color: var(--amber);
+  border-color: rgba(255, 197, 100, 0.44);
+  background: rgba(255, 197, 100, 0.13);
+}
+
+.signal-state-filtered .signal-pill-dot {
+  background: var(--amber);
+  box-shadow: 0 0 10px rgba(255, 197, 100, 0.65);
+}
+
 .signal-hero-summary {
   margin: 0;
   font-size: 15px;
@@ -416,6 +432,72 @@
   font-size: 17px;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
+}
+
+.signal-plan-cell strong small {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.signal-rr-wrap {
+  display: grid;
+  gap: 6px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(0, 0, 0, 0.20);
+}
+
+.signal-rr-labels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.signal-rr-chip {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.signal-rr-chip strong {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.signal-rr-track {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.signal-rr-risk {
+  height: 100%;
+  background: linear-gradient(90deg, rgba(255, 123, 123, 0.55), rgba(255, 123, 123, 0.92));
+}
+
+.signal-rr-entry-pin {
+  width: 3px;
+  height: 100%;
+  flex: 0 0 3px;
+  background: #f0b90b;
+}
+
+.signal-rr-reward {
+  height: 100%;
+  background: linear-gradient(90deg, rgba(105, 210, 143, 0.92), rgba(105, 210, 143, 0.55));
 }
 
 .signal-standby-bar {
@@ -480,6 +562,59 @@
   align-items: center;
   gap: 14px;
   flex-wrap: wrap;
+}
+
+.signal-cta-chart {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #11161f;
+  background: linear-gradient(135deg, #f3c63b, #e0a81b);
+  border: 1px solid rgba(255, 226, 130, 0.55);
+  text-decoration: none;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.signal-cta-chart:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.tf-alignment-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+}
+
+.tf-align-bull {
+  color: var(--green);
+  border-color: rgba(105, 210, 143, 0.36);
+  background: rgba(105, 210, 143, 0.11);
+}
+
+.tf-align-bear {
+  color: var(--red);
+  border-color: rgba(255, 123, 123, 0.36);
+  background: rgba(255, 123, 123, 0.11);
+}
+
+.tf-align-neutral {
+  color: var(--amber);
+  border-color: rgba(255, 197, 100, 0.28);
+  background: rgba(255, 197, 100, 0.08);
 }
 
 .tf-signal-pill {
@@ -554,18 +689,68 @@
 @media (max-width: 720px) {
   .signal-hero-card {
     padding: 14px;
+    gap: 11px;
+  }
+
+  .signal-hero-top {
+    gap: 10px;
   }
 
   .signal-hero-price {
     width: 100%;
-    justify-items: start;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 9px 13px;
   }
 
   .signal-price-value {
-    font-size: 24px;
+    font-size: 22px;
   }
 
   .signal-plan-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .signal-plan-cell {
+    padding: 9px 11px;
+  }
+
+  .signal-plan-cell strong {
+    font-size: 15px;
+  }
+
+  .signal-meta-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .signal-meta-times {
+    font-size: 11.5px;
+    gap: 5px 12px;
+  }
+
+  .signal-meta-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 12px;
+    align-items: center;
+  }
+
+  .signal-cta-chart {
+    grid-column: 1 / -1;
+    justify-content: center;
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  .signal-meta-links .panel-note-link {
+    text-align: center;
+    padding: 5px 6px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.07);
   }
 }

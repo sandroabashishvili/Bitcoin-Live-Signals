@@ -82,12 +82,15 @@ class OverviewFuturesPageRenderer:
 
       <section class="grid">
         <article class="panel overview-primary-panel">
-          <div class="panel-head">{self._render_panel_heading("Primary Signal", "overview.primary_signal.panel")}</div>
+          <div class="panel-head">{self._render_panel_heading("Live Signal", "overview.primary_signal.panel")}</div>
           {self._render_primary_signal(payload)}
         </article>
 
         <article class="panel overview-context-panel">
-          <div class="panel-head">{self._render_panel_heading("Timeframe Context", "overview.signal_context.panel")}</div>
+          <div class="panel-head chart-head-with-stats">
+            {self._render_panel_heading("Timeframe Context", "overview.signal_context.panel")}
+            {self._render_timeframe_alignment_badge(payload)}
+          </div>
           <p class="panel-intro">Fast, primary, and higher-timeframe context in one view.</p>
           <div class="timeframe-grid overview-timeframe-grid">
             {self._render_timeframe_cards(payload)}
@@ -201,60 +204,94 @@ class OverviewFuturesPageRenderer:
         tp_str = _fmt_usd(tp)
         sl_str = _fmt_usd(sl)
 
+        def _to_f(val: Any) -> float | None:
+            try:
+                return float(val)
+            except (TypeError, ValueError):
+                return None
+
+        entry_f, tp_f, sl_f = _to_f(entry), _to_f(tp), _to_f(sl)
+        rr_bar_html = ""
+        tp_pct_tag = ""
+        sl_pct_tag = ""
+        if is_active and entry_f and tp_f and sl_f and entry_f > 0:
+            tp_pct = ((tp_f - entry_f) / entry_f) * 100.0
+            sl_pct = ((sl_f - entry_f) / entry_f) * 100.0
+            risk = abs(entry_f - sl_f)
+            reward = abs(tp_f - entry_f)
+            rr = reward / risk if risk > 0 else 0.0
+            total = risk + reward
+            risk_w = max(16.0, min(70.0, (risk / total) * 100.0)) if total > 0 else 33.0
+            reward_w = 100.0 - risk_w
+            tp_pct_tag = f" ({tp_pct:+.2f}%)"
+            sl_pct_tag = f" ({sl_pct:+.2f}%)"
+            rr_bar_html = f"""
+          <div class="signal-rr-wrap" aria-label="Risk to reward plan">
+            <div class="signal-rr-labels">
+              <span class="value-red">Risk -{abs(sl_pct):.2f}%</span>
+              <span class="signal-rr-chip">R:R <strong>1 : {rr:.2f}</strong></span>
+              <span class="value-green">Target +{abs(tp_pct):.2f}%</span>
+            </div>
+            <div class="signal-rr-track">
+              <span class="signal-rr-risk" style="width:{risk_w:.1f}%"></span>
+              <span class="signal-rr-entry-pin" title="Entry"></span>
+              <span class="signal-rr-reward" style="width:{reward_w:.1f}%"></span>
+            </div>
+          </div>"""
+
+        summary_text = ""
         if order.get("status") == "FILLED":
             entry_status = "Opened"
             status_class = "value-green"
-            summary_text = f"Simulated Futures {side} opened at {entry_str} with target {tp_str} and stop {sl_str}."
-        elif denied:
-            entry_status = "Denied"
+            state_cls = "signal-state-buy" if side == "LONG" else "signal-state-short"
+            pill_label = f"ACTIVE {side} SIGNAL"
+        elif denied and is_active:
+            entry_status = "Skipped by Risk Filter"
             status_class = "value-amber"
-            raw_reason = str(denied.get("reason") or denied.get("blocker") or "").strip()
-            reason_map = {
-                "proximity_block": "too close to a recent entry",
-                "cooldown_active": "cooldown active",
-                "outside_short_zone": "outside short zone",
-                "long_into_resistance": "long into resistance",
-                "entry_timing_blocked": "entry timing filter",
-                "max_open_positions": "max open positions reached",
-            }
-            human_reason = reason_map.get(raw_reason.lower(), raw_reason.replace("_", " ")) if raw_reason else ""
-            reason_tail = f" ({human_reason})" if human_reason else ""
-            summary_text = f"{side} signal passed strategy logic, but execution rules skipped entry{reason_tail}."
+            state_cls = "signal-state-filtered"
+            pill_label = f"FILTERED · {side} SKIPPED"
         elif side == "NO_SIGNAL":
             entry_status = "Waiting (Logic Filter)"
             status_class = "value-muted"
-            summary_text = "No valid LONG/SHORT setup on the latest 15m candle close — waiting for the next check."
+            state_cls = "signal-state-standby"
+            pill_label = "MONITORING · NO SIGNAL"
+            summary_text = "Scanning 15m candles automatically every 15 minutes."
         else:
             entry_status = "No Action"
             status_class = "value-muted"
-            summary_text = "Monitoring live Bitcoin Futures candles every 15 minutes for a verified setup."
-
-        if side == "LONG":
-            state_cls = "signal-state-buy"
-            pill_label = "LONG SIGNAL"
-        elif side == "SHORT":
-            state_cls = "signal-state-short"
-            pill_label = "SHORT SIGNAL"
-        else:
             state_cls = "signal-state-standby"
-            pill_label = "STANDBY · NO SIGNAL"
+            pill_label = "MONITORING · NO SIGNAL"
+            summary_text = "Scanning 15m candles automatically every 15 minutes."
 
-        candle_close = self._escape(signal.get("candle_close_time") or "—")
-        decision_time = self._escape(signal.get("decision_time") or "—")
-        opened_at = order.get("time_readable")
+        def _clean_ts(val: Any) -> str:
+            s = str(val or "").strip()
+            if not s:
+                return "—"
+            s = s.replace("T", " ").rstrip("Z")
+            return f"{s[:16]} UTC" if len(s) >= 16 else s
+
+        updated_time = self._escape(
+            _clean_ts(
+                order.get("time_readable")
+                or signal.get("decision_time")
+                or signal.get("candle_close_time")
+            )
+        )
+        summary_html = f'\n              <p class="signal-hero-summary">{self._escape(summary_text)}</p>' if summary_text else ""
         entry_expl = render_explanation_anchor(key="overview.primary_signal.entry_status", label_html="")
 
         if is_active:
             plan_html = f"""
           <div class="signal-plan-grid">
             <div class="signal-plan-cell"><span>Execution Entry</span><strong>{self._escape(entry_str)}</strong></div>
-            <div class="signal-plan-cell"><span>Take Profit</span><strong class="value-green">{self._escape(tp_str)}</strong></div>
-            <div class="signal-plan-cell"><span>Stop Loss</span><strong class="value-red">{self._escape(sl_str)}</strong></div>
+            <div class="signal-plan-cell"><span>Take Profit</span><strong class="value-green">{self._escape(tp_str)}<small>{self._escape(tp_pct_tag)}</small></strong></div>
+            <div class="signal-plan-cell"><span>Stop Loss</span><strong class="value-red">{self._escape(sl_str)}<small>{self._escape(sl_pct_tag)}</small></strong></div>
             <div class="signal-plan-cell">
               <span class="metric-label-with-action"><span>Entry Status</span>{entry_expl}</span>
               <strong class="{status_class}">{self._escape(entry_status)}</strong>
             </div>
-          </div>"""
+          </div>
+          {rr_bar_html}"""
         else:
             plan_html = f"""
           <div class="signal-standby-bar">
@@ -268,13 +305,11 @@ class OverviewFuturesPageRenderer:
             </div>
           </div>"""
 
-        opened_meta = f'<span>Opened: <strong>{self._escape(opened_at)}</strong></span>' if opened_at else ""
         return f"""
         <div class="signal-hero-card {state_cls}">
           <div class="signal-hero-top">
             <div class="signal-hero-status">
-              <span class="signal-status-pill"><span class="signal-pill-dot" aria-hidden="true"></span>{self._escape(pill_label)}</span>
-              <p class="signal-hero-summary">{self._escape(summary_text)}</p>
+              <span class="signal-status-pill"><span class="signal-pill-dot" aria-hidden="true"></span>{self._escape(pill_label)}</span>{summary_html}
             </div>
             <div class="signal-hero-price">
               <span class="signal-price-label">BTC / USDT · 5x</span>
@@ -284,16 +319,33 @@ class OverviewFuturesPageRenderer:
           {plan_html}
           <div class="signal-meta-footer">
             <div class="signal-meta-times">
-              <span>15m Close: <strong>{candle_close}</strong></span>
-              <span>Decision: <strong>{decision_time}</strong></span>
-              {opened_meta}
+              <span>Updated: <strong>{updated_time}</strong></span>
             </div>
             <div class="signal-meta-links">
+              <a class="signal-cta-chart" href="../chart_futures/">Open Live Chart →</a>
               <a class="panel-note-link" href="../portfolio_futures/">Portfolio →</a>
               <a class="panel-note-link" href="../strategy_edge_futures/">Strategy Edge →</a>
             </div>
           </div>
         </div>"""
+
+    @staticmethod
+    def _render_timeframe_alignment_badge(payload: dict[str, Any]) -> str:
+        cards = payload.get("timeframe_context_cards") or []
+        bulls = sum(1 for c in cards if str(c.get("signal") or "").upper() in {"BUY", "LONG"})
+        bears = sum(1 for c in cards if str(c.get("signal") or "").upper() in {"SELL", "SHORT"})
+        total = len(cards) or 3
+        if bulls > bears and bulls >= 2:
+            cls, text = "tf-align-bull", f"{bulls}/{total} Bullish · Momentum building"
+        elif bears > bulls and bears >= 2:
+            cls, text = "tf-align-bear", f"{bears}/{total} Bearish · Downside pressure"
+        elif bulls == 1 and bears == 0:
+            cls, text = "tf-align-neutral", f"1/{total} Bullish · Waiting for confirmation"
+        elif bears == 1 and bulls == 0:
+            cls, text = "tf-align-neutral", f"1/{total} Bearish · Waiting for confirmation"
+        else:
+            cls, text = "tf-align-neutral", f"0/{total} Aligned · Market sideways"
+        return f'<span class="tf-alignment-badge {cls}">{text}</span>'
 
     def _render_equity_summary_chips(self, payload: dict[str, Any]) -> str:
         chart = build_equity_chart_payload(payload.get("equity_chart_rows") or [])

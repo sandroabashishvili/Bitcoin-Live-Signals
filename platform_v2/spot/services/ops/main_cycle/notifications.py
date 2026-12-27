@@ -11,6 +11,7 @@ from platform_v2.spot.services.permission.signal_permission_runtime_service impo
 from platform_v2.tools.telegram_bot_system.message_builder import (
     build_position_closed_message,
     build_signal_opened_message,
+    build_trade_alert_markup,
 )
 from platform_v2.tools.telegram_bot_system.notifier import broadcast_message
 
@@ -137,7 +138,11 @@ class MainCycleNotificationService:
 
     @staticmethod
     def _broadcast_telegram_message(message: str) -> None:
-        result = broadcast_message(message)
+        result = broadcast_message(
+            message,
+            channel="spot",
+            reply_markup=build_trade_alert_markup("Spot"),
+        )
         if result.get("sent", 0) <= 0:
             print(
                 "[WARN] Telegram BUY OPENED alert was not delivered. "

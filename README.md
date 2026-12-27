@@ -40,13 +40,15 @@ Datenbank-Backups. Details: [Repository und Einrichtung](platform_v2/docs/operat
 ## Funktionsbereiche
 
 - getrennte Spot-, Futures- und Hedge-Simulationen
-- Markt-, Multi-Timeframe-, Momentum-, Trend- und Orderbuchkontext
+- interaktive BTC/USDT Live-Candlestick-Charts (`Lightweight Charts`, Zeichenwerkzeuge, Spotlight-Positionsbox, 15m Auto-Refresh)
+- übersichtliche Live-Signals-Ansichten mit visuellem Risk/Reward-Balken und Multi-Timeframe-Kontext
 - sichtbare Einstiegsentscheidungen und blockierte Einträge
 - simulierte Positionen mit TP, SL und Ergebnisprotokoll
 - Portfolio-, Strategie- und Trade-Auswertungen
-- statisch erzeugte responsive Dashboards
+- Telegram-Bot v2 mit Inline-Menü, Kanal-Filtern (Spot/Futures/Hedge) und direkten Chart-Links
+- statisch erzeugte responsive Dashboards mit 15m Auto-Refresh
 - tägliche Bitcoin-Nachrichten und Ressourcen
-- Diagnostics-, Backup-, Sitemap- und GitHub-Publish-Werkzeuge
+- Diagnostics-, Backup-, Sitemap- und Deployment-Werkzeuge
 
 ## Technischer Ansatz
 

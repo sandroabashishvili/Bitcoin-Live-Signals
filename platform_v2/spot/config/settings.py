@@ -112,8 +112,10 @@ def _parse_chat_ids(raw_value: str) -> frozenset[int]:
     return frozenset(values)
 
 
-# Optional allowlist; an empty value preserves the existing subscriber flow.
+# Optional allowlist; an empty value preserves the existing public subscriber flow.
 TELEGRAM_ALLOWED_CHAT_IDS = _parse_chat_ids(os.getenv("TELEGRAM_ALLOWED_CHAT_IDS", ""))
+# Admin chat IDs allowed to view /health, /subscribers, and receive subscriber alerts.
+TELEGRAM_ADMIN_CHAT_IDS = _parse_chat_ids(os.getenv("TELEGRAM_ADMIN_CHAT_IDS", "6144050635"))
 
 # permission/risk კონტროლი ახალი entry-სთვის
 MIN_REQUIRED_BALANCE = 100.0

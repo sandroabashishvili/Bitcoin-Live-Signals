@@ -76,6 +76,7 @@ def _regenerate_frontend_pages() -> None:
 
     try:
         from platform_v2.spot.dashboard.overview_spot.py.page_builder import OverviewPageService
+        from platform_v2.spot.dashboard.chart_spot.py.page_builder import ChartSpotPageService
         from platform_v2.spot.dashboard.portfolio.py.page_builder import PortfolioPageService
         from platform_v2.spot.dashboard.trade_outcomes.py.page_builder import TradeOutcomesPageService
         from platform_v2.spot.dashboard.strategy_edge.py.page_builder import StrategyEdgePageService
@@ -87,6 +88,7 @@ def _regenerate_frontend_pages() -> None:
     try:
         builders = (
             OverviewPageService(),
+            ChartSpotPageService(),
             PortfolioPageService(),
             TradeOutcomesPageService(),
             StrategyEdgePageService(),

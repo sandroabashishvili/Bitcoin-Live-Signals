@@ -1,176 +1,85 @@
-# Telegram Bot
+# Telegram Bot (`telegram_bot_system` v2)
 
-Status: `active baseline - Hedge readers and polling backoff added`  
+Status: `active - v2 (inline menu, admin controls, alert filters, anti-spam, 403 auto-cleanup)`  
 Created: `2026-05-19`  
-Updated: `2026-06-13`  
-Author: Codex  
-Purpose: Telegram bot commands, alerts, and formatting rules.
+Updated: `2026-12-27`  
+Purpose: Telegram bot commands, alerts, security boundaries, and formatting rules.
 
-## Current Principles
+## Core Principles
 
-Telegram bot must not calculate trading/accounting truth.
+Telegram bot never calculates trading/accounting truth. It reads backend/runtime-prepared SQLite documents for:
 
-It should use backend/runtime-prepared values for:
+- latest 15m Spot & Futures signals
+- open & closed positions
+- ROE, unrealized PnL, realized PnL, capital, net return, elapsed duration
 
-- open positions
-- ROE
-- unrealized PnL
-- capital
-- net return
-- fees
+Telegram remains a transport and notification layer.
 
-## Verified Scope
+## Security & Access Model (Public Bot + Admin Controls)
 
-This baseline covers active commands, runtime sources, message-builder responsibilities, HTML formatting direction, and local subscriber state.
+- **Public subscription:** Any Telegram user may subscribe via `/start` (unless `TELEGRAM_ALLOWED_CHAT_IDS` is explicitly configured as a private allowlist).
+- **Admin isolation:** `TELEGRAM_ADMIN_CHAT_IDS` (default `6144050635`) restricts `/health` and `/subscribers` strictly to administrators. Non-admins receive a rejection message.
+- **Admin subscriber alerts:** Whenever a new or paused user runs `/start` or `/stop`, administrators immediately receive a notification in Telegram with user name, `@username`, `chat_id`, and active/total counts.
+- **Anti-spam rate limit:** Non-admin users are throttled to max 1 command/callback every `1.5s`.
+- **403 auto-cleanup:** If Telegram returns `HTTP 403` (user blocked the bot), `notifier.py` automatically marks that subscriber `inactive`.
+- **EU/GDPR & Disclaimer:** `/start` displays an educational simulation disclaimer plus links to `/about/` and `/privacy/`. No email or personal data beyond Telegram `chat_id`/profile metadata is stored.
 
-## Formatting Direction
+## Commands & UX
 
-Telegram messages should be readable on a phone notification:
-
-- event visible in the first line
-- Spot/Futures/Hedge context clear
-- important values bold where Telegram HTML supports it
-- positive/negative values visually distinguishable with simple text markers
-
-Bot output must stay consistent with runtime/frontend metrics.
-
-## AI Assistant Boundary
-
-The Telegram bot is not the AI assistant implementation.
-
-Future Telegram commands may call the planned assistant, for example:
+The Telegram `/` command menu is intentionally minimal (5 entries) because all views are accessible via interactive **Inline Keyboards** (`callback_query` edits messages in place):
 
 ```text
-/ask ბოლო ფუჩერს სიგნალზე რას მეტყვი?
+/menu      Open main inline menu
+/signal    Latest 15m Spot & Futures signal + Next Signal countdown
+/positions Currently open Spot, Futures & Hedge positions
+/settings  Toggle Spot / Futures / Hedge alert channels individually
+/stop      Pause all alerts
 ```
 
-But assistant logic should live in:
+Additional direct commands (also reachable via inline buttons): `/start`, `/summary` (includes `Invested`, `Total Equity`, `Total Net PnL (%)`, and `Elapsed`), `/recent` (last 5 closed trades), `/spot`, `/futures`, `/hedge`, `/capital`, `/status`, `/help`.
+
+Admin-only commands:
 
 ```text
-/home/sandro/workspace_tools/ai_assistant/ai_assistant/
+/health       Real freshness check in minutes (Fresh / Lagging / Stale) + listener & subscriber count
+/subscribers  List subscribers with status and enabled alert channels
 ```
 
-Telegram should remain a transport and notification layer. It should not own runtime readers, intent routing, model prompts, or assistant reasoning.
-
-## Runtime Source
-
-Telegram reads prepared runtime-store data from SQLite:
-
-Spot:
-
-```text
-smartsignalhub_trading.sqlite3: spot/metrics and spot/positions
-```
-
-Futures:
-
-```text
-smartsignalhub_trading.sqlite3: futures/futures_metrics and projected positions
-```
-
-Hedge:
-
-```text
-smartsignalhub_trading.sqlite3: hedge/hedge_daily_summaries
-```
-
-It should not calculate canonical account metrics. It may format values and choose icons.
-
-The bot poller applies backoff after Telegram API throttling or temporary server errors:
-
-```text
-HTTP 429 -> use Retry-After / retry_after when available
-HTTP 5xx or timeout -> short local backoff before the next getUpdates call
-```
-
-## Commands
-
-Current command menu:
-
-```text
-/start     enable alerts
-/status    check whether alerts are active
-/summary   show short Spot/Futures/Hedge phone summary
-/capital   show Spot/Futures/Hedge capital snapshot
-/positions show Spot/Futures/Hedge positions
-/stop      disable alerts
-/help      show available bot commands
-```
-
-CLI utility:
+CLI utility (run on server via `~/SmartSignalHub/venv/bin/python`):
 
 ```bash
 cd ~/SmartSignalHub
-source venv/bin/activate
-python3 -m platform_v2.tools.telegram_bot_system --status
-python3 -m platform_v2.tools.telegram_bot_system --set-commands
-python3 -m platform_v2.tools.telegram_bot_system --poll-once
-python3 -m platform_v2.tools.telegram_bot_system --run-forever
+venv/bin/python -m platform_v2.tools.telegram_bot_system --status
+venv/bin/python -m platform_v2.tools.telegram_bot_system --set-commands
+venv/bin/python -m platform_v2.tools.telegram_bot_system --poll-once
+venv/bin/python -m platform_v2.tools.telegram_bot_system --run-forever
 ```
+
+## Runtime Sources & Polling
+
+- Reads prepared SQLite runtime-store tables (`smartsignalhub_trading.sqlite3`):
+  - Spot: `metrics`, `positions`, `signals`
+  - Futures: `futures_metrics`, `futures_positions`, `futures_signals`
+  - Hedge: `hedge_daily_summaries`
+- Single-instance lock: `platform_v2/tools/telegram_bot_system/state/listener.lock` (`fcntl`).
+- Persists `next_offset` in SQLite runtime state; applies progressive backoff + `Retry-After` handling on HTTP `429` / `5xx`.
 
 ## Subscriber State
 
-Subscriber state is local runtime-like bot state:
+Stored outside Git in:
 
 ```text
 platform_v2/tools/telegram_bot_system/state/subscribers.json
 ```
 
-This must stay out of GitHub.
+Each subscriber record includes per-channel alert preferences:
 
-## Message Types
-
-Current message builders support:
-
-- start/stop/status/help replies
-- short Spot/Futures/Hedge summary
-- capital snapshot
-- open positions snapshot
-- position opened alert
-- position closed alert
-- denied/close simple fallback messages
+```json
+"alerts": { "spot": true, "futures": true, "hedge": true }
+```
 
 ## Formatting Rules
 
-Telegram messages use HTML formatting. Keep the first line meaningful because phone notifications often show only the top of the message.
-
-Alert first lines should be short and event-first:
-
-```text
-Spot BUY opened
-Futures SHORT closed: tp_hit
-BTCUSDT entry denied
-```
-
-Futures `OPENED` alerts include a compact Hedge Strategy block because Hedge
-only reacts to confirmed Futures opened entries:
-
-```text
-Hedge Strategy
-Equity / If Closed
-LONG entries and PnL
-SHORT entries and PnL
-Risk label
-```
-
-Trade alerts should not include the full capital snapshot. They should include
-only a compact Account block:
-
-```text
-Account
-Equity / PnL / Open
-Available / Unrealized / Exposure
-```
-
-Open-position message should show:
-
-- position id
-- side
-- symbol
-- entry
-- mark
-- unrealized PnL
-- ROE for Futures
-- TP/SL
-- margin/notional for Futures
-- Hedge LONG/SHORT basket count, average entry, mark, margin, notional, unrealized PnL, and ROE
+- HTML formatting with **one metric per line** for clean mobile readability.
+- Trade opened alerts include `Entry`, `TP (+%)`, `SL (-%)`, `R:R`, `Score`, vertical `Account` block, and inline URL buttons: **`📈 Open Live Chart`** (`chart_spot/` or `chart_futures/`) and **`📊 Signals Page`**.
+- Trade closed alerts normalize outcomes (`TP_HIT` / `TP HIT` → `TAKE PROFIT HIT`, `SL_HIT` → `STOP LOSS HIT`, `PROFIT_LOCK_HIT` → `PROFIT LOCK HIT`, `FORCE_CLOSE` → `FORCE CLOSED`).
