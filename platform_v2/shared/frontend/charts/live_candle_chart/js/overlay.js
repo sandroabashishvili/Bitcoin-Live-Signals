@@ -79,15 +79,16 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
     const plotW = container.clientWidth - getPriceAxisWidth();
     const plotH = container.clientHeight - 28;
 
-    // For a brand-new OPEN trade whose open_time is slightly newer than the last closed candle,
-    // clamp its anchor to the last candle so it never shoots backwards off-screen.
-    const anchorOpenTime = isOpen && lastBar ? Math.min(tr.open_time, lastBar.time) : tr.open_time;
+    // Clamp open/close timestamps to the last closed candle of the active timeframe
+    // so brand-new trades or just-closed trades never extrapolate into empty space.
+    const anchorOpenTime = lastBar ? Math.min(tr.open_time, lastBar.time) : tr.open_time;
     const x1 = timeToX(anchorOpenTime);
     if (x1 == null) return;
 
+    const anchorCloseTime = !isOpen && lastBar ? Math.min(tr.close_time, lastBar.time) : tr.close_time;
     const x2Raw = isOpen
       ? plotW - 4
-      : timeToX(tr.close_time);
+      : timeToX(anchorCloseTime);
     if (x2Raw == null) return;
     const x2 = Math.max(x2Raw, x1 + 24);
     const yEntry = priceToY(tr.entry);
@@ -95,6 +96,7 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
     const yExit = priceToY(livePrice);
     const yTp = tr.tp ? priceToY(tr.tp) : null;
     const ySl = tr.sl ? priceToY(tr.sl) : null;
+    const yLock = tr.lock ? priceToY(tr.lock) : null;
     if (yEntry == null) return;
 
     if (isSelected) {
@@ -112,6 +114,18 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
       ctx.lineWidth = 1;
       ctx.setLineDash([4, 3]);
       ctx.strokeRect(x1, Math.min(yEntry, yTp), x2 - x1, Math.abs(yTp - yEntry));
+    }
+
+    if (yLock != null) {
+      ctx.save();
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 1.6;
+      ctx.setLineDash([5, 3]);
+      ctx.beginPath();
+      ctx.moveTo(x1, yLock);
+      ctx.lineTo(x2, yLock);
+      ctx.stroke();
+      ctx.restore();
     }
 
     if (ySl != null) {
@@ -198,6 +212,7 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
       };
       drawAxisTag(yEntry, "ENTRY", "#f0b90b");
       drawAxisTag(yTp, "TP", "#0ecb81");
+      drawAxisTag(yLock, "LOCK", "#38bdf8");
       drawAxisTag(ySl, "SL", "#f6465d", "#ffffff");
     }
   }

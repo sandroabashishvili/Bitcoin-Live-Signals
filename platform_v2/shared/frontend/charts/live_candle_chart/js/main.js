@@ -165,6 +165,9 @@ function selectTrade(tr, zoomToTrade = true) {
   if (tr.sl) {
     state.priceLines.push(candleSeries.createPriceLine({ price: tr.sl, color: "#f6465d", lineWidth: 1, lineStyle: 2, title: "" }));
   }
+  if (tr.lock) {
+    state.priceLines.push(candleSeries.createPriceLine({ price: tr.lock, color: "#38bdf8", lineWidth: 1, lineStyle: 2, title: "" }));
+  }
 
   if (zoomToTrade) {
     const isOpen = tr.status === "OPEN" || !tr.close_time;
@@ -196,11 +199,12 @@ function selectTrade(tr, zoomToTrade = true) {
   }
 
   const pnlCls = tr.pnl >= 0 ? "up" : "down";
+  const lockPart = tr.lock ? ` · LOCK <strong style="color:#38bdf8">$${fmtNum(tr.lock)}</strong>` : "";
   banner.innerHTML = `
     <strong>#${tr.seq} ${tr.side}</strong> ·
     Entry <strong>$${fmtNum(tr.entry)}</strong> ·
     TP <strong class="up">${tr.tp ? "$" + fmtNum(tr.tp) : "—"}</strong> ·
-    SL <strong class="down">${tr.sl ? "$" + fmtNum(tr.sl) : "—"}</strong> ·
+    SL <strong class="down">${tr.sl ? "$" + fmtNum(tr.sl) : "—"}</strong>${lockPart} ·
     <strong class="${pnlCls}">${fmtPnl(tr.pnl)}</strong>
     <button class="banner-close-x" id="banner-clear-x" title="Clear highlighted position">✕</button>
   `;

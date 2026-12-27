@@ -108,6 +108,14 @@ def export_live_chart_data(market_type: str, out_dir: Path) -> None:
             if not pid or not open_ts:
                 continue
             status = str(d.get("status") or "OPEN").upper()
+            pm = d.get("position_management") or {}
+            exit_reason = str(d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""))
+            lock_active = bool(pm.get("activated") or pm.get("active") or d.get("profit_lock_active"))
+            lock_raw = (
+                pm.get("protected_stop") or d.get("exit_price")
+                if "lock" in exit_reason.lower()
+                else (pm.get("protected_stop") if (status == "OPEN" and lock_active) else None)
+            )
             trades_by_id[pid] = {
                 "id": pid,
                 "side": str(d.get("side") or "BUY").upper(),
@@ -118,7 +126,8 @@ def export_live_chart_data(market_type: str, out_dir: Path) -> None:
                 "exit": round(float(d["exit_price"]), 2) if d.get("exit_price") is not None else None,
                 "tp": round(float(ex["take_profit"]), 2) if ex.get("take_profit") is not None else None,
                 "sl": round(float(ex["stop_loss"]), 2) if ex.get("stop_loss") is not None else None,
-                "exit_reason": d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""),
+                "lock": round(float(lock_raw), 2) if lock_raw is not None else None,
+                "exit_reason": exit_reason,
                 "pnl": round(float(d.get("net_pnl") if d.get("net_pnl") is not None else (d.get("unrealized_pnl") or 0)), 2),
             }
     else:
@@ -138,6 +147,14 @@ def export_live_chart_data(market_type: str, out_dir: Path) -> None:
             status = str(d.get("status") or "OPEN").upper()
             tp_raw = d.get("tp_price") if d.get("tp_price") is not None else ex.get("take_profit")
             sl_raw = d.get("sl_price") if d.get("sl_price") is not None else ex.get("stop_loss")
+            pm = d.get("position_management") or {}
+            exit_reason = str(d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""))
+            lock_active = bool(pm.get("activated") or pm.get("active") or d.get("profit_lock_active"))
+            lock_raw = (
+                pm.get("protected_stop") or d.get("exit_price")
+                if "lock" in exit_reason.lower()
+                else (pm.get("protected_stop") if (status == "OPEN" and lock_active) else None)
+            )
             trades_by_id[pid] = {
                 "id": pid,
                 "side": side,
@@ -148,7 +165,8 @@ def export_live_chart_data(market_type: str, out_dir: Path) -> None:
                 "exit": round(float(d["exit_price"]), 2) if d.get("exit_price") is not None else None,
                 "tp": round(float(tp_raw), 2) if tp_raw is not None else None,
                 "sl": round(float(sl_raw), 2) if sl_raw is not None else None,
-                "exit_reason": d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""),
+                "lock": round(float(lock_raw), 2) if lock_raw is not None else None,
+                "exit_reason": exit_reason,
                 "pnl": round(float(d.get("net_pnl") if d.get("net_pnl") is not None else (d.get("unrealized_pnl") or 0)), 2),
             }
     tcon.close()
@@ -398,5 +416,5 @@ def render_live_candle_chart_scripts(
     return (
         f"<script>window.__SSH_LIVE_CHART_CONFIG__ = {cfg};</script>\n"
         '    <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>\n'
-        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261227-2"></script>'
+        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261227-3"></script>'
     )
