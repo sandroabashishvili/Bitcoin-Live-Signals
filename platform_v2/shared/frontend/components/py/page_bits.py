@@ -116,7 +116,7 @@ def render_page_head(
         for href in extra_css_hrefs
     )
     analytics_script = (
-        f'\n    <script src="/Bitcoin-Live-Signals/shared/components/js/analytics-consent.js" '
+        f'\n    <script src="/shared/frontend/components/js/analytics-consent.js" '
         f'defer data-measurement-id="{GA_MEASUREMENT_ID}"></script>'
     )
     return f"""    <meta charset="UTF-8" />
