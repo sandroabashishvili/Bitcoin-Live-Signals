@@ -410,12 +410,15 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
           const isOpen = tr.status === "OPEN" || !tr.close_time;
           const lastBar = state.currentCandles[state.currentCandles.length - 1];
           const anchorOpenTime = isOpen && lastBar ? Math.min(tr.open_time, lastBar.time) : tr.open_time;
-          const tEnd = tr.close_time || anchorOpenTime;
+          const anchorCloseTime = !isOpen && tr.close_time && lastBar ? Math.min(tr.close_time, lastBar.time) : tr.close_time;
+          const tEnd = anchorCloseTime || anchorOpenTime;
           if (tEnd < range.from - 86400 || anchorOpenTime > range.to + 86400) continue;
 
           const x1 = timeToX(anchorOpenTime);
-          const x2 = !isOpen && tr.close_time ? timeToX(tr.close_time) : null;
+          const x2 = !isOpen && anchorCloseTime ? timeToX(anchorCloseTime) : null;
           if (x1 == null) continue;
+          const x1Visible = x1 >= 0 && x1 <= plotW;
+          const x2Visible = x2 != null && x2 >= 0 && x2 <= plotW;
 
           const isLong = isLongSide(tr.side);
           const win = (tr.pnl || 0) >= 0;
@@ -494,46 +497,46 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
             ctx.stroke();
           }
 
-          if (showLabels || isOpen) {
-            ctx.font = "700 10px Inter, -apple-system, sans-serif";
-            const txt = isOpen
-              ? `${isLong ? "▲" : "▼"} #${tr.seq} OPEN`
-              : `${isLong ? "▲" : "▼"} #${tr.seq}`;
-            const tw = ctx.measureText(txt).width + 12;
-            const pillX = Math.max(4, Math.min(plotW - tw - 4, x1 - tw / 2));
-            const pillY = isLong ? y1 : y1 - 17;
-            ctx.fillStyle = "#12161d";
-            ctx.strokeStyle = entryCol;
-            ctx.lineWidth = isOpen ? 1.5 : 1.25;
-            ctx.beginPath();
-            ctx.roundRect(pillX, pillY, tw, 17, 4);
-            ctx.fill();
-            ctx.stroke();
-            ctx.fillStyle = entryCol;
-            ctx.textAlign = "center";
-            ctx.fillText(txt, pillX + tw / 2, pillY + 12);
-            if (pillX + tw >= 0 && pillX <= plotW) {
+          if (x1Visible) {
+            if (showLabels || isOpen) {
+              ctx.font = "700 10px Inter, -apple-system, sans-serif";
+              const txt = isOpen
+                ? `${isLong ? "▲" : "▼"} #${tr.seq} OPEN`
+                : `${isLong ? "▲" : "▼"} #${tr.seq}`;
+              const tw = ctx.measureText(txt).width + 12;
+              const pillX = Math.max(4, Math.min(plotW - tw - 4, x1 - tw / 2));
+              const pillY = isLong ? y1 : y1 - 17;
+              ctx.fillStyle = "#12161d";
+              ctx.strokeStyle = entryCol;
+              ctx.lineWidth = isOpen ? 1.5 : 1.25;
+              ctx.beginPath();
+              ctx.roundRect(pillX, pillY, tw, 17, 4);
+              ctx.fill();
+              ctx.stroke();
+              ctx.fillStyle = entryCol;
+              ctx.textAlign = "center";
+              ctx.fillText(txt, pillX + tw / 2, pillY + 12);
               badgeHitboxes.push({ x: pillX, y: pillY, w: tw, h: 17, trade: tr, kind: isOpen ? "OPEN" : "ENTRY" });
-            }
-          } else {
-            const sz = 4.5;
-            ctx.fillStyle = entryCol;
-            ctx.beginPath();
-            if (isLong) {
-              ctx.moveTo(x1, y1 - sz);
-              ctx.lineTo(x1 - sz, y1 + sz * 0.75);
-              ctx.lineTo(x1 + sz, y1 + sz * 0.75);
             } else {
-              ctx.moveTo(x1, y1 + sz);
-              ctx.lineTo(x1 - sz, y1 - sz * 0.75);
-              ctx.lineTo(x1 + sz, y1 - sz * 0.75);
+              const sz = 4.5;
+              ctx.fillStyle = entryCol;
+              ctx.beginPath();
+              if (isLong) {
+                ctx.moveTo(x1, y1 - sz);
+                ctx.lineTo(x1 - sz, y1 + sz * 0.75);
+                ctx.lineTo(x1 + sz, y1 + sz * 0.75);
+              } else {
+                ctx.moveTo(x1, y1 + sz);
+                ctx.lineTo(x1 - sz, y1 - sz * 0.75);
+                ctx.lineTo(x1 + sz, y1 - sz * 0.75);
+              }
+              ctx.closePath();
+              ctx.fill();
+              badgeHitboxes.push({ x: x1 - 7, y: y1 - 7, w: 14, h: 14, trade: tr, kind: isOpen ? "OPEN" : "ENTRY" });
             }
-            ctx.closePath();
-            ctx.fill();
-            badgeHitboxes.push({ x: x1 - 7, y: y1 - 7, w: 14, h: 14, trade: tr, kind: isOpen ? "OPEN" : "ENTRY" });
           }
 
-          if (x2 != null && y2 != null) {
+          if (x2Visible && y2 != null) {
             if (showLabels) {
               ctx.font = "700 10px Inter, -apple-system, sans-serif";
               const txt = rInfo.code;

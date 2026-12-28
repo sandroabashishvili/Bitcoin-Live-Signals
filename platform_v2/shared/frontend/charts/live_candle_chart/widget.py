@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import sqlite3
 from datetime import UTC, datetime
 from pathlib import Path
@@ -12,6 +13,16 @@ from typing import Any
 V2_ROOT = Path(__file__).resolve().parents[4]
 MARKET_DB = V2_ROOT / "runtime/database/smartsignalhub_market_data.sqlite3"
 TRADING_DB = V2_ROOT / "runtime/database/smartsignalhub_trading.sqlite3"
+
+
+def _atomic_write_text(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    with tmp_path.open("w", encoding="utf-8") as fh:
+        fh.write(text)
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp_path, path)
 
 
 def _parse_ts_sec(val: Any) -> int | None:
@@ -57,11 +68,11 @@ def export_live_chart_data(market_type: str, out_dir: Path) -> None:
     market = "futures" if market_type == "futures" else "spot"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Candles
-    con = sqlite3.connect(f"file:{MARKET_DB}?mode=ro", uri=True)
+    # 1. Candles (bounded limits so exported JSON stays fast and compact long-term)
     candles_out: dict[str, list[list[float]]] = {}
-    for tf, limit in (("5m", 6000), ("15m", None), ("4h", None)):
-        if limit:
+    con = sqlite3.connect(f"file:{MARKET_DB}?mode=ro", uri=True)
+    try:
+        for tf, limit in (("5m", 6000), ("15m", 6000), ("4h", 1500)):
             rows = con.execute(
                 """
                 SELECT event_time_ms, open, high, low, close, volume
@@ -73,105 +84,98 @@ def export_live_chart_data(market_type: str, out_dir: Path) -> None:
                 (market, tf, limit),
             ).fetchall()
             rows.reverse()
-        else:
-            rows = con.execute(
-                """
-                SELECT event_time_ms, open, high, low, close, volume
-                FROM market_observations
-                WHERE market_type = ? AND dataset = 'candles' AND symbol = 'BTCUSDT' AND timeframe = ?
-                ORDER BY event_time_ms ASC
-                """,
-                (market, tf),
-            ).fetchall()
-        dedup: dict[int, list[float]] = {}
-        for ts_ms, o, h, l, c, v in rows:
-            if None in (ts_ms, o, h, l, c):
-                continue
-            t = int(ts_ms) // 1000
-            dedup[t] = [t, round(float(o), 2), round(float(h), 2), round(float(l), 2), round(float(c), 2), round(float(v or 0), 3)]
-        candles_out[tf] = [dedup[k] for k in sorted(dedup)]
-    con.close()
+            dedup: dict[int, list[float]] = {}
+            for ts_ms, o, h, l, c, v in rows:
+                if None in (ts_ms, o, h, l, c):
+                    continue
+                t = int(ts_ms) // 1000
+                dedup[t] = [t, round(float(o), 2), round(float(h), 2), round(float(l), 2), round(float(c), 2), round(float(v or 0), 3)]
+            candles_out[tf] = [dedup[k] for k in sorted(dedup)]
+    finally:
+        con.close()
     candles_out["1h"] = _aggregate_candles(candles_out.get("15m", []), 3600)
     candles_out["1d"] = _aggregate_candles(candles_out.get("4h", []), 86400)
-    (out_dir / f"candles_{market}.json").write_text(json.dumps(candles_out, separators=(",", ":")), encoding="utf-8")
+    _atomic_write_text(out_dir / f"candles_{market}.json", json.dumps(candles_out, separators=(",", ":")))
 
     # 2. Positions / Trades
     tcon = sqlite3.connect(f"file:{TRADING_DB}?mode=ro", uri=True)
     trades_by_id: dict[str, dict[str, Any]] = {}
-    if market == "spot":
-        q = "SELECT payload_json FROM runtime_rows WHERE system='spot' AND family='positions' ORDER BY rowid ASC"
-        for (payload,) in tcon.execute(q):
-            d = json.loads(payload)
-            pid = str(d.get("position_id") or "")
-            ex = d.get("execution") or {}
-            open_ts = _parse_ts_sec(d.get("opened_at_ms") or d.get("opened_at") or d.get("decision_time"))
-            if not pid or not open_ts:
-                continue
-            status = str(d.get("status") or "OPEN").upper()
-            pm = d.get("position_management") or {}
-            exit_reason = str(d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""))
-            lock_active = bool(pm.get("activated") or pm.get("active") or d.get("profit_lock_active"))
-            lock_raw = (
-                pm.get("protected_stop") or d.get("exit_price")
-                if "lock" in exit_reason.lower()
-                else (pm.get("protected_stop") if (status == "OPEN" and lock_active) else None)
-            )
-            trades_by_id[pid] = {
-                "id": pid,
-                "side": str(d.get("side") or "BUY").upper(),
-                "status": status,
-                "open_time": open_ts,
-                "close_time": _parse_ts_sec(d.get("closed_at")),
-                "entry": round(float(ex.get("entry_price") or d.get("signal_reference_price") or 0), 2),
-                "exit": round(float(d["exit_price"]), 2) if d.get("exit_price") is not None else None,
-                "tp": round(float(ex["take_profit"]), 2) if ex.get("take_profit") is not None else None,
-                "sl": round(float(ex["stop_loss"]), 2) if ex.get("stop_loss") is not None else None,
-                "lock": round(float(lock_raw), 2) if lock_raw is not None else None,
-                "exit_reason": exit_reason,
-                "pnl": round(float(d.get("net_pnl") if d.get("net_pnl") is not None else (d.get("unrealized_pnl") or 0)), 2),
-            }
-    else:
-        q = "SELECT payload_json FROM runtime_rows WHERE system='futures' AND family='futures_position_events' ORDER BY rowid ASC"
-        for (payload,) in tcon.execute(q):
-            d = json.loads(payload)
-            pid = str(d.get("position_id") or "")
-            ex = d.get("execution") or {}
-            open_ts = _parse_ts_sec(d.get("opened_at_ms") or d.get("opened_at") or d.get("entry_decision_time"))
-            if not pid or not open_ts:
-                continue
-            side = str(d.get("side") or "LONG").upper()
-            if side == "BUY":
-                side = "LONG"
-            elif side == "SELL":
-                side = "SHORT"
-            status = str(d.get("status") or "OPEN").upper()
-            tp_raw = d.get("tp_price") if d.get("tp_price") is not None else ex.get("take_profit")
-            sl_raw = d.get("sl_price") if d.get("sl_price") is not None else ex.get("stop_loss")
-            pm = d.get("position_management") or {}
-            exit_reason = str(d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""))
-            lock_active = bool(pm.get("activated") or pm.get("active") or d.get("profit_lock_active"))
-            lock_raw = (
-                pm.get("protected_stop") or d.get("exit_price")
-                if "lock" in exit_reason.lower()
-                else (pm.get("protected_stop") if (status == "OPEN" and lock_active) else None)
-            )
-            trades_by_id[pid] = {
-                "id": pid,
-                "side": side,
-                "status": status,
-                "open_time": open_ts,
-                "close_time": _parse_ts_sec(d.get("closed_at")),
-                "entry": round(float(d.get("entry_price") or ex.get("entry_price") or 0), 2),
-                "exit": round(float(d["exit_price"]), 2) if d.get("exit_price") is not None else None,
-                "tp": round(float(tp_raw), 2) if tp_raw is not None else None,
-                "sl": round(float(sl_raw), 2) if sl_raw is not None else None,
-                "lock": round(float(lock_raw), 2) if lock_raw is not None else None,
-                "exit_reason": exit_reason,
-                "pnl": round(float(d.get("net_pnl") if d.get("net_pnl") is not None else (d.get("unrealized_pnl") or 0)), 2),
-            }
-    tcon.close()
+    try:
+        if market == "spot":
+            q = "SELECT payload_json FROM runtime_rows WHERE system='spot' AND family='positions' ORDER BY rowid ASC"
+            for (payload,) in tcon.execute(q):
+                d = json.loads(payload)
+                pid = str(d.get("position_id") or "")
+                ex = d.get("execution") or {}
+                open_ts = _parse_ts_sec(d.get("opened_at_ms") or d.get("opened_at") or d.get("decision_time"))
+                if not pid or not open_ts:
+                    continue
+                status = str(d.get("status") or "OPEN").upper()
+                pm = d.get("position_management") or {}
+                exit_reason = str(d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""))
+                lock_active = bool(pm.get("activated") or pm.get("active") or d.get("profit_lock_active"))
+                lock_raw = (
+                    pm.get("protected_stop") or d.get("exit_price")
+                    if "lock" in exit_reason.lower()
+                    else (pm.get("protected_stop") if (status == "OPEN" and lock_active) else None)
+                )
+                trades_by_id[pid] = {
+                    "id": pid,
+                    "side": str(d.get("side") or "BUY").upper(),
+                    "status": status,
+                    "open_time": open_ts,
+                    "close_time": _parse_ts_sec(d.get("closed_at")),
+                    "entry": round(float(ex.get("entry_price") or d.get("signal_reference_price") or 0), 2),
+                    "exit": round(float(d["exit_price"]), 2) if d.get("exit_price") is not None else None,
+                    "tp": round(float(ex["take_profit"]), 2) if ex.get("take_profit") is not None else None,
+                    "sl": round(float(ex["stop_loss"]), 2) if ex.get("stop_loss") is not None else None,
+                    "lock": round(float(lock_raw), 2) if lock_raw is not None else None,
+                    "exit_reason": exit_reason,
+                    "pnl": round(float(d.get("net_pnl") if d.get("net_pnl") is not None else (d.get("unrealized_pnl") or 0)), 2),
+                }
+        else:
+            q = "SELECT payload_json FROM runtime_rows WHERE system='futures' AND family='futures_position_events' ORDER BY rowid ASC"
+            for (payload,) in tcon.execute(q):
+                d = json.loads(payload)
+                pid = str(d.get("position_id") or "")
+                ex = d.get("execution") or {}
+                open_ts = _parse_ts_sec(d.get("opened_at_ms") or d.get("opened_at") or d.get("entry_decision_time"))
+                if not pid or not open_ts:
+                    continue
+                side = str(d.get("side") or "LONG").upper()
+                if side == "BUY":
+                    side = "LONG"
+                elif side == "SELL":
+                    side = "SHORT"
+                status = str(d.get("status") or "OPEN").upper()
+                tp_raw = d.get("tp_price") if d.get("tp_price") is not None else ex.get("take_profit")
+                sl_raw = d.get("sl_price") if d.get("sl_price") is not None else ex.get("stop_loss")
+                pm = d.get("position_management") or {}
+                exit_reason = str(d.get("exit_reason") or ("OPEN" if status == "OPEN" else ""))
+                lock_active = bool(pm.get("activated") or pm.get("active") or d.get("profit_lock_active"))
+                lock_raw = (
+                    pm.get("protected_stop") or d.get("exit_price")
+                    if "lock" in exit_reason.lower()
+                    else (pm.get("protected_stop") if (status == "OPEN" and lock_active) else None)
+                )
+                trades_by_id[pid] = {
+                    "id": pid,
+                    "side": side,
+                    "status": status,
+                    "open_time": open_ts,
+                    "close_time": _parse_ts_sec(d.get("closed_at")),
+                    "entry": round(float(d.get("entry_price") or ex.get("entry_price") or 0), 2),
+                    "exit": round(float(d["exit_price"]), 2) if d.get("exit_price") is not None else None,
+                    "tp": round(float(tp_raw), 2) if tp_raw is not None else None,
+                    "sl": round(float(sl_raw), 2) if sl_raw is not None else None,
+                    "lock": round(float(lock_raw), 2) if lock_raw is not None else None,
+                    "exit_reason": exit_reason,
+                    "pnl": round(float(d.get("net_pnl") if d.get("net_pnl") is not None else (d.get("unrealized_pnl") or 0)), 2),
+                }
+    finally:
+        tcon.close()
     trades = sorted(trades_by_id.values(), key=lambda x: x["open_time"])
-    (out_dir / f"events_{market}.json").write_text(json.dumps({"trades": trades}, separators=(",", ":")), encoding="utf-8")
+    _atomic_write_text(out_dir / f"events_{market}.json", json.dumps({"trades": trades}, separators=(",", ":")))
 
 
 def render_live_candle_chart_section(
@@ -417,5 +421,5 @@ def render_live_candle_chart_scripts(
     return (
         f"<script>window.__SSH_LIVE_CHART_CONFIG__ = {cfg};</script>\n"
         '    <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>\n'
-        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261228-5"></script>'
+        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261229-1"></script>'
     )
