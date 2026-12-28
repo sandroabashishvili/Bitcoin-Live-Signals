@@ -702,6 +702,14 @@
 
   .signal-plan-cell strong {
     font-size: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 5px;
+  }
+
+  .signal-plan-cell strong small {
+    font-size: 11px;
   }
 
   .signal-meta-footer {
@@ -735,5 +743,32 @@
     border-radius: 7px;
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .signal-hero-summary,
+  .overview-context-panel .panel-intro,
+  .overview-compact-chart-panel .panel-intro {
+    font-size: 13px;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  .chart-stat-chips {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 5px;
+  }
+
+  .chart-stat-chip {
+    justify-content: center;
+    padding: 4px 5px;
+    gap: 4px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .chart-stat-chip > span {
+    font-size: 9.5px;
   }
 }

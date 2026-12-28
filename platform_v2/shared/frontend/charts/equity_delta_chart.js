@@ -85,38 +85,57 @@ function buildOption(E, theme) {
   const maxDataAbs = data.reduce((acc, item) => Math.max(acc, Math.abs(Number(item.value?.[1]) || 0)), 0);
   const bound = niceSymmetricPercentBound(maxDataAbs);
   const markPoints = [];
+  const lastVal = Number(last[1]);
+  const lastTime = Number(last[0]);
+  const firstTime = Number(data[0].value[0]);
+  const timeSpan = Math.max(1, lastTime - firstTime);
+
+  const isNearLast = (pt) => {
+    if (!pt) return true;
+    const valDiff = Math.abs(Number(pt[1]) - lastVal);
+    const timeDiff = Math.abs(Number(pt[0]) - lastTime);
+    return valDiff < bound * 0.22 && timeDiff < timeSpan * 0.28;
+  };
 
   if (payload.max_point && payload.max_point[1] !== last[1]) {
     const maxTone = Number(payload.max_point[1]) >= 0 ? theme.green : theme.red;
+    const hideMaxLabel = isMobile || isNearLast(payload.max_point);
     markPoints.push({
       coord: payload.max_point,
       value: payload.max_point[1],
       name: "Max",
+      symbolSize: isMobile ? 8 : (compact ? 14 : 16),
       itemStyle: { color: maxTone },
-      label: { color: maxTone },
+      label: { show: !hideMaxLabel, color: maxTone },
     });
   }
   if (payload.min_point && payload.min_point[1] !== last[1]) {
     const minTone = Number(payload.min_point[1]) >= 0 ? theme.green : theme.red;
+    const hideMinLabel = isMobile || isNearLast(payload.min_point);
     markPoints.push({
       coord: payload.min_point,
       value: payload.min_point[1],
       name: "Min",
+      symbolSize: isMobile ? 8 : (compact ? 14 : 16),
       itemStyle: { color: minTone },
-      label: { color: minTone },
+      label: { show: !hideMinLabel, color: minTone },
     });
   }
   markPoints.push({
     coord: last,
     name: "Last",
+    symbolSize: isMobile ? 10 : (compact ? 14 : 16),
     itemStyle: { color: lastColor, borderColor: "#ffffff", borderWidth: 2 },
     label: {
+      show: true,
       color: lastColor,
       position: "left",
-      distance: 10,
+      distance: isMobile ? 8 : 10,
+      fontSize: isMobile ? 11 : 12,
+      fontWeight: 700,
       backgroundColor: "rgba(9,17,26,0.92)",
       borderRadius: 6,
-      padding: [4, 6],
+      padding: isMobile ? [3, 6] : [4, 6],
       formatter() {
         const val = Number(last[1]);
         return `${val >= 0 ? "+" : ""}${val.toFixed(2)}%`;
@@ -196,6 +215,7 @@ function buildOption(E, theme) {
     },
     xAxis: {
       type: "time",
+      splitNumber: isMobile ? 4 : 6,
       axisPointer: {
         label: {
           formatter(params) {
@@ -207,6 +227,7 @@ function buildOption(E, theme) {
         show: true,
         color: theme.muted,
         fontSize: isMobile ? 10 : 11,
+        margin: 10,
         hideOverlap: true,
         formatter: formatAxisDate,
       },
@@ -260,7 +281,7 @@ function buildOption(E, theme) {
             width: 1.2,
             opacity: 1,
           },
-          data: [{ yAxis: 0, label: { position: "insideEndTop" } }],
+          data: [{ yAxis: 0, label: { position: "insideStartTop" } }],
         },
         markPoint: {
           symbolSize: compact ? 14 : 16,

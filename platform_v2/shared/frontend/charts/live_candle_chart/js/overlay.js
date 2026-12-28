@@ -17,10 +17,10 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
   const ctx = overlay.getContext("2d");
   let badgeHitboxes = [];
 
-  function hitTestBadge(x, y) {
+  function hitTestBadge(x, y, pad = 5) {
     for (let i = badgeHitboxes.length - 1; i >= 0; i--) {
       const b = badgeHitboxes[i];
-      if (x >= b.x - 3 && x <= b.x + b.w + 3 && y >= b.y - 3 && y <= b.y + b.h + 3) {
+      if (x >= b.x - pad && x <= b.x + b.w + pad && y >= b.y - pad && y <= b.y + b.h + pad) {
         return b;
       }
     }
@@ -500,7 +500,7 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
               ? `${isLong ? "▲" : "▼"} #${tr.seq} OPEN`
               : `${isLong ? "▲" : "▼"} #${tr.seq}`;
             const tw = ctx.measureText(txt).width + 12;
-            const pillX = x1 - tw / 2;
+            const pillX = Math.max(4, Math.min(plotW - tw - 4, x1 - tw / 2));
             const pillY = isLong ? y1 : y1 - 17;
             ctx.fillStyle = "#12161d";
             ctx.strokeStyle = entryCol;
@@ -538,7 +538,7 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
               ctx.font = "700 10px Inter, -apple-system, sans-serif";
               const txt = rInfo.code;
               const tw = ctx.measureText(txt).width + 8;
-              const bx = x2 - tw / 2;
+              const bx = Math.max(4, Math.min(plotW - tw - 4, x2 - tw / 2));
               const by = y2 - 8;
               ctx.fillStyle = "#12161d";
               ctx.strokeStyle = exitCol;
@@ -549,7 +549,7 @@ export function createOverlay({ state, chart, candleSeries, container, overlay }
               ctx.stroke();
               ctx.fillStyle = exitCol;
               ctx.textAlign = "center";
-              ctx.fillText(txt, x2, y2 + 3.5);
+              ctx.fillText(txt, bx + tw / 2, y2 + 3.5);
               badgeHitboxes.push({ x: bx, y: by, w: tw, h: 16, trade: tr, kind: rInfo.code });
             } else {
               ctx.fillStyle = exitCol;

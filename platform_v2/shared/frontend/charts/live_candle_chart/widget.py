@@ -237,9 +237,6 @@ def render_live_candle_chart_section(
                     <button class="btn" type="button" data-outcome="LOCK">Lock</button>
                   </div>
                   <button class="btn btn-clear-pos" type="button" id="clear-lines" style="display:none;" title="Clear highlighted position (Esc)">✕ Clear</button>
-                  <button class="btn" type="button" id="btn-refresh" title="Refresh data &amp; reset chart view">↻</button>
-                  <button class="btn" type="button" id="btn-shot" title="Download chart PNG">📷</button>
-                  <button class="btn" type="button" id="btn-fs" title="Toggle Fullscreen">⛶</button>
                 </div>
               </div>
 
@@ -333,12 +330,16 @@ def render_live_candle_chart_section(
                   <button class="btn" type="button" data-days="0">ALL</button>
                 </div>
 
-                <div class="selected-trade-banner" id="selected-trade-banner">
-                  Click any position to inspect · Click empty space or Esc to clear.
-                </div>
+                <div class="selected-trade-banner" id="selected-trade-banner"></div>
 
-                <div class="toolbar-group">
+                <div class="toolbar-group footer-right-group">
                   <span class="utc-clock" id="utc-clock"></span>
+                  <div class="toolbar-group chart-actions-group">
+                    <button class="btn btn-mobile-draw" type="button" id="btn-mobile-draw" title="Toggle drawing tools">✏️</button>
+                    <button class="btn" type="button" id="btn-refresh" title="Refresh data &amp; reset chart view">↻</button>
+                    <button class="btn" type="button" id="btn-shot" title="Download chart PNG">📷</button>
+                    <button class="btn" type="button" id="btn-fs" title="Toggle Fullscreen">⛶</button>
+                  </div>
                   <div class="toolbar-group" id="scale-group">
                     <button class="btn" type="button" data-scale="pct" title="Percentage scale">%</button>
                     <button class="btn" type="button" data-scale="log" title="Logarithmic scale">Log</button>
@@ -416,5 +417,5 @@ def render_live_candle_chart_scripts(
     return (
         f"<script>window.__SSH_LIVE_CHART_CONFIG__ = {cfg};</script>\n"
         '    <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>\n'
-        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261227-3"></script>'
+        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261228-4"></script>'
     )

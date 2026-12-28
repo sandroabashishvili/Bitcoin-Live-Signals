@@ -11,3 +11,18 @@
   border: 0;
   box-shadow: none;
 }
+
+@media (max-width: 720px) {
+  .page-chrome .hero {
+    padding-top: 78px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(22px, 6.2vw, 28px);
+    line-height: 1.15;
+  }
+
+  .page.chart-page-shell {
+    padding-top: 8px;
+  }
+}

@@ -238,10 +238,12 @@ def render_site_navigation(*, active_page: str, base_prefix: str = "..") -> str:
           menu.setAttribute("aria-hidden", "true");
           const setMenuPosition = () => {{
             const rect = toggle.getBoundingClientRect();
-            const top = Math.round(rect.bottom);
+            const nav = document.querySelector(".global-nav-shell");
+            const navBottom = nav ? Math.round(nav.getBoundingClientRect().bottom) : 0;
+            const top = Math.max(Math.round(rect.bottom), navBottom + 4);
             menu.style.top = `${{top}}px`;
-            menu.style.maxHeight = `calc(100vh - ${{top}}px)`;
-            menu.style.right = "16px";
+            menu.style.maxHeight = `calc(100vh - ${{top}}px - 8px)`;
+            menu.style.right = "10px";
             menu.style.left = "auto";
           }};
           const closeMenu = () => {{

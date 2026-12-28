@@ -34,11 +34,13 @@ const clearBtn = document.getElementById("clear-lines");
 const utcClock = document.getElementById("utc-clock");
 const autoScaleBtn = document.getElementById("btn-auto-scale");
 
+const isMobileViewport = () => window.matchMedia("(max-width: 720px)").matches;
+
 const chart = LightweightCharts.createChart(container, {
   layout: {
     background: { type: "solid", color: "#0b0e11" },
     textColor: "#9aa4b2",
-    fontSize: 13,
+    fontSize: isMobileViewport() ? 11 : 13,
   },
   grid: {
     vertLines: { color: "#1c2128" },
@@ -57,13 +59,13 @@ const chart = LightweightCharts.createChart(container, {
     borderColor: "#2b3139",
     timeVisible: true,
     secondsVisible: false,
-    rightOffset: 14,
+    rightOffset: isMobileViewport() ? 6 : 14,
   },
   handleScroll: {
     mouseWheel: true,
     pressedMouseMove: true,
     horzTouchDrag: true,
-    vertTouchDrag: true,
+    vertTouchDrag: !isMobileViewport(),
   },
   handleScale: {
     axisPressedMouseMove: { time: true, price: true },
@@ -135,7 +137,7 @@ function clearTradeLines() {
   state.selectedTrade = null;
   candleSeries.applyOptions({ priceLineVisible: true, lastValueVisible: true });
   clearBtn.style.display = "none";
-  banner.textContent = "Click any position to inspect · Click empty space or Esc to clear.";
+  banner.innerHTML = "";
   document.querySelectorAll("#trades-tbody tr.selected").forEach((r) => r.classList.remove("selected"));
   drawLiveOpenPriceLines();
   overlayApi.redrawOverlay();
@@ -381,9 +383,57 @@ chart.subscribeCrosshairMove((param) => {
   renderTooltip(param.time, param.point);
 });
 
+let badgeTapStart = null;
+let lastDirectTapTs = 0;
+
+container.addEventListener("pointerdown", (e) => {
+  if (state.tool !== "cursor") return;
+  if (e.pointerType === "mouse" && e.button !== 0) return;
+  const rect = container.getBoundingClientRect();
+  badgeTapStart = {
+    x: e.clientX - rect.left,
+    y: e.clientY - rect.top,
+    pointerType: e.pointerType,
+    time: performance.now(),
+  };
+}, { capture: true });
+
+container.addEventListener("pointerup", (e) => {
+  if (!badgeTapStart || state.tool !== "cursor") {
+    badgeTapStart = null;
+    return;
+  }
+  const start = badgeTapStart;
+  badgeTapStart = null;
+  const rect = container.getBoundingClientRect();
+  const x = e.clientX - rect.left;
+  const y = e.clientY - rect.top;
+  const moved = Math.hypot(x - start.x, y - start.y);
+  const elapsed = performance.now() - start.time;
+  if (moved > 10 || elapsed > 500) return;
+  if (x >= rect.width - overlayApi.getPriceAxisWidth() || y >= rect.height - 28) return;
+
+  const pad = start.pointerType === "touch" ? 12 : 6;
+  const badgeHit = overlayApi.hitTestBadge(x, y, pad);
+  if (badgeHit) {
+    lastDirectTapTs = performance.now();
+    tooltipEl.style.display = "none";
+    selectTrade(badgeHit.trade, false);
+    return;
+  }
+  if (start.pointerType === "touch" && state.selectedTrade) {
+    const drawHit = drawingsApi.hitTestDrawing(x, y);
+    if (drawHit < 0) {
+      lastDirectTapTs = performance.now();
+      clearTradeLines();
+    }
+  }
+}, { capture: true });
+
 chart.subscribeClick((param) => {
   drawingsApi.hideContextMenu();
   if (state.tool !== "cursor") return;
+  if (performance.now() - lastDirectTapTs < 350) return;
   if (param && param.point) {
     const drawHit = drawingsApi.hitTestDrawing(param.point.x, param.point.y);
     if (drawHit >= 0) {
@@ -392,7 +442,7 @@ chart.subscribeClick((param) => {
     }
     if (state.selectedDrawingIdx >= 0) drawingsApi.selectDrawing(-1);
 
-    const badgeHit = overlayApi.hitTestBadge(param.point.x, param.point.y);
+    const badgeHit = overlayApi.hitTestBadge(param.point.x, param.point.y, 6);
     if (badgeHit) {
       selectTrade(badgeHit.trade, false);
       return;
@@ -515,9 +565,54 @@ document.getElementById("btn-shot").addEventListener("click", () => {
   a.click();
 });
 
-document.getElementById("btn-fs").addEventListener("click", () => {
-  if (!document.fullscreenElement) chartCard.requestFullscreen?.();
-  else document.exitFullscreen?.();
+const fsBtn = document.getElementById("btn-fs");
+const setPseudoFullscreen = (active) => {
+  chartCard.classList.toggle("is-fullscreen", active);
+  document.body.classList.toggle("ssh-chart-fs-lock", active);
+  fsBtn.textContent = active ? "✕" : "⛶";
+  fsBtn.title = active ? "Exit Fullscreen" : "Toggle Fullscreen";
+  setTimeout(resize, 60);
+  setTimeout(resize, 220);
+};
+
+fsBtn.addEventListener("click", () => {
+  const inNativeFs = Boolean(document.fullscreenElement);
+  const inPseudoFs = chartCard.classList.contains("is-fullscreen");
+  if (inNativeFs) {
+    document.exitFullscreen?.();
+    return;
+  }
+  if (inPseudoFs) {
+    setPseudoFullscreen(false);
+    return;
+  }
+  // On narrow mobile viewports (and iOS Safari), CSS fixed 100dvh fullscreen
+  // is far more reliable than native requestFullscreen().
+  if (isMobileViewport() || !chartCard.requestFullscreen) {
+    setPseudoFullscreen(true);
+    return;
+  }
+  chartCard.requestFullscreen().catch(() => setPseudoFullscreen(true));
+});
+
+document.addEventListener("fullscreenchange", () => {
+  const active = Boolean(document.fullscreenElement);
+  fsBtn.textContent = active ? "✕" : "⛶";
+  setTimeout(resize, 80);
+  setTimeout(resize, 220);
+});
+
+window.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && chartCard.classList.contains("is-fullscreen")) {
+    setPseudoFullscreen(false);
+  }
+});
+
+const mobileDrawBtn = document.getElementById("btn-mobile-draw");
+mobileDrawBtn?.addEventListener("click", () => {
+  const open = chartCard.classList.toggle("draw-rail-open");
+  mobileDrawBtn.classList.toggle("active", open);
+  setTimeout(resize, 30);
 });
 
 const tickClock = () => { utcClock.textContent = new Date().toISOString().slice(11, 19) + " UTC"; };
@@ -525,11 +620,18 @@ tickClock();
 setInterval(tickClock, 1000);
 
 const resize = () => {
-  chart.applyOptions({ width: container.clientWidth, height: container.clientHeight });
+  const mobile = isMobileViewport();
+  chart.applyOptions({
+    width: container.clientWidth,
+    height: container.clientHeight,
+    layout: { fontSize: mobile ? 11 : 13 },
+    timeScale: { rightOffset: mobile ? 6 : 14 },
+    handleScroll: { vertTouchDrag: !mobile },
+  });
   requestAnimationFrame(overlayApi.redrawOverlay);
 };
 window.addEventListener("resize", resize);
-document.addEventListener("fullscreenchange", () => setTimeout(resize, 90));
+window.addEventListener("orientationchange", () => setTimeout(resize, 200));
 
 // Silent background auto-refresh:
 // Waits for the 15m cycle window (:01:30, :16:30, :31:30, :46:30 UTC), then uses

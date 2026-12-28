@@ -75,6 +75,7 @@ export function createPanZoom({ state, chart, candleSeries, container, autoScale
   let dragTrack = null;
 
   container.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "touch") return;
     if (state.tool !== "cursor" || e.button !== 0) return;
     const rect = container.getBoundingClientRect();
     const relX = e.clientX - rect.left;

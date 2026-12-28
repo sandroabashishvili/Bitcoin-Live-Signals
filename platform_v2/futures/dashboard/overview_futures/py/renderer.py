@@ -102,7 +102,6 @@ class OverviewFuturesPageRenderer:
             {self._render_panel_heading("Equity Δ% from Start", "overview.equity_chart.panel")}
             {self._render_equity_summary_chips(payload)}
           </div>
-          <p class="panel-intro">Equity drift from starting capital across recorded daily metric snapshots.</p>
           <div class="chart-shell">
             <div id="overview-equity-chart" class="chart-canvas" role="img" aria-label="Equity delta chart"></div>
           </div>

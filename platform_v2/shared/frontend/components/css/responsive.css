@@ -107,20 +107,26 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 54px;
-    min-height: 54px;
-    padding: 8px 12px;
-    font-size: 36px;
+    min-width: 38px;
+    min-height: 34px;
+    padding: 2px 6px;
+    font-size: 22px;
     line-height: 1;
-    border-radius: 0;
+    border-radius: 6px;
     border: 0;
     background: transparent;
     transform: none;
     position: fixed;
-    top: 90px;
-    right: 16px;
+    top: 4px;
+    right: 10px;
     margin: 0;
-    z-index: 70;
+    z-index: 75;
+  }
+
+  .subnav-mobile-menu {
+    top: 76px !important;
+    right: 10px !important;
+    z-index: 1000 !important;
   }
 
   .subnav-shell.subnav-open .subnav-mobile-menu {
