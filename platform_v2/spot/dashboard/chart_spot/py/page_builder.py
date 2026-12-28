@@ -41,10 +41,10 @@ class ChartSpotPageService:
     title="Bitcoin Spot Live Chart & Positions | Bitcoin Live Signals",
     description="Interactive BTCUSDT Spot candlestick chart with recorded trade entries, TP/SL zones, EMA indicators, drawing tools, and fullscreen view.",
     canonical_path="/spot/dashboard/chart_spot/index.html",
-    css_href="./css/styles.css",
+    css_href="./css/styles.css?v=20261228-4",
     favicon_prefix="../../../public_site/",
     extra_css_hrefs=(
-        "../../../shared/frontend/charts/live_candle_chart/css/widget.css?v=20261227-1",
+        "../../../shared/frontend/charts/live_candle_chart/css/widget.css?v=20261228-4",
     ),
     og_description="Interactive BTCUSDT Spot candlestick chart with recorded positions, TP/SL zones, and technical drawing tools.",
     twitter_description="Interactive BTCUSDT Spot candlestick chart with recorded positions, TP/SL zones, and technical drawing tools.",

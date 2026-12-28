@@ -46,7 +46,7 @@ class OverviewPageRenderer:
     title="Bitcoin Spot Signals, Entry/TP/SL & Portfolio | Bitcoin Live Signals",
     description="Live Bitcoin Spot signals by Bitcoin Live Signals with multi-timeframe context, Entry/TP/SL plans, daily runtime summary, and simulated portfolio tracking.",
     canonical_path="/spot/dashboard/overview_spot/index.html",
-    css_href="./css/styles.css",
+    css_href="./css/styles.css?v=20261228-4",
     favicon_prefix="../../../public_site/",
     extra_css_hrefs=(
         "../../../shared/frontend/charts/charts.css",

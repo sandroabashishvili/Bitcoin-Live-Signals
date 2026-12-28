@@ -40,7 +40,7 @@ class OverviewFuturesPageRenderer:
     title="Bitcoin Futures Long/Short Signals & Execution | Bitcoin Live Signals",
     description="Live Bitcoin Futures LONG/SHORT signals with multi-timeframe context, Entry/TP/SL gates, simulated execution metrics, and equity history.",
     canonical_path="/futures/dashboard/overview_futures/index.html",
-    css_href="./css/styles.css",
+    css_href="./css/styles.css?v=20261228-4",
     extra_css_hrefs=(
         "../../../shared/frontend/charts/charts.css",
         "../../../shared/frontend/explanation_system/css/drawer.css",
