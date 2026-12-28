@@ -417,5 +417,5 @@ def render_live_candle_chart_scripts(
     return (
         f"<script>window.__SSH_LIVE_CHART_CONFIG__ = {cfg};</script>\n"
         '    <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>\n'
-        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261228-4"></script>'
+        f'    <script type="module" src="{base_prefix}/js/main.js?v=20261228-5"></script>'
     )
