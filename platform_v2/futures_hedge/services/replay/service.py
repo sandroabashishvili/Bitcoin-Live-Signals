@@ -488,13 +488,13 @@ class FuturesHedgeReplayService:
         return "BALANCED"
 
     @staticmethod
-    def _side_imbalance_ratio(*, long_notional: float, short_notional: float) -> float:
+    def _side_imbalance_ratio(*, long_notional: float, short_notional: float) -> float | None:
         larger = max(long_notional, short_notional)
         smaller = min(long_notional, short_notional)
         if larger <= 0:
             return 0.0
         if smaller <= 0:
-            return 999.0
+            return None
         return round(larger / smaller, 4)
 
     @staticmethod

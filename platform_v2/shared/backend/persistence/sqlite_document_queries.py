@@ -13,7 +13,6 @@ from .runtime_document_codec import canonical_json, row_count
 from .sqlite_schema import DEFAULT_DATABASE_PATH, connect, initialize_database
 
 
-@recorded_read("sqlite_document_queries.py:read_document")
 def read_document(
     *, system: str, family: str, date_iso: str, db_path: Path = DEFAULT_DATABASE_PATH
 ) -> list[Any] | dict[str, Any] | None:

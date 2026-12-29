@@ -163,6 +163,25 @@ class HedgeOverviewContentTests(unittest.TestCase):
         self.assertEqual([900.1235], [r["equity"] for r in report["equity_chart_rows"]])
 
 
+    def test_lowest_equity_includes_lower_current_mark_to_market_equity(self) -> None:
+        self.summary["equity_usdt"] = 850.0
+        report = self.build()
+        self.assertEqual(850.0, report["lowest_equity_usdt"])
+        self.assertEqual(1500.0, report["peak_equity_usdt"])
+
+    def test_one_sided_imbalance_ratio_none_renders_one_sided_label(self) -> None:
+        from platform_v2.futures_hedge.dashboard.overview_hedge.py.renderer import FuturesHedgeOverviewRenderer
+        renderer = FuturesHedgeOverviewRenderer()
+        self.assertEqual(
+            "LONG ONE-SIDED",
+            renderer._side_imbalance_label({"side_imbalance_side": "LONG", "side_imbalance_ratio": None}),
+        )
+        self.assertEqual(
+            "SHORT ONE-SIDED",
+            renderer._side_imbalance_label({"side_imbalance_side": "SHORT", "side_imbalance_ratio": 999.0}),
+        )
+
+
 class HedgeOverviewPageBoundaryTests(unittest.TestCase):
     def test_page_renders_prepared_report_and_writes_only_to_selected_target(self) -> None:
         backend = Mock(spec=content.FuturesHedgeOverviewContentService)

@@ -40,9 +40,9 @@ class FuturesFeeService:
     @classmethod
     def exit_fee_role_for_reason(cls, exit_reason: str) -> str:
         normalized = str(exit_reason or "").upper()
-        if normalized in {
-            "TP_HIT", "SL_HIT", "PROFIT_LOCK_HIT", "TP", "SL", "TAKE_PROFIT", "STOP_LOSS"
-        }:
+        # Limit Take-Profit rests on the book (MAKER 0.02%); Stop-Loss, Profit-Lock
+        # stops, and forced closes execute as STOP_MARKET / MARKET (TAKER 0.05%).
+        if normalized in {"TP_HIT", "TP", "TAKE_PROFIT"}:
             return cls.MAKER
         return cls.TAKER
 

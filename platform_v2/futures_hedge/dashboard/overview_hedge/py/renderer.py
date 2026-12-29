@@ -555,12 +555,12 @@ class FuturesHedgeOverviewRenderer:
 
     def _side_imbalance_label(self, decision: dict[str, Any]) -> str:
         side = str(decision.get("side_imbalance_side") or "FLAT")
-        ratio = self._as_float(decision.get("side_imbalance_ratio"))
+        raw_ratio = decision.get("side_imbalance_ratio")
         if side in {"FLAT", "BALANCED"}:
             return side
-        if ratio >= 999:
+        if raw_ratio is None or self._as_float(raw_ratio) >= 999:
             return f"{side} ONE-SIDED"
-        return f"{side} {self._format_number(ratio)}x"
+        return f"{side} {self._format_number(self._as_float(raw_ratio))}x"
 
     def _next_entry_capacity_label(self, decision: dict[str, Any]) -> str:
         can_open = bool(decision.get("can_open_next_entry"))

@@ -42,7 +42,8 @@ class FuturesHedgeOverviewContentService:
         entries.sort(key=self._timestamp_ms, reverse=True)
         reset_events.sort(key=self._timestamp_ms, reverse=True)
         equity_history = basket_snapshots or equity_timeline
-        equity_stats = self._equity_timeline_stats(equity_history)
+        current_equity = self._as_float(latest_summary.get("equity_usdt"))
+        equity_stats = self._equity_timeline_stats(equity_history, current_equity=current_equity)
         if latest_summary.get("drawdown_definition") == DEFINITION:
             # The versioned replay summary is authoritative; its cycle history
             # can be richer than the entry-time basket series used by charts.
@@ -152,12 +153,16 @@ class FuturesHedgeOverviewContentService:
         return round(profile.position_margin_usdt + (profile.position_notional_usdt * profile.entry_fee_pct), 4)
 
     @staticmethod
-    def _equity_timeline_stats(rows: list[dict[str, Any]]) -> dict[str, float]:
+    def _equity_timeline_stats(
+        rows: list[dict[str, Any]], *, current_equity: float = 0.0
+    ) -> dict[str, float]:
         """Prepare extrema; chronological risk metrics are calculated separately."""
         values = [FuturesHedgeOverviewContentService._as_float(row.get("equity_usdt")) for row in rows]
         values = [value for value in values if value > 0]
         if not values:
             return {}
+        if current_equity > 0:
+            values.append(current_equity)
         lowest = min(values)
         peak = max(values)
         return {

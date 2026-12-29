@@ -60,9 +60,9 @@ def _prune_command() -> list[str]:
         "-m",
         "platform_v2.shared.backend.research_evidence.prune",
         "--keep-hours",
-        "24",
+        "6",
         "--vacuum-if-over-mb",
-        "2048",
+        "512",
     ]
 
 

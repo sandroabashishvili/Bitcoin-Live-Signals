@@ -1,43 +1,41 @@
 # Fees
 
 Status: `active baseline`  
-Created: `2026-05-19`  
-Author: Codex  
+Updated: `2026-12-29`  
 Purpose: Current fee policy used by simulation and metrics.
 
 ## Futures Current Policy
 
-Based on the latest agreed simulation model:
+Realistic Binance USDT-M Futures (VIP 0, without BNB discount) model:
 
 ```text
-open position = taker
-TP close      = maker
-SL close      = maker
-profit lock   = maker
-force close   = taker
-```
-
-For Futures regular user fee assumptions:
-
-```text
-taker = 0.0500%
-maker = 0.0200%
+open position = taker (0.0500%)
+TP close      = maker (0.0200%, limit take-profit)
+SL close      = taker (0.0500%, STOP_MARKET)
+profit lock   = taker (0.0500%, STOP_MARKET)
+force close   = taker (0.0500%, MARKET)
 ```
 
 Example for $500 notional:
 
 ```text
-entry taker fee = $0.25
-TP/SL/profit-lock maker fee = $0.10
-round trip TP/SL fees = $0.35
-force close round trip fees = $0.50
+entry taker fee              = $0.25
+TP maker exit fee            = $0.10  -> TP round-trip = $0.35
+SL / profit-lock taker exit  = $0.25  -> SL/Lock round-trip = $0.50
+force close taker exit       = $0.25  -> force close round-trip = $0.50
 ```
 
-This matches the current assumption that normal planned exits use maker-style fees, while entry and forced market exit use taker-style fees.
+## Spot Current Policy
 
-## To Verify
+Standard Binance Spot (VIP 0, without BNB discount) symmetric model:
 
-- Spot fee policy and whether it should stay symmetric or move to maker/taker
-- fee fields in runtime positions/orders/events
-- frontend metric names
-- Telegram formatting
+```text
+buy / sell = 0.1000% per side (0.2000% round-trip)
+```
+
+Verified directly against live Binance Spot execution (`0.10%` on both buy and sell).
+
+## Known Simplifications
+
+- Slippage (`0%`) and 8-hour Futures Funding Rate (`0%`) are not modeled yet.
+- Historical Futures positions closed before `2026-12-29` retain their originally recorded fee fields.

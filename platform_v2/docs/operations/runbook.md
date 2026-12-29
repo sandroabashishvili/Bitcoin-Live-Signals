@@ -1,8 +1,30 @@
 # Operating Guide and Current Status
 
-Updated: 2026-12-25. This is the single maintained entry point for current status,
+Updated: 2026-12-29. This is the single maintained entry point for current status,
 everyday commands and next work. Technical specifications remain in their module
 and topic documents. Dated reports describe historical checkpoints, not current deployment.
+
+## 2026-12-29: Hetzner VPS 24/7, Live Charts, Signals, Telegram Bot v2 & DB Prune
+
+- **24/7 Production Host (`sandro-hub`, `2.31.206.75`, Ubuntu 26.04 LTS):**
+  `smartsignalhub-runtime.service`, `smartsignalhub-news.timer` (`06:10`/`16:10 UTC`),
+  and Caddy HTTPS (`https://livetradingsignals.de/`, HSTS + `Cache-Control: public, no-cache` on CSS/JS)
+  run 24/7 on Hetzner Cloud VPS (`cycle_gap_events = 0` since migration).
+  Deploys run from local WSL via `~/workspace_tools/server_ops/deploy_server.sh`
+  (excludes `.env`, `*.sqlite3*`, `telegram_bot_system/state/`, `chart_*/data/`, `news/data/`, `runtime/research_health/`).
+  Daily DB backups run at `19:00` via Windows Task Scheduler (`Evening GPU Sync` → `evening_gpu_sync.sh` → `pull_db.sh` → Google Drive `Backups/SmartSignalHub_Server_DB`, keeping last 3).
+- **Live Candlestick Charts & Signals Redesign:**
+  Added interactive `chart_spot/` & `chart_futures/` (`platform_v2/shared/frontend/charts/live_candle_chart/`,
+  Lightweight Charts v4.2.1, bounded atomic JSON export `5m=6000 / 15m=6000 / 4h=1500`, 15m `HEAD` auto-refresh,
+  mobile fullscreen & touch price-axis zoom, Profit Lock `LOCK` line) and redesigned `overview_spot/` & `overview_futures/`
+  under the `Signals` tab.
+- **Telegram Bot v2 (`platform_v2/tools/telegram_bot_system/`):**
+  Inline keyboards, admin/public separation (`TELEGRAM_ADMIN_CHAT_IDS=6144050635`), per-channel alert toggles
+  (`spot`/`futures`/`hedge`), `HTTP 403` auto-deactivation, and atomic `fcntl.flock` subscriber persistence (`10/10` tests OK).
+- **Trading DB Size & Hedge Fixes:**
+  Removed noisy `@recorded_read` from `sqlite_document_queries.read_document` (previously 96% of `research_input_revisions`),
+  tightened daily prune in `runtime_start_system/cli.py` to `--keep-hours 6 --vacuum-if-over-mb 512`, and fixed
+  `futures_hedge` `lowest_equity_usdt` (now includes live mark-to-market `equity_usdt`) and `side_imbalance_ratio` (`None` instead of `999.0`).
 
 ## 2026-12-25: Daily 24h raw evidence retention & ZIP-only backup sync
 
