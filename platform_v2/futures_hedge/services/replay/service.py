@@ -194,8 +194,13 @@ class FuturesHedgeReplayService:
             skipped_entries_count=len(account.skipped_entries),
         )
         performance_points = self._merged_cycle_equity_points(current_equity_point)
-        peak_equity = self._peak_equity_usdt(performance_points)
-        lowest_equity = self._lowest_equity_usdt(performance_points, fallback=self._profile.starting_capital_usdt)
+        current_equity = self._as_float(final_snapshot.get("equity_usdt"))
+        peak_equity = self._peak_equity_usdt(performance_points, current_equity=current_equity)
+        lowest_equity = self._lowest_equity_usdt(
+            performance_points,
+            fallback=self._profile.starting_capital_usdt,
+            current_equity=current_equity,
+        )
         max_open_profit = self._max_open_profit_usdt(
             peak_equity=peak_equity,
             starting_capital=self._profile.starting_capital_usdt,
@@ -520,8 +525,8 @@ class FuturesHedgeReplayService:
         )
 
     @staticmethod
-    def _peak_equity_usdt(points: list[dict[str, Any]]) -> float:
-        peak = 0.0
+    def _peak_equity_usdt(points: list[dict[str, Any]], *, current_equity: float = 0.0) -> float:
+        peak = max(0.0, current_equity)
         for point in points:
             equity = FuturesHedgeReplayService._as_float(point.get("equity_usdt"))
             if equity > peak:
@@ -529,8 +534,10 @@ class FuturesHedgeReplayService:
         return round(peak, 2)
 
     @staticmethod
-    def _lowest_equity_usdt(points: list[dict[str, Any]], *, fallback: float) -> float:
-        lowest: float | None = None
+    def _lowest_equity_usdt(
+        points: list[dict[str, Any]], *, fallback: float, current_equity: float = 0.0
+    ) -> float:
+        lowest: float | None = current_equity if current_equity > 0 else None
         for point in points:
             equity = FuturesHedgeReplayService._as_float(point.get("equity_usdt"))
             if equity <= 0:
