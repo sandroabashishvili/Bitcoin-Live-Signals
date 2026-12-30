@@ -225,6 +225,7 @@
 }
 
 .archive-day-card {
+  box-sizing: border-box;
   display: grid;
   gap: 6px;
   padding: 12px 14px;
@@ -402,14 +403,14 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: #9bc8f5;
+  color: #d7ebff;
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   padding: 5px 10px;
-  border: 1px solid rgba(131, 191, 255, 0.28);
+  border: 1px solid rgba(131, 191, 255, 0.36);
   border-radius: 8px;
-  background: rgba(131, 191, 255, 0.06);
+  background: #132232;
   transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 .news-read-more:hover,
@@ -427,6 +428,9 @@
 
 /* Compact supporting navigation beneath the news feed. */
 .content-grid > .news-support-panel {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
   display: grid;
   gap: 12px;
   padding: 20px;
@@ -434,9 +438,10 @@
   border: 1px solid #ffffff14;
   border-radius: 18px;
   background: #101b26;
+  color: #f0f6fc;
 }
-.news-support-panel h2 { margin: 0; font-size: 20px; line-height: 1.3; }
-.news-support-panel .panel-intro { margin: 0; max-width: none; white-space: normal; line-height: 1.5; }
+.news-support-panel h2 { margin: 0; font-size: 20px; line-height: 1.3; color: #f0f6fc; }
+.news-support-panel .panel-intro { margin: 0; max-width: none; white-space: normal; line-height: 1.5; color: #b8cde2; }
 .news-support-panel .archive-day-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .calendar-panel .archive-day-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .news-support-panel .archive-day-card {
@@ -444,8 +449,12 @@
   border: 1px solid #ffffff16;
   border-radius: 12px;
   background: #0b141e;
+  color: #f0f6fc;
   align-content: center;
   min-height: 76px;
+}
+.news-support-panel .archive-day-card strong {
+  color: #f0f6fc;
 }
 .news-support-panel .archive-day-card span {
   color: #7fb3e8;
