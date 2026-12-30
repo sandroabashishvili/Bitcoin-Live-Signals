@@ -16,6 +16,7 @@ from platform_v2.spot.services.metrics_system.strategy_content import (
     StrategyActivityPageContentService,
 )
 from platform_v2.shared.backend.runtime_store.spot import load_family_rows_all, load_latest_document
+from platform_v2.shared.frontend.components.py.benchmark_card import build_btc_benchmark_context
 
 
 class StrategyEdgePageService:
@@ -63,10 +64,22 @@ class StrategyEdgePageService:
             "logic_evaluation": logic_evaluation,
         }
         page_content: dict[str, Any] = content_service.build_page_content(content_payload)
+        latest_metrics = load_latest_document("metrics")
+        spot_return_pct = (
+            float(latest_metrics["net_return_pct"])
+            if isinstance(latest_metrics, dict) and latest_metrics.get("net_return_pct") is not None
+            else None
+        )
+        btc_benchmark = build_btc_benchmark_context(
+            market_type="spot",
+            strategy_return_pct=spot_return_pct,
+            strategy_label="Spot Strategy Net Return",
+        )
         return {
             "generated_at": datetime.now().strftime("%d.%m.%Y %H:%M:%S"),
             "signals_file": signals_file,
             "denied_file": denied_file,
+            "btc_benchmark": btc_benchmark,
             "logic_chart_payload": page_content.get("logic_chart_payload") or {},
             "logic_tables_section": page_content.get("logic_tables_section") or {},
             "recent_signals_section": page_content.get("recent_signals_section") or {},

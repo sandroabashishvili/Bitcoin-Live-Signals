@@ -16,6 +16,7 @@ from platform_v2.futures.services.analytics.futures_strategy_effectiveness impor
 )
 from platform_v2.futures.services.metrics_system.grouped_payloads import build_strategy_activity_evaluation_items
 from platform_v2.futures.services.metrics_system.strategy_content import StrategyPageContentService
+from platform_v2.shared.frontend.components.py.benchmark_card import build_btc_benchmark_context
 
 from .renderer import StrategyEdgeFuturesPageRenderer
 
@@ -65,12 +66,23 @@ class StrategyEdgeFuturesPageService:
         strategy_activity_items = build_strategy_activity_evaluation_items(signal_activity_summary)
 
         typed_logic_evaluation = cast(LogicEvaluationPayload, logic_evaluation)
+        futures_return_pct = (
+            float(metrics_data["net_return_pct"])
+            if metrics_data.get("net_return_pct") is not None
+            else None
+        )
+        btc_benchmark = build_btc_benchmark_context(
+            market_type="futures",
+            strategy_return_pct=futures_return_pct,
+            strategy_label="Futures 5x Net Return",
+        )
         return {
             "generated_at": datetime.now(tz=UTC).strftime("%d.%m.%Y %H:%M:%S UTC"),
             "signals_file": signals_file,
             "denied_file": denied_file,
             "metrics_file": metrics_file,
             "gate_report_file": gate_report_file,
+            "btc_benchmark": btc_benchmark,
             "logic_chart_payload": logic_evaluation,
             "logic_tables_section": self._content_service.build_logic_tables_section(typed_logic_evaluation),
             "recent_signals_section": recent_signals_section,

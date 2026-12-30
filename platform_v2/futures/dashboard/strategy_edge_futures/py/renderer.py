@@ -20,6 +20,7 @@ from platform_v2.futures.dashboard.explanation_system import (
     render_explanation_payload,
 )
 from platform_v2.futures.dashboard.components import render_futures_runtime_hero
+from platform_v2.shared.frontend.components.py.benchmark_card import render_btc_benchmark_section
 from platform_v2.shared.frontend.components import (
     metric_value_class,
     render_page_head,
@@ -89,6 +90,7 @@ class StrategyEdgeFuturesPageRenderer:
         {self._render_hero(metrics)}
         {self._render_navigation()}
       </header>
+      {render_btc_benchmark_section(payload.get("btc_benchmark"))}
       {self._render_summary_section(strategy_activity_items=strategy_activity_items)}
       {self._render_logic_evaluation_section(logic_evaluation=logic_evaluation, logic_tables_section=logic_tables_section)}
       {self._render_recent_section(recent_signals_section=recent_signals_section)}
