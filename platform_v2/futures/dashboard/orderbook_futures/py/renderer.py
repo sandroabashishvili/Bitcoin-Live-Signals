@@ -325,6 +325,13 @@ class OrderbookFuturesPageRenderer:
           return 'value-muted';
         };
 
+        const fmtNum = (value, signed = false) => {
+          const number = Number(value);
+          if (Number.isNaN(number)) return value;
+          const prefix = signed && number > 0 ? '+' : '';
+          return `${prefix}${number.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        };
+
         const render = () => {
           const start = pageIndex * pageSize;
           const end = Math.min(start + pageSize, rows.length);
@@ -332,10 +339,10 @@ class OrderbookFuturesPageRenderer:
           body.innerHTML = visible.map((row) => `
             <tr>
               <td>${row.timestamp_text}</td>
-              <td><strong class="${valueClass(row.buyers, 'buy')}">${row.buyers}</strong></td>
-              <td><strong class="${valueClass(row.sellers, 'sell')}">${row.sellers}</strong></td>
-              <td><strong class="${valueClass(row.delta, 'delta')}">${row.delta}</strong></td>
-              <td><strong class="${valueClass(row.cumulative_delta, 'delta')}">${row.cumulative_delta}</strong></td>
+              <td><strong class="${valueClass(row.buyers, 'buy')}">${fmtNum(row.buyers)}</strong></td>
+              <td><strong class="${valueClass(row.sellers, 'sell')}">${fmtNum(row.sellers)}</strong></td>
+              <td><strong class="${valueClass(row.delta, 'delta')}">${fmtNum(row.delta, true)}</strong></td>
+              <td><strong class="${valueClass(row.cumulative_delta, 'delta')}">${fmtNum(row.cumulative_delta, true)}</strong></td>
               <td><strong class="orderbook-class-text value-${classMap[row.momentum_classification] || 'neutral'}">${row.momentum_classification}</strong></td>
             </tr>
           `).join('');

@@ -58,9 +58,9 @@ class OrderbookPageContentService:
             "orderflow_history_section": {
                 "title": "Orderflow History",
                 "badge": len(history_rows),
-                "intro": "Full same-day orderflow history with buy, sell, delta, cumulative delta, and classification.",
+                "intro": "Same-day BTC orderflow (15m windows): buy, sell, delta, cumulative delta, and class.",
                 "table_id": "orderbook-history",
-                "headers": ["Time", "Buy", "Sell", "Δ", "Cum Δ", "Class"],
+                "headers": ["Time", "Buy (BTC)", "Sell (BTC)", "Δ (BTC)", "Cum Δ (BTC)", "Class"],
                 "rows": serialized_rows,
                 "empty_text": "No orderbook snapshots recorded yet.",
             },
@@ -94,19 +94,54 @@ class OrderbookPageContentService:
         latest: dict[str, Any],
     ) -> list[dict[str, str]]:
         return [
-            self._metric_item("Total Buy (BTC)", self._fmt_number(total_buy), kind="buy"),
-            self._metric_item("Total Sell (BTC)", self._fmt_number(total_sell), kind="sell"),
-            self._metric_item("Max Buy (BTC)", self._fmt_number(max_buy), kind="buy"),
-            self._metric_item("Max Sell (BTC)", self._fmt_number(max_sell), kind="sell"),
-            self._metric_item("Net Δ", self._fmt_number(net_delta), kind="delta"),
-            self._metric_item("Latest Cum Δ", self._fmt_number(latest_cumulative_delta), kind="delta"),
-            self._metric_item("Snapshots", str(count)),
-            self._metric_item("Latest Buy", self._fmt_number(latest.get("buyers")), kind="buy"),
-            self._metric_item("Latest Sell", self._fmt_number(latest.get("sellers")), kind="sell"),
-            self._metric_item("Latest Δ", self._fmt_number(latest.get("delta")), kind="delta"),
+            self._metric_item("Total Buy", self._fmt_btc(total_buy), kind="buy"),
+            self._metric_item("Total Sell", self._fmt_btc(total_sell), kind="sell"),
+            self._metric_item("Max Buy", self._fmt_btc(max_buy), kind="buy"),
+            self._metric_item("Max Sell", self._fmt_btc(max_sell), kind="sell"),
+            self._metric_item("Net Δ", self._fmt_btc(net_delta, signed=True), kind=self._delta_kind(net_delta)),
+            self._metric_item("Latest Cum Δ", self._fmt_btc(latest_cumulative_delta, signed=True), kind=self._delta_kind(latest_cumulative_delta)),
+            self._metric_item("Snapshots", f"{count:,}"),
+            self._metric_item("Latest Buy", self._fmt_btc(latest.get("buyers")), kind="buy"),
+            self._metric_item("Latest Sell", self._fmt_btc(latest.get("sellers")), kind="sell"),
+            self._metric_item("Latest Δ", self._fmt_btc(latest.get("delta"), signed=True), kind=self._delta_kind(latest.get("delta"))),
             self._metric_item("Latest Timestamp", str(latest.get("timestamp_text") or "—")),
-            self._metric_item("Source", str(latest.get("source") or "—")),
+            self._metric_item("Source", self._format_source(latest.get("source"))),
         ]
+
+    @staticmethod
+    def _delta_kind(value: Any) -> str:
+        try:
+            num = float(value)
+        except (TypeError, ValueError):
+            return "delta"
+        if num > 0:
+            return "buy"
+        if num < 0:
+            return "sell"
+        return "delta"
+
+    @staticmethod
+    def _fmt_btc(value: Any, *, signed: bool = False) -> str:
+        if value is None:
+            return "—"
+        try:
+            num = float(value)
+        except (TypeError, ValueError):
+            return "—"
+        prefix = "+" if signed and num > 0 else ""
+        return f"{prefix}{num:,.2f} BTC"
+
+    @staticmethod
+    def _format_source(value: Any) -> str:
+        raw = str(value or "").strip()
+        if not raw:
+            return "—"
+        lowered = raw.lower()
+        if "binance_futures" in lowered:
+            return "Binance Futures (aggTrades)"
+        if "binance_spot" in lowered or "binance_aggtrades" in lowered:
+            return "Binance Spot (aggTrades)"
+        return raw
 
     @staticmethod
     def _metric_item(label: str, value: str, *, kind: str = "generic") -> dict[str, str]:
