@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import os
 import sqlite3
 from datetime import UTC, datetime
 from pathlib import Path
@@ -10,7 +11,25 @@ from typing import Any
 
 V2_ROOT = Path(__file__).resolve().parents[4]
 MARKET_DB = V2_ROOT / "runtime/database/smartsignalhub_market_data.sqlite3"
-DEFAULT_EPOCH_START_MS = int(datetime(2026, 10, 18, 15, 0, tzinfo=UTC).timestamp() * 1000)
+SERVICE_ENV_PATH = V2_ROOT / "tools/runtime_start_system/service.env"
+DEFAULT_EPOCH_START_MS = int(datetime(2027, 1, 1, 0, 15, tzinfo=UTC).timestamp() * 1000)
+
+
+def _resolve_epoch_start_ms() -> int:
+    """Resolve current simulation epoch start from env or service.env."""
+    raw = os.environ.get("SSH_RESEARCH_ACTIVATION_CLOSE_MS", "").strip()
+    if not raw and SERVICE_ENV_PATH.exists():
+        for line in SERVICE_ENV_PATH.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line.startswith("SSH_RESEARCH_ACTIVATION_CLOSE_MS="):
+                raw = line.split("=", 1)[1].strip()
+                break
+    if raw:
+        try:
+            return int(raw) + 1 - 900_000
+        except ValueError:
+            pass
+    return DEFAULT_EPOCH_START_MS
 
 
 def _fmt_signed_pct(value: float) -> str:
@@ -35,12 +54,13 @@ def build_btc_benchmark_context(
     market_type: str,
     strategy_return_pct: float | None,
     strategy_label: str,
-    epoch_start_ms: int = DEFAULT_EPOCH_START_MS,
+    epoch_start_ms: int | None = None,
     market_db_path: Path = MARKET_DB,
 ) -> dict[str, Any] | None:
     """Compute BTC Buy & Hold return over the simulation epoch vs strategy net return."""
     if strategy_return_pct is None or not market_db_path.exists():
         return None
+    resolved_epoch_start_ms = _resolve_epoch_start_ms() if epoch_start_ms is None else epoch_start_ms
     market = "futures" if market_type == "futures" else "spot"
     con = sqlite3.connect(f"file:{market_db_path}?mode=ro", uri=True)
     try:
@@ -53,7 +73,7 @@ def build_btc_benchmark_context(
             ORDER BY event_time_ms ASC
             LIMIT 1
             """,
-            (market, epoch_start_ms),
+            (market, resolved_epoch_start_ms),
         ).fetchone()
         last_row = con.execute(
             """
