@@ -1,7 +1,10 @@
 """Shared site footer markup for SmartSignalHub frontend pages."""
 
+from datetime import datetime, timezone
+
 
 def render_site_footer(legal_prefix: str = "../../../public_site/legal") -> str:
+    year = datetime.now(tz=timezone.utc).year
     return f"""
     <footer class="site-footer" aria-label="Site footer">
       <div class="site-footer-inner">
@@ -14,7 +17,7 @@ def render_site_footer(legal_prefix: str = "../../../public_site/legal") -> str:
           <a class="social-telegram" href="https://t.me/bitcoin_live_signals_bot" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram</a>
           <a class="social-youtube" href="https://www.youtube.com/@BitcoinLiveSignalsOfficial" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
         </div>
-        <p class="footer-copy"><span class="footer-copy-brand">© 2026 Bitcoin Live Signals</span><span class="footer-copy-sep"> • </span><span class="footer-copy-note">Educational use only. Not financial advice.</span></p>
+        <p class="footer-copy"><span class="footer-copy-brand">© {year} Bitcoin Live Signals</span><span class="footer-copy-sep"> • </span><span class="footer-copy-note">Educational use only. Not financial advice.</span></p>
         <nav class="footer-legal" aria-label="Legal links">
           <a href="{legal_prefix}/impressum.html">Impressum</a>
           <a href="{legal_prefix}/datenschutz.html">Datenschutz</a>
